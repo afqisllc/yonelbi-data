@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-11",
+  "sendAmountUsd": 200,
+  "currency": "XOF",
+  "source": "Daily check of each provider's public website by AFQIS LLC (yonelbi.com)",
+  "countries": {
+    "SN": [
+      {
+        "id": "taptap",
+        "name": "Taptap Send",
+        "rate": 597,
+        "fee": 0,
+        "paused": false,
+        "welcomeOffer": false,
+        "laterRate": null,
+        "laterFee": null,
+        "bonusUsd": 0
+      },
+      {
+        "id": "remitly",
+        "name": "Remitly",
+        "rate": 0,
+        "fee": 0,
+        "paused": true,
+        "welcomeOffer": false,
+        "laterRate": null,
+        "laterFee": null,
+        "bonusUsd": 0
+      },
+      {
+        "id": "sendwave",
+        "name": "Sendwave",
+        "rate": 587.88,
+        "fee": 0,
+        "paused": false,
+        "welcomeOffer": true,
+        "laterRate": 587.88,
+        "laterFee": 0.99,
+        "bonusUsd": 0
+      },
+      {
+        "id": "worldremit",
+        "name": "WorldRemit",
+        "rate": 578.78,
+        "fee": 2.99,
+        "paused": false,
+        "welcomeOffer": false,
+        "laterRate": null,
+        "laterFee": null,
+        "bonusUsd": 0
+      },
+      {
+        "id": "westernunion",
+        "name": "Western Union",
+        "rate": 598.44,
+        "fee": 0,
+        "paused": false,
+        "welcomeOffer": true,
+        "laterRate": 598.44,
+        "laterFee": 1.99,
+        "bonusUsd": 0
+      },
+      {
+        "id": "ria",
+        "name": "Ria",
+        "rate": 0,
+        "fee": 0,
+        "paused": true,
+        "welcomeOffer": false,
+        "laterRate": null,
+        "laterFee": null,
+        "bonusUsd": 0
+      },
+      {
+        "id": "moneygram",
+        "name": "MoneyGram",
+        "rate": 632.12,
+        "fee": 0,
+        "paused": false,
+        "welcomeOffer": true,
+        "laterRate": 601.21,
+        "laterFee": 0.99,
+        "bonusUsd": 0
+      },
+      {
+        "id": "xoom",
+        "name": "Xoom (PayPal)",
+        "rate": 575.17,
+        "fee": 4.99,
+        "paused": false,
+        "welcomeOffer": false,
+        "laterRate": null,
+        "laterFee": null,
+        "bonusUsd": 0
+      },
+      {
+        "id": "lemfi",
+        "name": "LemFi",
+        "rate": 596,
+        "fee": 0,
+        "paused": false,
+        "welcomeOffer": false,
+        "laterRate": 596.0,
+        "laterFee": 0.0,
+        "bonusUsd": 5
+      }
+    ],
+    "CI": [
+      {
+        "id": "taptap",
+        "name": "Taptap Send",
+        "rate": 597,
+        "fee": 0,
+        "paused": false,
+        "welcomeOffer": false,
+        "laterRate": null,
+        "laterFee": null,
+        "bonusUsd": 0
+      },
+      {
+        "id": "remitly",
+        "name": "Remitly",
+        "rate": 0,
+        "fee": 0,
+        "paused": true,
+        "welcomeOffer": false,
+        "laterRate": null,
+        "laterFee": null,
+        "bonusUsd": 0
+      },
+      {
+        "id": "sendwave",
+        "name": "Sendwave",
+        "rate": 583.15,
+        "fee": 0,
+        "paused": false,
+        "welcomeOffer": true,
+        "laterRate": 583.15,
+        "laterFee": 0.99,
+        "bonusUsd": 0
+      },
+      {
+        "id": "worldremit",
+        "name": "WorldRemit",
+        "rate": 583.15,
+        "fee": 0,
+        "paused": false,
+        "welcomeOffer": false,
+        "laterRate": null,
+        "laterFee": null,
+        "bonusUsd": 0
+      },
+      {
+        "id": "westernunion",
+        "name": "Western Union",
+        "rate": 598.87,
+        "fee": 0,
+        "paused": false,
+        "welcomeOffer": true,
+        "laterRate": 598.87,
+        "laterFee": 1.99,
+        "bonusUsd": 0
+      },
+      {
+        "id": "ria",
+        "name": "Ria",
+        "rate": 0,
+        "fee": 0,
+        "paused": true,
+        "welcomeOffer": false,
+        "laterRate": null,
+        "laterFee": null,
+        "bonusUsd": 0
+      },
+      {
+        "id": "xoom",
+        "name": "Xoom (PayPal)",
+        "rate": 579.05,
+        "fee": 0,
+        "paused": false,
+        "welcomeOffer": false,
+        "laterRate": null,
+        "laterFee": null,
+        "bonusUsd": 0
+      },
+      {
+        "id": "lemfi",
+        "name": "LemFi",
+        "rate": 596,
+        "fee": 0,
+        "paused": false,
+        "welcomeOffer": false,
+        "laterRate": 596.0,
+        "laterFee": 0.0,
+        "bonusUsd": 5
+      }
+    ]
+  }
+}
