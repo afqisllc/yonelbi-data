@@ -12,7 +12,16 @@
       "prix_kg_usd": null,
       "delai": "Sur devis",
       "site": "https://logidoo.co",
-      "whatsapp": "+221786027979"
+      "whatsapp": "+221786027979",
+      "logo": "https://logidoo.co/assets/images/logidoo.png",
+      "logo_icone": "https://logidoo.co/assets/images/favicon.png",
+      "couleur": "#F1C413",
+      "couleur_texte": "#111111",
+      "slogan": "Vos colis partout en Afrique, à prix compétitifs",
+      "images": [
+        "https://logidoo.co/assets/images/ui/export-img.png",
+        "https://logidoo.co/assets/images/heroAvatar.png"
+      ]
     }
   ],
   "annonces": [],
