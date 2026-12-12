@@ -1,0 +1,20 @@
+{
+  "cargos": [
+    {
+      "id": "logidoo",
+      "nom": "Logidoo",
+      "partenaire": false,
+      "destinations": [
+        "Dakar",
+        "Abidjan"
+      ],
+      "description": "Plateforme logistique basée à Dakar (2W Logistics) : envoi de colis et fret en Afrique, notamment au Sénégal et en Côte d'Ivoire. Pour un envoi depuis les États-Unis, demandez un devis.",
+      "prix_kg_usd": null,
+      "delai": "Sur devis",
+      "site": "https://logidoo.co",
+      "whatsapp": null
+    }
+  ],
+  "annonces": [],
+  "maj": "2026-12-12T22:50:00Z"
+}
