@@ -23,7 +23,10 @@
   "checklist": [
     {
       "id": "passeport",
-      "destinations": ["dakar", "abidjan"],
+      "destinations": [
+        "dakar",
+        "abidjan"
+      ],
       "titre": "Passeport valide",
       "texte": "Vérifiez la date d'expiration de votre passeport bien avant le départ. Certains pays exigent une validité de 6 mois à l'entrée.",
       "titre_en": "Valid passport",
@@ -32,7 +35,9 @@
     },
     {
       "id": "visa-ci",
-      "destinations": ["abidjan"],
+      "destinations": [
+        "abidjan"
+      ],
       "titre": "Visa pour la Côte d'Ivoire",
       "texte": "Selon votre nationalité, un e-visa peut être obligatoire. Les ressortissants de la CEDEAO en sont en général dispensés. Faites la demande uniquement sur le site officiel SNEDAI.",
       "titre_en": "Visa for Côte d'Ivoire",
@@ -44,7 +49,10 @@
     },
     {
       "id": "conditions-entree",
-      "destinations": ["dakar", "abidjan"],
+      "destinations": [
+        "dakar",
+        "abidjan"
+      ],
       "titre": "Conditions d'entrée",
       "texte": "Les conditions (visa, validité du passeport, vaccins) dépendent de votre nationalité. Vérifiez-les sur une source officielle avant de réserver.",
       "titre_en": "Entry requirements",
@@ -56,7 +64,10 @@
     },
     {
       "id": "vaccins",
-      "destinations": ["dakar", "abidjan"],
+      "destinations": [
+        "dakar",
+        "abidjan"
+      ],
       "titre": "Vaccins et certificat",
       "texte": "Un certificat de vaccination contre la fièvre jaune peut être exigé à l'arrivée selon le pays. Gardez votre carnet jaune avec votre passeport.",
       "titre_en": "Vaccines and certificate",
@@ -68,7 +79,10 @@
     },
     {
       "id": "assurance",
-      "destinations": ["dakar", "abidjan"],
+      "destinations": [
+        "dakar",
+        "abidjan"
+      ],
       "titre": "Assurance voyage",
       "texte": "Vérifiez si votre assurance santé vous couvre à l'étranger, sinon prenez une assurance voyage.",
       "titre_en": "Travel insurance",
@@ -77,7 +91,10 @@
     },
     {
       "id": "mobile-money",
-      "destinations": ["dakar", "abidjan"],
+      "destinations": [
+        "dakar",
+        "abidjan"
+      ],
       "titre": "Wave ou Orange Money prêt",
       "texte": "Vérifiez que votre compte est actif pour payer sur place, et comparez les transferts dans Yonelbi avant de partir.",
       "titre_en": "Wave or Orange Money ready",
@@ -87,7 +104,10 @@
     },
     {
       "id": "bagages",
-      "destinations": ["dakar", "abidjan"],
+      "destinations": [
+        "dakar",
+        "abidjan"
+      ],
       "titre": "Trop de bagages ?",
       "texte": "Envoyez le surplus avec un GP ou un cargo plutôt que de payer l'excédent.",
       "titre_en": "Too much luggage?",
@@ -97,7 +117,10 @@
     },
     {
       "id": "enregistrement",
-      "destinations": ["dakar", "abidjan"],
+      "destinations": [
+        "dakar",
+        "abidjan"
+      ],
       "titre": "Enregistrement en ligne",
       "texte": "Enregistrez-vous en ligne auprès de votre compagnie la veille du départ.",
       "titre_en": "Online check-in",
@@ -117,5 +140,100 @@
       "lien_texte_en": "Official rules (CBP)"
     }
   ],
-  "partenaires": []
+  "partenaires": [],
+  "compagnies": [
+    {
+      "id": "delta",
+      "nom": "Delta Air Lines",
+      "destinations": [
+        "dakar"
+      ],
+      "trajet": "Vol direct New York → Dakar",
+      "trajet_en": "Nonstop New York → Dakar",
+      "franchise": "Main Cabin : 1 valise de 23 kg incluse. 2e valise payante (environ 100 $). Basic Economy : valises payantes.",
+      "franchise_en": "Main Cabin: 1 bag up to 23 kg included. 2nd bag paid (about $100). Basic Economy: bags paid.",
+      "lien": "https://www.delta.com/us/en/baggage/overview",
+      "verifie_le": "2026-12-12"
+    },
+    {
+      "id": "royal-air-maroc",
+      "nom": "Royal Air Maroc",
+      "destinations": [
+        "dakar",
+        "abidjan"
+      ],
+      "trajet": "Escale à Casablanca",
+      "trajet_en": "Stop in Casablanca",
+      "franchise": "Économie (vols États-Unis ↔ Afrique) : 2 valises de 23 kg. Le tarif le plus bas peut inclure moins de bagages.",
+      "franchise_en": "Economy (U.S. ↔ Africa): 2 bags of 23 kg. The lowest fare may include fewer bags.",
+      "lien": "https://www.royalairmaroc.com/fr-fr/information/checked-baggage",
+      "verifie_le": "2026-12-12"
+    },
+    {
+      "id": "air-france",
+      "nom": "Air France",
+      "destinations": [
+        "dakar",
+        "abidjan"
+      ],
+      "trajet": "Escale à Paris",
+      "trajet_en": "Stop in Paris",
+      "franchise": "Économie (États-Unis ↔ Afrique de l'Ouest) : 2 valises de 23 kg.",
+      "franchise_en": "Economy (U.S. ↔ West Africa): 2 bags of 23 kg.",
+      "lien": "https://wwws.airfrance.us/information/legal/us-regulation",
+      "verifie_le": "2026-12-12"
+    }
+  ],
+  "compagnies_note": "La franchise dépend du tarif, de la classe et du statut de fidélité. Vérifiez toujours sur votre billet ou sur le site de la compagnie avant de partir.",
+  "compagnies_note_en": "Allowances depend on fare, cabin and loyalty status. Always check your ticket or the airline's website before you travel.",
+  "periodes": [
+    {
+      "id": "fetes-fin-annee",
+      "titre": "Fêtes de fin d'année",
+      "titre_en": "Year-end holidays",
+      "quand": "Décembre – début janvier",
+      "quand_en": "December – early January",
+      "conseil": "Réservez 2 à 3 mois avant.",
+      "conseil_en": "Book 2 to 3 months ahead."
+    },
+    {
+      "id": "korite-2027",
+      "titre": "Korité",
+      "titre_en": "Korité (Eid al-Fitr)",
+      "date": "2027-03-10",
+      "provisoire": true,
+      "conseil": "Date à confirmer selon l'observation du croissant lunaire.",
+      "conseil_en": "Date to be confirmed by moon sighting."
+    },
+    {
+      "id": "tabaski-2027",
+      "titre": "Tabaski",
+      "titre_en": "Tabaski (Eid al-Adha)",
+      "date": "2027-05-16",
+      "provisoire": true,
+      "conseil": "Période très demandée : réservez tôt. Date à confirmer selon le croissant lunaire.",
+      "conseil_en": "Peak period: book early. Date to be confirmed by moon sighting."
+    },
+    {
+      "id": "vacances-ete",
+      "titre": "Vacances d'été",
+      "titre_en": "Summer holidays",
+      "quand": "Juin – août",
+      "quand_en": "June – August",
+      "conseil": "Les prix montent vite : réservez dès le printemps.",
+      "conseil_en": "Prices rise fast: book in spring."
+    },
+    {
+      "id": "magal-2027",
+      "titre": "Grand Magal de Touba",
+      "titre_en": "Grand Magal of Touba",
+      "date": "2027-07-23",
+      "provisoire": true,
+      "destinations": [
+        "dakar"
+      ],
+      "conseil": "Date projetée, à confirmer par la commission du croissant lunaire.",
+      "conseil_en": "Projected date, to be confirmed by the moon-sighting commission."
+    }
+  ]
 }
