@@ -1,0 +1,19 @@
+{
+  "maj": "2026-12-12T16:45:00Z",
+  "items": [
+    {
+      "id": "concert-fallou-family-2026-12-24",
+      "tag": "Événement",
+      "titre": "Concert live : Fallou Family",
+      "texte": "Le 24 décembre à Harlem, 259-261 W 123rd St, New York. Billets : 30 $ en prévente, 50 $ le jour J. Infoline : 929 527 1348.",
+      "titre_en": "Live concert: Fallou Family",
+      "texte_en": "December 24 in Harlem, 259-261 W 123rd St, New York. Tickets: $30 presale, $50 at the door. Info line: 929 527 1348.",
+      "date": "2026-12-24",
+      "expire": "2026-12-25",
+      "image": "https://afqisllc.github.io/yonelbi-data/images/sondel/concert-fallou-family-2026-12-24.jpg",
+      "lien": "tel:+19295271348",
+      "lien_texte": "Appeler l'infoline",
+      "lien_texte_en": "Call the info line"
+    }
+  ]
+}
