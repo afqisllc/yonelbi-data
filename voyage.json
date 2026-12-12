@@ -156,7 +156,7 @@
       "verifie_le": "2026-12-12",
       "valises_incluses": 1,
       "poids_max_kg": 23,
-      "prix_valise_supp_usd": 100,
+      "prix_valise_supp_usd": null,
       "tarif_reference": "Main Cabin"
     },
     {
