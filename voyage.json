@@ -153,7 +153,11 @@
       "franchise": "Main Cabin : 1 valise de 23 kg incluse. 2e valise payante (environ 100 $). Basic Economy : valises payantes.",
       "franchise_en": "Main Cabin: 1 bag up to 23 kg included. 2nd bag paid (about $100). Basic Economy: bags paid.",
       "lien": "https://www.delta.com/us/en/baggage/overview",
-      "verifie_le": "2026-12-12"
+      "verifie_le": "2026-12-12",
+      "valises_incluses": 1,
+      "poids_max_kg": 23,
+      "prix_valise_supp_usd": 100,
+      "tarif_reference": "Main Cabin"
     },
     {
       "id": "royal-air-maroc",
@@ -167,7 +171,11 @@
       "franchise": "Économie (vols États-Unis ↔ Afrique) : 2 valises de 23 kg. Le tarif le plus bas peut inclure moins de bagages.",
       "franchise_en": "Economy (U.S. ↔ Africa): 2 bags of 23 kg. The lowest fare may include fewer bags.",
       "lien": "https://www.royalairmaroc.com/fr-fr/information/checked-baggage",
-      "verifie_le": "2026-12-12"
+      "verifie_le": "2026-12-12",
+      "valises_incluses": 2,
+      "poids_max_kg": 23,
+      "prix_valise_supp_usd": null,
+      "tarif_reference": "Économie"
     },
     {
       "id": "air-france",
@@ -181,7 +189,11 @@
       "franchise": "Économie (États-Unis ↔ Afrique de l'Ouest) : 2 valises de 23 kg.",
       "franchise_en": "Economy (U.S. ↔ West Africa): 2 bags of 23 kg.",
       "lien": "https://wwws.airfrance.us/information/legal/us-regulation",
-      "verifie_le": "2026-12-12"
+      "verifie_le": "2026-12-12",
+      "valises_incluses": 2,
+      "poids_max_kg": 23,
+      "prix_valise_supp_usd": null,
+      "tarif_reference": "Économie"
     }
   ],
   "compagnies_note": "La franchise dépend du tarif, de la classe et du statut de fidélité. Vérifiez toujours sur votre billet ou sur le site de la compagnie avant de partir.",
