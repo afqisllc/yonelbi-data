@@ -1,0 +1,140 @@
+{
+  "maj": "2026-12-12",
+  "categories": [
+    {
+      "id": "manger",
+      "nom": "Manger",
+      "nom_en": "Eat"
+    },
+    {
+      "id": "communaute",
+      "nom": "Communauté",
+      "nom_en": "Community"
+    },
+    {
+      "id": "services",
+      "nom": "Services utiles",
+      "nom_en": "Useful services"
+    }
+  ],
+  "proposer_url": "https://yonelbi.com/adresses",
+  "villes": [
+    {
+      "id": "new-york",
+      "nom": "New York",
+      "etat": "NY",
+      "depuis_new_york": [],
+      "lieux": []
+    },
+    {
+      "id": "columbus",
+      "nom": "Columbus",
+      "etat": "OH",
+      "depuis_new_york": [
+        {
+          "mode": "avion",
+          "libelle": "Avion",
+          "libelle_en": "Flight",
+          "duree": "environ 1 h 30 à 2 h de vol",
+          "duree_en": "about 1.5 to 2 h flight",
+          "url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20CMH"
+        },
+        {
+          "mode": "bus",
+          "libelle": "Bus (comparateur)",
+          "libelle_en": "Bus (compare)",
+          "url": "https://www.wanderu.com",
+          "duree": "trajet long, souvent de nuit",
+          "duree_en": "long ride, often overnight"
+        }
+      ],
+      "lieux": []
+    },
+    {
+      "id": "atlanta",
+      "nom": "Atlanta",
+      "etat": "GA",
+      "depuis_new_york": [
+        {
+          "mode": "avion",
+          "libelle": "Avion",
+          "libelle_en": "Flight",
+          "duree": "environ 2 h 30 de vol",
+          "duree_en": "about 2.5 h flight",
+          "url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20ATL"
+        }
+      ],
+      "lieux": []
+    },
+    {
+      "id": "philadelphie",
+      "nom": "Philadelphie",
+      "etat": "PA",
+      "depuis_new_york": [
+        {
+          "mode": "train",
+          "libelle": "Train (Amtrak)",
+          "libelle_en": "Train (Amtrak)",
+          "url": "https://www.amtrak.com",
+          "duree": "environ 1 h 30",
+          "duree_en": "about 1.5 h"
+        },
+        {
+          "mode": "bus",
+          "libelle": "Bus (comparateur)",
+          "libelle_en": "Bus (compare)",
+          "url": "https://www.wanderu.com",
+          "duree": "environ 2 h",
+          "duree_en": "about 2 h"
+        }
+      ],
+      "lieux": []
+    },
+    {
+      "id": "washington",
+      "nom": "Washington DC et environs",
+      "etat": "DC",
+      "depuis_new_york": [
+        {
+          "mode": "train",
+          "libelle": "Train (Amtrak)",
+          "libelle_en": "Train (Amtrak)",
+          "url": "https://www.amtrak.com",
+          "duree": "environ 3 h",
+          "duree_en": "about 3 h"
+        },
+        {
+          "mode": "bus",
+          "libelle": "Bus (comparateur)",
+          "libelle_en": "Bus (compare)",
+          "url": "https://www.wanderu.com",
+          "duree": "environ 4 h",
+          "duree_en": "about 4 h"
+        },
+        {
+          "mode": "avion",
+          "libelle": "Avion",
+          "libelle_en": "Flight",
+          "duree": "environ 1 h 15 de vol",
+          "duree_en": "about 1.25 h flight",
+          "url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20Washington"
+        }
+      ],
+      "lieux": []
+    }
+  ],
+  "modele_lieu": {
+    "id": "",
+    "categorie": "manger",
+    "type": "Restaurant",
+    "nom": "",
+    "adresse": "",
+    "quartier": "",
+    "telephone": "",
+    "site": "",
+    "description": "",
+    "description_en": "",
+    "partenaire": false,
+    "verifie_le": ""
+  }
+}
