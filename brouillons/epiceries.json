@@ -1,0 +1,29 @@
+{
+  "maj": "2026-12-13",
+  "statut": "BROUILLON - non lu par l'app. A confirmer (ouvert, adresse, telephone) avant de copier dans villes.json avec le build 7 (onglet Epiceries).",
+  "format": "Meme format que villes.json > modele_lieu, categorie \"manger\", type \"Épicerie africaine\". verifie_le reste vide tant que ce n'est pas confirme.",
+  "villes": {
+    "new-york": [
+      {"id": "adja-khady", "categorie": "manger", "type": "Épicerie africaine", "nom": "Adja Khady", "adresse": "251 W 116th St, New York, NY 10026", "quartier": "Harlem (Petit Sénégal)", "telephone": "", "site": "", "description": "Épicerie de produits sénégalais, viande et poisson halal, au cœur du Petit Sénégal.", "description_en": "Grocery with Senegalese products and halal meat and fish, in the heart of Little Senegal.", "partenaire": false, "verifie_le": "", "a_confirmer": "ouverture et telephone", "sources": ["theinfatuation.com/new-york/reviews/adja-khady", "atly.com/location/AdjaKhady"]}
+    ],
+    "atlanta": [
+      {"id": "ivoire-market-cuisine", "categorie": "manger", "type": "Épicerie africaine", "nom": "Ivoire Market & Cuisine", "adresse": "1210 Rockbridge Rd NW, Ste L, Norcross, GA 30093", "quartier": "Norcross", "telephone": "", "site": "", "description": "Épicerie et restaurant ivoiriens.", "description_en": "Ivorian grocery and restaurant.", "partenaire": false, "verifie_le": "", "a_confirmer": "ouverture ; telephone (770) 451-4768 a confirmer sur une source de l'etablissement", "sources": ["theinfatuation.com/atlanta/reviews/ivoire-market-and-cuisine", "kennesaw.edu (liste restaurants africains)"]}
+    ],
+    "washington": [
+      {"id": "afrik-international-foods", "categorie": "manger", "type": "Épicerie africaine", "nom": "Afrik International Foods", "adresse": "411 Morse St NE, Washington, DC 20002", "quartier": "Union Market (NE)", "telephone": "", "site": "", "description": "Épicerie de produits africains.", "description_en": "African grocery store.", "partenaire": false, "verifie_le": "", "a_confirmer": "ouverture, type exact (epicerie ou restaurant)", "sources": ["mapquest.com (fiche Afrik International Foods)"]}
+    ],
+    "columbus": [
+      {"id": "african-market-plus", "categorie": "manger", "type": "Épicerie africaine", "nom": "African Market Plus", "adresse": "4415 Crossroads Ctr, Columbus, OH 43232", "quartier": "Est de Columbus", "telephone": "", "site": "", "description": "Épicerie de produits africains.", "description_en": "African grocery store.", "partenaire": false, "verifie_le": "", "a_confirmer": "ouverture", "sources": ["mapquest.com (fiche African Market Plus)"]},
+      {"id": "berekum-african-market", "categorie": "manger", "type": "Épicerie africaine", "nom": "Berekum African Market", "adresse": "1977 Morse Rd, Columbus, OH", "quartier": "Nord de Columbus", "telephone": "", "site": "", "description": "Épicerie de produits africains.", "description_en": "African grocery store.", "partenaire": false, "verifie_le": "", "a_confirmer": "toujours ouverte ? (source ancienne) ; telephone 614-268-8487", "sources": ["kenyon.edu (liste epiceries Columbus)"]}
+    ],
+    "charlotte": [
+      {"id": "mina-african-market", "categorie": "manger", "type": "Épicerie africaine", "nom": "Mina African Market", "adresse": "4409 N Tryon St, Charlotte, NC 28213", "quartier": "North Tryon", "telephone": "", "site": "", "description": "Épicerie de produits d'Afrique de l'Ouest.", "description_en": "West African grocery store.", "partenaire": false, "verifie_le": "", "a_confirmer": "ouverture", "sources": ["leadstal.com (fiche Mina African Market)"]},
+      {"id": "carolina-african-market", "categorie": "manger", "type": "Épicerie africaine", "nom": "Carolina African Market", "adresse": "1524 Alleghany St, Charlotte, NC 28208", "quartier": "Ouest de Charlotte", "telephone": "", "site": "", "description": "Épicerie africaine et caribéenne avec restaurant.", "description_en": "African and Caribbean grocery with a restaurant.", "partenaire": false, "verifie_le": "", "a_confirmer": "ouverture", "sources": ["leadstal.com (fiche Carolina African Market)"]}
+    ],
+    "greensboro": [
+      {"id": "superior-african-market", "categorie": "manger", "type": "Épicerie africaine", "nom": "Superior African Market", "adresse": "5211 W Market St, Greensboro, NC 27409", "quartier": "West Market", "telephone": "", "site": "", "description": "Épicerie de produits africains.", "description_en": "African grocery store.", "partenaire": false, "verifie_le": "", "a_confirmer": "ouverture ; telephone (336) 254-7640", "sources": ["yellowpages.com (Greensboro, epiceries)"]}
+    ],
+    "philadelphie": [],
+    "_a_trouver": "Philadelphie : Mariam Produce Market (proprietaire senegalais, Nord-Est de Philadelphie) demenage ; trouver la nouvelle adresse. Autre piste : Sohani African Market (Africatown, Woodland Ave)."
+  }
+}
