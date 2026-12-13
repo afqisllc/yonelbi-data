@@ -1,0 +1,180 @@
+{
+  "maj": "2026-12-13",
+  "statut": "BROUILLON - non lu par l'app. À copier dans retraits.json avec la prochaine mise à jour de l'app : pays.SN ci-dessous, operateurs.free, et \"free\" ajouté à operateurs_par_pays.SN.",
+  "a_ajouter": {
+    "operateurs": {
+      "free": "Free Money"
+    },
+    "operateurs_par_pays": {
+      "SN": [
+        "wave",
+        "orange",
+        "free"
+      ]
+    }
+  },
+  "note": "Vérifié sur les sites officiels pour les envois depuis les États-Unis. confirme=false : au moins un élément non confirmé (voir note). operateurs vide = mobile money proposé mais portefeuilles non confirmés.",
+  "pays": {
+    "SN": {
+      "taptap": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": [
+              "wave",
+              "orange"
+            ]
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://support.taptapsend.com/en/receiving-countries/how-can-i-send-money-to-senegal",
+        "verifie_le": "2026-12-13",
+        "confirme": true,
+        "note": "Espèces chez les agents Wizall/Proximo et en agence BNB. Pas de dépôt sur compte bancaire. La page Sénégal ne nomme pas le pays d'envoi ; une page officielle plus ancienne cite les États-Unis."
+      },
+      "remitly": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": [
+              "wave",
+              "orange"
+            ]
+          },
+          {
+            "type": "banque"
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.remitly.com/us/en/senegal",
+        "verifie_le": "2026-12-13",
+        "confirme": true,
+        "note": "Wave et Orange Money confirmés par les pages fournisseurs US ; Free Money non listé."
+      },
+      "sendwave": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": [
+              "wave"
+            ]
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.sendwave.com/en-us/countries/senegal/us",
+        "verifie_le": "2026-12-13",
+        "confirme": true,
+        "note": "Wave uniquement ; espèces chez les agents Wave. Pas de dépôt bancaire au Sénégal."
+      },
+      "worldremit": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": []
+          },
+          {
+            "type": "banque"
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.worldremit.com/en-us/senegal/cash-pickup",
+        "verifie_le": "2026-12-13",
+        "confirme": false,
+        "note": "Banque et espèces confirmés (pages US) ; portefeuilles mobiles non nommés."
+      },
+      "westernunion": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": []
+          },
+          {
+            "type": "banque"
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.westernunion.com/us/en/send-money-to-senegal.html",
+        "verifie_le": "2026-12-13",
+        "confirme": false,
+        "note": "Banque et espèces confirmés (page US) ; Wave, Orange et Free confirmés seulement depuis la France."
+      },
+      "ria": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": [
+              "wave",
+              "orange",
+              "free"
+            ]
+          },
+          {
+            "type": "banque"
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.riamoneytransfer.com/us/en/send-money-to-senegal",
+        "verifie_le": "2026-12-13",
+        "confirme": true
+      },
+      "moneygram": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": []
+          }
+        ],
+        "source": "https://www.moneygram.com/us/en/corridor/senegal",
+        "verifie_le": "2026-12-13",
+        "confirme": false,
+        "note": "Page US sans détail. Une page développeur (pays d'envoi non précisé) cite Orange, Free Money, Wave, Wizall et le dépôt bancaire : à vérifier dans l'app."
+      },
+      "xoom": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": [
+              "wave",
+              "orange",
+              "free"
+            ]
+          },
+          {
+            "type": "banque"
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.xoom.com/senegal",
+        "verifie_le": "2026-12-13",
+        "confirme": true,
+        "note": "La page cite aussi un portefeuille « Express » (probablement Expresso), non retenu."
+      },
+      "lemfi": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": []
+          }
+        ],
+        "source": "https://lemfi.com/en-us/international-money-transfer/senegal",
+        "verifie_le": "2026-12-13",
+        "confirme": false,
+        "note": "Sénégal desservi depuis les États-Unis ; portefeuilles, banque et espèces non confirmés par une source officielle."
+      }
+    }
+  }
+}
