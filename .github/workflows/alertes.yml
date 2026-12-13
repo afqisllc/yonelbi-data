@@ -1,0 +1,33 @@
+name: Alertes Yonelbi
+on:
+  schedule:
+    - cron: "7 2 * * *"    # alerte de taux, vers 21 h à New York (heure d'hiver)
+    - cron: "7 14 * * *"   # rappel d'envoi, vers 9 h à New York (heure d'hiver)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "taux ou rappel"
+        default: "taux"
+permissions:
+  contents: write
+jobs:
+  alertes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install google-auth requests
+      - name: Envoyer
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then MODE="${{ inputs.mode }}";
+          elif [ "${{ github.event.schedule }}" = "7 2 * * *" ]; then MODE=taux; else MODE=rappel; fi
+          python scripts/alertes.py "$MODE"
+      - name: Mémoriser l'état
+        run: |
+          git config user.name "afqisllc"; git config user.email "afqis@afqisllc.com"
+          git add alertes/etat.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Alertes : état" && git push)
