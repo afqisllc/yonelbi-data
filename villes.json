@@ -136,5 +136,71 @@
     "description_en": "",
     "partenaire": false,
     "verifie_le": ""
-  }
+  },
+  "periodes_us": [
+    {
+      "id": "noel-2026",
+      "titre": "Noël",
+      "titre_en": "Christmas",
+      "date": "2026-12-25",
+      "conseil": "Période la plus chargée de l'année : réservez au plus vite, évitez le 23 et le 26.",
+      "conseil_en": "Busiest travel time of the year: book now, avoid the 23rd and 26th."
+    },
+    {
+      "id": "nouvel-an-2027",
+      "titre": "Nouvel An",
+      "titre_en": "New Year's Day",
+      "date": "2027-01-01",
+      "conseil": "Week-end prolongé : trains, bus et vols plus chers. Réservez 3 à 4 semaines avant.",
+      "conseil_en": "Long weekend: trains, buses and flights cost more. Book 3 to 4 weeks ahead."
+    },
+    {
+      "id": "mlk-2027",
+      "titre": "Martin Luther King Day",
+      "titre_en": "Martin Luther King Jr. Day",
+      "date": "2027-01-18",
+      "conseil": "Week-end prolongé : trains, bus et vols plus chers. Réservez 3 à 4 semaines avant.",
+      "conseil_en": "Long weekend: trains, buses and flights cost more. Book 3 to 4 weeks ahead."
+    },
+    {
+      "id": "presidents-2027",
+      "titre": "Presidents' Day",
+      "titre_en": "Presidents' Day",
+      "date": "2027-02-15",
+      "conseil": "Week-end prolongé : trains, bus et vols plus chers. Réservez 3 à 4 semaines avant.",
+      "conseil_en": "Long weekend: trains, buses and flights cost more. Book 3 to 4 weeks ahead."
+    },
+    {
+      "id": "memorial-2027",
+      "titre": "Memorial Day",
+      "titre_en": "Memorial Day",
+      "date": "2027-05-31",
+      "conseil": "Week-end prolongé : trains, bus et vols plus chers. Réservez 3 à 4 semaines avant.",
+      "conseil_en": "Long weekend: trains, buses and flights cost more. Book 3 to 4 weeks ahead."
+    },
+    {
+      "id": "independance-2027",
+      "titre": "Fête de l'Indépendance (4 juillet)",
+      "titre_en": "Independence Day (July 4)",
+      "date": "2027-07-04",
+      "conseil": "Tombe un dimanche, jour férié le lundi 5. Très demandé : réservez 4 à 6 semaines avant.",
+      "conseil_en": "Falls on a Sunday, observed Monday the 5th. Very busy: book 4 to 6 weeks ahead."
+    },
+    {
+      "id": "labor-2027",
+      "titre": "Labor Day",
+      "titre_en": "Labor Day",
+      "date": "2027-09-06",
+      "conseil": "Week-end prolongé : trains, bus et vols plus chers. Réservez 3 à 4 semaines avant.",
+      "conseil_en": "Long weekend: trains, buses and flights cost more. Book 3 to 4 weeks ahead."
+    },
+    {
+      "id": "thanksgiving-2027",
+      "titre": "Thanksgiving",
+      "titre_en": "Thanksgiving",
+      "date": "2027-11-25",
+      "conseil": "Le mercredi avant et le dimanche après sont les jours les plus chers : partez mardi, rentrez lundi si possible.",
+      "conseil_en": "The Wednesday before and Sunday after are the priciest days: leave Tuesday, return Monday if you can."
+    }
+  ]
 }
