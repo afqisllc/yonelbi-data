@@ -1,0 +1,187 @@
+{
+  "maj": "2026-12-13",
+  "onglet": {
+    "titre": "Démarches",
+    "titre_en": "Services",
+    "sous_titre": "Consulat, papiers, voyage et vos droits",
+    "sous_titre_en": "Consulate, papers, travel and your rights",
+    "note": "Informations résumées à partir de sources officielles. Vérifiez toujours auprès du consulat avant une démarche.",
+    "note_en": "Summarized from official sources. Always check with the consulate before starting a procedure."
+  },
+  "pays": [
+    { "id": "SN", "nom": "Sénégal", "nom_en": "Senegal" },
+    { "id": "CI", "nom": "Côte d'Ivoire", "nom_en": "Côte d'Ivoire" }
+  ],
+  "sections": [
+    { "id": "consulat", "titre": "Consulat", "titre_en": "Consulate", "contenu": "annonces + contacts" },
+    { "id": "papiers", "titre": "Papiers", "titre_en": "Papers", "contenu": "demarches" },
+    { "id": "voyage", "titre": "Voyage", "titre_en": "Travel", "contenu": "voyage.json (inchangé)" },
+    { "id": "droits", "titre": "Vos droits", "titre_en": "Your rights", "contenu": "droits" }
+  ],
+  "contacts": [
+    {
+      "id": "sn-consulat-new-york",
+      "pays": "SN",
+      "nom": "Consulat général du Sénégal à New York",
+      "nom_en": "Consulate General of Senegal in New York",
+      "adresse": "589 8th Ave, 16th Floor, New York, NY 10018",
+      "telephone": "+16469186436",
+      "email": "contact@consulsenusa.org",
+      "site": "https://consulsenusa.org/",
+      "rendez_vous": "https://consulsenusa.org/services/",
+      "horaires": "",
+      "note": "Compétent pour l'ensemble des États-Unis selon son site.",
+      "note_en": "Covers the whole United States, according to its website.",
+      "verifie_le": "2026-12-13"
+    },
+    {
+      "id": "ci-ambassade-washington",
+      "pays": "CI",
+      "nom": "Ambassade de Côte d'Ivoire aux États-Unis (service consulaire)",
+      "nom_en": "Embassy of Côte d'Ivoire in the US (consular service)",
+      "adresse": "",
+      "telephone": "+12029380310",
+      "email": "",
+      "site": "https://www.ambaciusa.org/",
+      "rendez_vous": "",
+      "horaires": "",
+      "note": "Washington, DC. Adresse et horaires à confirmer avec l'ambassade.",
+      "note_en": "Washington, DC. Address and hours to be confirmed with the embassy.",
+      "verifie_le": "2026-12-13"
+    }
+  ],
+  "annonces": [
+    {
+      "id": "ci-cni-ambassade-2026-10-30",
+      "pays": "CI",
+      "tag": "Annonce",
+      "titre": "CNI ivoirienne : enrôlement possible à l'ambassade",
+      "texte": "Depuis le 30 octobre 2026, les Ivoiriens des États-Unis peuvent se faire enrôler pour la carte nationale d'identité à l'ambassade de Côte d'Ivoire à Washington, avec l'ONECI, sans voyager en Côte d'Ivoire. Appelez le service consulaire pour les conditions et les frais.",
+      "titre_en": "Ivorian ID card: enrollment now at the embassy",
+      "texte_en": "Since October 30, 2026, Ivorians in the US can enroll for the national ID card at the Embassy of Côte d'Ivoire in Washington, with ONECI, without traveling to Côte d'Ivoire. Call the consular service for requirements and fees.",
+      "date": "2026-10-30",
+      "expire": "",
+      "source": "KOACI, 1er novembre 2026",
+      "lien": "tel:+12029380310",
+      "lien_texte": "Appeler le service consulaire",
+      "lien_texte_en": "Call the consular service"
+    }
+  ],
+  "demarches": [
+    {
+      "id": "sn-passeport",
+      "pays": "SN",
+      "titre": "Passeport",
+      "titre_en": "Passport",
+      "texte": "Demande ou renouvellement sur rendez-vous au consulat général à New York. Prenez rendez-vous en ligne ; la liste des pièces et les frais sont indiqués par le consulat.",
+      "texte_en": "Application or renewal by appointment at the Consulate General in New York. Book online; the consulate lists the documents and fees.",
+      "lien": "https://consulsenusa.org/services/",
+      "lien_texte": "Prendre rendez-vous",
+      "lien_texte_en": "Book an appointment",
+      "verifie_le": "2026-12-13"
+    },
+    {
+      "id": "sn-carte-identite",
+      "pays": "SN",
+      "titre": "Carte d'identité",
+      "titre_en": "National ID card",
+      "texte": "Demande sur rendez-vous au consulat général à New York, via sa page de réservation.",
+      "texte_en": "Apply by appointment at the Consulate General in New York, through its booking page.",
+      "lien": "https://consulsenusa.org/services/",
+      "lien_texte": "Prendre rendez-vous",
+      "lien_texte_en": "Book an appointment",
+      "verifie_le": "2026-12-13"
+    },
+    {
+      "id": "sn-carte-consulaire",
+      "pays": "SN",
+      "titre": "Carte consulaire",
+      "titre_en": "Consular card",
+      "texte": "Service proposé par le consulat général à New York. Consultez son site pour les pièces à fournir.",
+      "texte_en": "Offered by the Consulate General in New York. See its website for the required documents.",
+      "lien": "https://consulsenusa.org/",
+      "lien_texte": "Site du consulat",
+      "lien_texte_en": "Consulate website",
+      "verifie_le": "2026-12-13"
+    },
+    {
+      "id": "sn-etat-civil",
+      "pays": "SN",
+      "titre": "État civil",
+      "titre_en": "Civil records",
+      "texte": "Déclarations et actes d'état civil (naissance, mariage, décès) sur rendez-vous au consulat général à New York.",
+      "texte_en": "Civil records (birth, marriage, death) by appointment at the Consulate General in New York.",
+      "lien": "https://consulsenusa.org/services/",
+      "lien_texte": "Prendre rendez-vous",
+      "lien_texte_en": "Book an appointment",
+      "verifie_le": "2026-12-13"
+    },
+    {
+      "id": "sn-legalisation",
+      "pays": "SN",
+      "titre": "Légalisation de documents",
+      "titre_en": "Document legalization",
+      "texte": "Le consulat général à New York légalise les documents. Renseignez-vous sur son site avant de vous déplacer.",
+      "texte_en": "The Consulate General in New York legalizes documents. Check its website before going.",
+      "lien": "https://consulsenusa.org/",
+      "lien_texte": "Site du consulat",
+      "lien_texte_en": "Consulate website",
+      "verifie_le": "2026-12-13"
+    },
+    {
+      "id": "sn-assistance",
+      "pays": "SN",
+      "titre": "Demander une assistance",
+      "titre_en": "Request assistance",
+      "texte": "En cas de difficulté (décès, détresse, problème administratif), le consulat propose un formulaire de demande d'assistance en ligne.",
+      "texte_en": "If you face a difficulty (death, distress, administrative problem), the consulate has an online assistance request form.",
+      "lien": "https://consulsenusa.org/form/formulaire-demande-assistance",
+      "lien_texte": "Demander une assistance",
+      "lien_texte_en": "Request assistance",
+      "verifie_le": "2026-12-13"
+    },
+    {
+      "id": "ci-cni",
+      "pays": "CI",
+      "titre": "Carte nationale d'identité",
+      "titre_en": "National ID card",
+      "texte": "Enrôlement possible à l'ambassade à Washington depuis le 30 octobre 2026. Appelez le service consulaire pour les conditions et les frais.",
+      "texte_en": "Enrollment available at the embassy in Washington since October 30, 2026. Call the consular service for requirements and fees.",
+      "lien": "tel:+12029380310",
+      "lien_texte": "Appeler le service consulaire",
+      "lien_texte_en": "Call the consular service",
+      "verifie_le": "2026-12-13"
+    },
+    {
+      "id": "ci-visa",
+      "pays": "CI",
+      "titre": "Visa pour la Côte d'Ivoire",
+      "titre_en": "Visa for Côte d'Ivoire",
+      "texte": "Pour un proche non ivoirien : les conditions et la demande sont expliquées sur le site de l'ambassade (passeport valide au moins 6 mois).",
+      "texte_en": "For a non-Ivorian relative: requirements and application are explained on the embassy website (passport valid at least 6 months).",
+      "lien": "https://www.ambaciusa.org/visa-infos.php",
+      "lien_texte": "Infos visa",
+      "lien_texte_en": "Visa info",
+      "verifie_le": "2026-12-13"
+    }
+  ],
+  "droits": [],
+  "droits_note": "Section à remplir avec des sources validées (associations d'aide juridique reconnues). Information générale, pas un avis juridique.",
+  "droits_note_en": "To be filled from vetted sources (recognized legal-aid organizations). General information, not legal advice.",
+  "modele_annonce": {
+    "id": "<pays>-<slug>-<AAAA-MM-JJ>",
+    "pays": "SN | CI",
+    "tag": "Annonce | Consulat mobile | Élections | Fermeture",
+    "titre": "",
+    "texte": "",
+    "titre_en": "",
+    "texte_en": "",
+    "date": "AAAA-MM-JJ",
+    "expire": "AAAA-MM-JJ ou vide",
+    "ville": "new-york | columbus | atlanta | philadelphie | washington | charlotte | greensboro (facultatif)",
+    "source": "",
+    "lien": "",
+    "lien_texte": "",
+    "lien_texte_en": ""
+  }
+}
