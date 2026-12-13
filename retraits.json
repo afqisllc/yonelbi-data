@@ -1,0 +1,138 @@
+{
+  "maj": "2026-12-12",
+  "note": "Modes de retrait par service et par pays. Fichier séparé de prix.json : la vérification quotidienne des prix ne le modifie pas.",
+  "operateurs": {
+    "wave": "Wave",
+    "orange": "Orange Money",
+    "mtn": "MTN MoMo",
+    "moov": "Moov Money"
+  },
+  "pays": {
+    "CI": {
+      "taptap": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": [
+              "wave",
+              "orange",
+              "mtn",
+              "moov"
+            ]
+          }
+        ],
+        "source": "https://help.taptapsend.com/en/receiving-countries/how-can-i-send-money-to-ivory-coast",
+        "verifie_le": "2026-12-12",
+        "confirme": true
+      },
+      "westernunion": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": [
+              "wave",
+              "orange",
+              "mtn",
+              "moov"
+            ]
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.westernunion.com/blog/fr/envoyer-de-largent-vers-un-portefeuille-wave-en-cote-divoire/",
+        "verifie_le": "2026-12-12",
+        "confirme": true,
+        "note": "Wave ajouté en novembre 2026."
+      },
+      "xoom": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": [
+              "orange",
+              "mtn",
+              "moov"
+            ]
+          },
+          {
+            "type": "banque"
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://xoom.com/ivory-coast",
+        "verifie_le": "2026-12-12",
+        "confirme": true
+      },
+      "worldremit": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": [
+              "mtn"
+            ]
+          },
+          {
+            "type": "banque"
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.worldremit.com/fr/ivory-coast/mobile-money",
+        "verifie_le": "2026-12-12",
+        "confirme": true,
+        "note": "Mobile money : MTN seulement, crédité sous 1 jour ouvré."
+      },
+      "remitly": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": [
+              "wave",
+              "orange",
+              "mtn",
+              "moov"
+            ]
+          },
+          {
+            "type": "banque"
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.remitly.com/us/de/providers-cote-d-ivoire/send-money-to-mtn-mobile-money",
+        "verifie_le": "2026-12-12",
+        "confirme": false,
+        "note": "Depuis les États-Unis, seul MTN est confirmé par une page officielle ; les autres opérateurs sont signalés par un comparateur."
+      },
+      "sendwave": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": []
+          }
+        ],
+        "source": "https://www.sendwave.com/en-gb/countries/c%C3%B4te-d'ivoire/us",
+        "verifie_le": "2026-12-12",
+        "confirme": false,
+        "note": "Opérateurs non confirmés par une source officielle."
+      },
+      "lemfi": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": []
+          }
+        ],
+        "source": "https://www.finder.com/ca/lemonade-finance-review",
+        "verifie_le": "2026-12-12",
+        "confirme": false,
+        "note": "Côte d'Ivoire desservie ; opérateurs non confirmés par une source officielle."
+      }
+    }
+  }
+}
