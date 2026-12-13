@@ -121,6 +121,70 @@
         }
       ],
       "lieux": []
+    },
+    {
+      "id": "charlotte",
+      "nom": "Charlotte",
+      "etat": "NC",
+      "depuis_new_york": [
+        {
+          "mode": "avion",
+          "libelle": "Avion",
+          "libelle_en": "Flight",
+          "duree": "environ 2 h de vol",
+          "duree_en": "about 2 h flight",
+          "url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20CLT"
+        },
+        {
+          "mode": "train",
+          "libelle": "Train (Amtrak)",
+          "libelle_en": "Train (Amtrak)",
+          "url": "https://www.amtrak.com",
+          "duree": "trajet d'une journée (train Carolinian, direct depuis New York)",
+          "duree_en": "full-day ride (Carolinian train, direct from New York)"
+        },
+        {
+          "mode": "bus",
+          "libelle": "Bus (comparateur)",
+          "libelle_en": "Bus (compare)",
+          "url": "https://www.wanderu.com",
+          "duree": "trajet long, souvent de nuit",
+          "duree_en": "long ride, often overnight"
+        }
+      ],
+      "lieux": []
+    },
+    {
+      "id": "greensboro",
+      "nom": "Greensboro",
+      "etat": "NC",
+      "depuis_new_york": [
+        {
+          "mode": "avion",
+          "libelle": "Avion",
+          "libelle_en": "Flight",
+          "duree": "environ 1 h 30 de vol",
+          "duree_en": "about 1.5 h flight",
+          "url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20GSO"
+        },
+        {
+          "mode": "train",
+          "libelle": "Train (Amtrak)",
+          "libelle_en": "Train (Amtrak)",
+          "url": "https://www.amtrak.com",
+          "duree": "trajet d'une journée (train Carolinian, direct depuis New York)",
+          "duree_en": "full-day ride (Carolinian train, direct from New York)"
+        },
+        {
+          "mode": "bus",
+          "libelle": "Bus (comparateur)",
+          "libelle_en": "Bus (compare)",
+          "url": "https://www.wanderu.com",
+          "duree": "trajet long, souvent de nuit",
+          "duree_en": "long ride, often overnight"
+        }
+      ],
+      "lieux": []
     }
   ],
   "modele_lieu": {
