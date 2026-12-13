@@ -1,10 +1,10 @@
 {
-  "maj": "2026-12-12",
+  "maj": "2026-12-13",
   "categories": [
     {
       "id": "manger",
-      "nom": "Manger",
-      "nom_en": "Eat"
+      "nom": "Restaurants",
+      "nom_en": "Restaurants"
     },
     {
       "id": "communaute",
@@ -22,6 +22,7 @@
     {
       "id": "new-york",
       "nom": "New York",
+      "nom_en": "New York",
       "etat": "NY",
       "depuis_new_york": [],
       "lieux": [
@@ -37,7 +38,8 @@
           "description": "Cuisine sénégalaise au cœur du Petit Sénégal : thiéboudienne, thiébou yapp, dibi.",
           "description_en": "Senegalese food in the heart of Little Senegal: thieboudienne, thiebou yapp, dibi.",
           "partenaire": false,
-          "verifie_le": "2026-12-12"
+          "verifie_le": "2026-12-12",
+          "pays": "SN"
         },
         {
           "id": "le-baobab-gouygui",
@@ -51,7 +53,8 @@
           "description": "Petit restaurant sénégalais halal sur la 116e rue, connu pour son thiéboudienne.",
           "description_en": "Small halal Senegalese spot on 116th Street, known for its thieboudienne.",
           "partenaire": false,
-          "verifie_le": "2026-12-12"
+          "verifie_le": "2026-12-12",
+          "pays": "SN"
         },
         {
           "id": "africa-kine",
@@ -62,10 +65,24 @@
           "quartier": "Harlem",
           "telephone": "",
           "site": "",
-          "description": "Une adresse sénégalaise historique de Harlem : yassa, dibi, poisson grillé. Ouvert tard.",
-          "description_en": "A long-standing Senegalese address in Harlem: yassa, dibi, grilled fish. Open late.",
+          "description": "Adresse sénégalaise de Harlem depuis 1994 : thiéboudienne, yassa, mafé, dibi.",
+          "description_en": "A Senegalese Harlem address since 1994: thieboudienne, yassa, mafé, dibi.",
           "partenaire": false,
-          "verifie_le": "2026-12-12"
+          "verifie_le": "2026-12-12",
+          "pays": "SN",
+          "notre_selection": true,
+          "plats": [
+            "Thiéboudienne",
+            "Yassa poulet",
+            "Mafé",
+            "Dibi"
+          ],
+          "plats_en": [
+            "Thieboudienne",
+            "Chicken yassa",
+            "Mafé",
+            "Dibi"
+          ]
         },
         {
           "id": "des-ambassades",
@@ -79,7 +96,8 @@
           "description": "Restaurant franco-sénégalais avec pâtisserie, ouvert dès le petit-déjeuner.",
           "description_en": "French-Senegalese restaurant with a pastry shop, open from breakfast.",
           "partenaire": false,
-          "verifie_le": "2026-12-12"
+          "verifie_le": "2026-12-12",
+          "pays": "SN"
         },
         {
           "id": "la-savane",
@@ -93,7 +111,8 @@
           "description": "Cuisine ivoirienne et ouest-africaine : attiéké, foutou, poisson et dibi.",
           "description_en": "Ivorian and West African food: attiéké, foutou, fish and dibi.",
           "partenaire": false,
-          "verifie_le": "2026-12-12"
+          "verifie_le": "2026-12-12",
+          "pays": "CI"
         },
         {
           "id": "new-ivoire",
@@ -107,7 +126,8 @@
           "description": "Restaurant ivoirien : poisson braisé, attiéké, alloco, sauce graine. Appelez avant pour les horaires.",
           "description_en": "Ivorian restaurant: braised fish, attiéké, alloco, palm-nut sauce. Call ahead for hours.",
           "partenaire": false,
-          "verifie_le": "2026-12-12"
+          "verifie_le": "2026-12-12",
+          "pays": "CI"
         },
         {
           "id": "association-senegalais-amerique",
@@ -184,6 +204,7 @@
     {
       "id": "columbus",
       "nom": "Columbus",
+      "nom_en": "Columbus",
       "etat": "OH",
       "depuis_new_york": [
         {
@@ -203,11 +224,40 @@
           "duree_en": "long ride, often overnight"
         }
       ],
-      "lieux": []
+      "lieux": [
+        {
+          "id": "chez-rama",
+          "categorie": "manger",
+          "type": "Restaurant sénégalais",
+          "nom": "Chez Rama",
+          "adresse": "3669 E Livingston Ave, Columbus, OH 43227",
+          "quartier": "",
+          "telephone": "(614) 237-9315",
+          "site": "",
+          "description": "Cuisine sénégalaise traditionnelle : agneau, poulet. Menu et commande en ligne.",
+          "description_en": "Traditional Senegalese food: lamb, chicken. Menu and online ordering.",
+          "partenaire": false,
+          "verifie_le": "2026-12-13",
+          "menu": "https://toast.app/r/chez-rama-restaurant-3669-east-livingston/order",
+          "pays": "SN",
+          "notre_selection": true,
+          "plats": [
+            "Agneau",
+            "Poulet"
+          ],
+          "plats_en": [
+            "Lamb",
+            "Chicken"
+          ],
+          "prix_moyen": "Environ 10–20 $ par personne",
+          "prix_moyen_en": "About $10–20 per person"
+        }
+      ]
     },
     {
       "id": "atlanta",
       "nom": "Atlanta",
+      "nom_en": "Atlanta",
       "etat": "GA",
       "depuis_new_york": [
         {
@@ -219,11 +269,45 @@
           "url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20ATL"
         }
       ],
-      "lieux": []
+      "lieux": [
+        {
+          "id": "bamba-cuisine",
+          "categorie": "manger",
+          "type": "Restaurant sénégalais",
+          "nom": "Bamba Cuisine",
+          "adresse": "3700 Campbellton Rd SW, Suite 1, Atlanta, GA 30311",
+          "quartier": "Southwest Atlanta",
+          "telephone": "(678) 705-9683",
+          "site": "https://www.bambacuisine.com",
+          "description": "Cuisine sénégalaise authentique et jus maison.",
+          "description_en": "Authentic Senegalese cuisine and homemade juices.",
+          "partenaire": false,
+          "verifie_le": "2026-12-13",
+          "pays": "SN",
+          "notre_selection": true,
+          "plats": [
+            "Thiébou djeun",
+            "Yassa",
+            "Mafé",
+            "Dibi",
+            "Soupou kandja"
+          ],
+          "plats_en": [
+            "Thiebou djeun",
+            "Yassa",
+            "Mafé",
+            "Dibi",
+            "Soupou kandja"
+          ],
+          "horaires": "Dim.–jeu. 11 h 30 – 22 h ; ven.–sam. 11 h 30 – 23 h",
+          "horaires_en": "Sun–Thu 11:30 am – 10 pm; Fri–Sat 11:30 am – 11 pm"
+        }
+      ]
     },
     {
       "id": "philadelphie",
       "nom": "Philadelphie",
+      "nom_en": "Philadelphia",
       "etat": "PA",
       "depuis_new_york": [
         {
@@ -248,6 +332,7 @@
     {
       "id": "washington",
       "nom": "Washington DC et environs",
+      "nom_en": "Washington DC and area",
       "etat": "DC",
       "depuis_new_york": [
         {
@@ -275,11 +360,41 @@
           "url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20Washington"
         }
       ],
-      "lieux": []
+      "lieux": [
+        {
+          "id": "koite-grill",
+          "categorie": "manger",
+          "type": "Restaurant sénégalais",
+          "nom": "Koité Grill",
+          "adresse": "8626 Colesville Rd, Silver Spring, MD 20910",
+          "quartier": "Silver Spring et College Park (Maryland)",
+          "telephone": "",
+          "site": "https://koitegrillmobile.square.site",
+          "description": "Authentic Senegalese Cuisine : cuisine sénégalaise de famille, deux adresses dans la région de Washington DC.",
+          "description_en": "Authentic Senegalese Cuisine: family Senegalese cooking, two locations in the Washington DC area.",
+          "partenaire": false,
+          "verifie_le": "2026-12-13",
+          "autres_adresses": [
+            "4936 Edgewood Rd, College Park, MD 20740"
+          ],
+          "instagram": "koitegrill",
+          "pays": "SN",
+          "notre_selection": true,
+          "plats": [
+            "Dibi d'agneau"
+          ],
+          "plats_en": [
+            "Lamb dibi"
+          ],
+          "note": "Les deux adresses sont dans le Maryland (région de Washington DC).",
+          "note_en": "Both locations are in Maryland (Washington DC area)."
+        }
+      ]
     },
     {
       "id": "charlotte",
       "nom": "Charlotte",
+      "nom_en": "Charlotte",
       "etat": "NC",
       "depuis_new_york": [
         {
@@ -307,11 +422,47 @@
           "duree_en": "long ride, often overnight"
         }
       ],
-      "lieux": []
+      "lieux": [
+        {
+          "id": "tima-african-restaurant",
+          "categorie": "manger",
+          "type": "Restaurant ouest-africain",
+          "nom": "Tima African Restaurant",
+          "adresse": "4438 The Plaza, Charlotte, NC 28215",
+          "quartier": "",
+          "telephone": "(980) 390-3982",
+          "site": "https://timaafricanrestaurant.com",
+          "description": "Cuisine ouest-africaine : sénégalaise, ivoirienne et plus.",
+          "description_en": "West African food: Senegalese, Ivorian and more.",
+          "partenaire": false,
+          "verifie_le": "2026-12-13",
+          "pays": "SN",
+          "notre_selection": true,
+          "plats": [
+            "Thiéboudienne",
+            "Mafé",
+            "Dibi",
+            "Jollof",
+            "Thiakry"
+          ],
+          "plats_en": [
+            "Thieboudienne",
+            "Mafé",
+            "Dibi",
+            "Jollof",
+            "Thiakry"
+          ],
+          "prix_moyen": "Environ 20–30 $ par personne",
+          "prix_moyen_en": "About $20–30 per person",
+          "horaires": "Du mardi au dimanche, 11 h – 22 h ; fermé le lundi",
+          "horaires_en": "Tuesday to Sunday, 11 am – 10 pm; closed Monday"
+        }
+      ]
     },
     {
       "id": "greensboro",
       "nom": "Greensboro",
+      "nom_en": "Greensboro",
       "etat": "NC",
       "depuis_new_york": [
         {

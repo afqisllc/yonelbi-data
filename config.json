@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "maj": "2026-12-13",
+  "note": "Réglages généraux de l'app Yonelbi. Règle B : ne jamais renommer ni supprimer un champ, ne jamais changer son type ; seulement en ajouter. Voir README.md.",
+  "version_min_conseillee": "1.0.0",
+  "build_min_conseille": 6,
+  "app_publiee": false,
+  "app_store_url": "https://apps.apple.com/app/id6846295694",
+  "lien_partage": "https://yonelbi.com",
+  "message_partage": "Tu envoies 200 $ au pays ? Compare d'abord sur Yonelbi, c'est gratuit : {lien}",
+  "message_partage_en": "Sending $200 back home? Compare first on Yonelbi, it's free: {lien}",
+  "confidentialite_url": "https://yonelbi.com/confidentialite",
+  "confidentialite_url_en": "https://yonelbi.com/en/privacy",
+  "support_url": "https://yonelbi.com/support",
+  "support_url_en": "https://yonelbi.com/support",
+  "signaler_prix_url": "",
+  "mentions": {
+    "comparateur": "Yonelbi compare les services de transfert, mais n'envoie pas d'argent. Prix indicatifs : vérifiez toujours sur le site du service avant d'envoyer.",
+    "comparateur_en": "Yonelbi compares money transfer services but does not send money. Prices are indicative: always check on the service's website before sending.",
+    "lien_partenaire": "Lien partenaire : Yonelbi peut recevoir une commission, sans coût pour vous.",
+    "lien_partenaire_en": "Partner link: Yonelbi may earn a commission, at no cost to you.",
+    "logos": "Les logos appartiennent à leurs propriétaires respectifs.",
+    "logos_en": "Logos belong to their respective owners.",
+    "prix_non_verifie": "Prix non vérifié par Yonelbi",
+    "prix_non_verifie_en": "Price not checked by Yonelbi"
+  }
+}

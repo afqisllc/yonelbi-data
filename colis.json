@@ -19,8 +19,31 @@
       "couleur_texte": "#111111",
       "slogan": "Vos colis partout en Afrique, à prix compétitifs",
       "images": []
+    },
+    {
+      "id": "moulaye-dabakh",
+      "nom": "Moulaye Dabakh Shipping",
+      "partenaire": false,
+      "destinations": [
+        "Dakar"
+      ],
+      "description": "Ligne New York – Dakar à Harlem : « Vos bagages à destination dès le lendemain ». Prix et délai sur demande. Tél. 917-957-5168 ou 646-319-2617. Le magasin vend aussi des vêtements et des produits.",
+      "description_en": "New York – Dakar line in Harlem: “Your luggage at destination the next day”. Price and timing on request. Phone 917-957-5168 or 646-319-2617. The shop also sells clothing and goods.",
+      "prix_kg_usd": null,
+      "delai": "Sur demande",
+      "site": "",
+      "whatsapp": "",
+      "telephones": [
+        "+19179575168",
+        "+16463192617"
+      ],
+      "quartier": "Harlem, New York",
+      "adresse": "",
+      "adresse_note": "Adresse lue sur l'affiche, à confirmer avant publication.",
+      "verifie_le": "2026-12-13",
+      "images": []
     }
   ],
   "annonces": [],
-  "maj": "2026-12-12T22:52:00Z"
+  "maj": "2026-12-13T12:00:00Z"
 }

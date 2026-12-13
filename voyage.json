@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-12",
+  "maj": "2026-12-13",
   "destinations": [
     {
       "id": "dakar",
@@ -196,6 +196,175 @@
       "tarif_reference": "Économie"
     }
   ],
+  "compagnies_v2": [
+    {
+      "id": "delta",
+      "code": "DL",
+      "nom": "Delta Air Lines",
+      "couleur": "#C8102E",
+      "destinations": [
+        "dakar"
+      ],
+      "direct": true,
+      "escales": {},
+      "trajet": "Vol direct JFK → Dakar (DSS), environ 8 h, 2 à 3 vols par semaine (DL216 / DL217). Seule compagnie en direct.",
+      "trajet_en": "Nonstop JFK → Dakar (DSS), about 8 h, 2 to 3 flights a week (DL216 / DL217). The only nonstop airline.",
+      "valises_incluses": 1,
+      "poids_max_kg": 23,
+      "prix_valise_supp_usd": null,
+      "valise_supp": "2e valise payante : prix sur delta.com",
+      "valise_supp_en": "2nd bag paid: price on delta.com",
+      "tarif_reference": "Main Cabin",
+      "lien": "https://www.delta.com/us/en/baggage/overview",
+      "verifie_le": "2026-12-12",
+      "visa_transit": false,
+      "a_confirmer": false
+    },
+    {
+      "id": "air-senegal",
+      "code": "HC",
+      "nom": "Air Sénégal",
+      "couleur": "#00853F",
+      "destinations": [
+        "dakar",
+        "abidjan"
+      ],
+      "direct": false,
+      "escales": {
+        "dakar": "Paris",
+        "abidjan": "Dakar"
+      },
+      "mise_en_avant": true,
+      "trajet": "Compagnie nationale du Sénégal. Plus de vol direct depuis New York : un premier vol jusqu'à une ville desservie (par exemple Paris), puis Air Sénégal.",
+      "trajet_en": "Senegal's national airline. No more nonstop flight from New York: a first flight to a city it serves (for example Paris), then Air Sénégal.",
+      "valises_incluses": 2,
+      "poids_max_kg": 23,
+      "prix_valise_supp_usd": null,
+      "valise_supp": "Valise supplémentaire : prix sur flyairsenegal.com",
+      "valise_supp_en": "Extra bag: price on flyairsenegal.com",
+      "tarif_reference": "Vols internationaux",
+      "lien": "https://flyairsenegal.com/service-client/police-de-bagages/",
+      "verifie_le": "2026-12-13",
+      "visa_transit": true,
+      "visa_lien": "https://france-visas.gouv.fr/web/france-visas/visa-de-transit",
+      "a_confirmer": false
+    },
+    {
+      "id": "royal-air-maroc",
+      "code": "AT",
+      "nom": "Royal Air Maroc",
+      "couleur": "#C1272D",
+      "destinations": [
+        "dakar",
+        "abidjan"
+      ],
+      "direct": false,
+      "escales": {
+        "dakar": "Casablanca",
+        "abidjan": "Casablanca"
+      },
+      "trajet": "1 escale à Casablanca.",
+      "trajet_en": "1 stop in Casablanca.",
+      "valises_incluses": 2,
+      "poids_max_kg": 23,
+      "prix_valise_supp_usd": null,
+      "valise_supp": "Tarif Eco Essential : 1 seule valise. Parfois 1 valise en haute saison.",
+      "valise_supp_en": "Eco Essential fare: 1 bag only. Sometimes 1 bag in peak season.",
+      "tarif_reference": "Économie",
+      "lien": "https://www.royalairmaroc.com/us-en/checked-baggage",
+      "verifie_le": "2026-12-13",
+      "visa_transit": true,
+      "visa_lien": "https://www.consulat.ma/",
+      "a_confirmer": false
+    },
+    {
+      "id": "air-france",
+      "code": "AF",
+      "nom": "Air France",
+      "couleur": "#002157",
+      "destinations": [
+        "dakar",
+        "abidjan"
+      ],
+      "direct": false,
+      "escales": {
+        "dakar": "Paris",
+        "abidjan": "Paris"
+      },
+      "trajet": "1 escale à Paris.",
+      "trajet_en": "1 stop in Paris.",
+      "valises_incluses": 2,
+      "poids_max_kg": 23,
+      "prix_valise_supp_usd": null,
+      "valise_supp": "Valise supplémentaire : prix sur airfrance.us",
+      "valise_supp_en": "Extra bag: price on airfrance.us",
+      "tarif_reference": "Économie",
+      "lien": "https://wwws.airfrance.us/information/legal/us-regulation",
+      "verifie_le": "2026-12-12",
+      "visa_transit": true,
+      "visa_lien": "https://france-visas.gouv.fr/web/france-visas/visa-de-transit",
+      "a_confirmer": false
+    },
+    {
+      "id": "tap",
+      "code": "TP",
+      "nom": "TAP Air Portugal",
+      "couleur": "#00A651",
+      "destinations": [
+        "dakar"
+      ],
+      "direct": false,
+      "escales": {
+        "dakar": "Lisbonne"
+      },
+      "trajet": "1 escale à Lisbonne.",
+      "trajet_en": "1 stop in Lisbon.",
+      "valises_incluses": 2,
+      "poids_max_kg": 23,
+      "prix_valise_supp_usd": null,
+      "valise_supp": "Tarif Basic : 1 valise. Pas de bagage en plus vers Dakar en haute saison (5 déc. – 4 janv.).",
+      "valise_supp_en": "Basic fare: 1 bag. No extra bags to Dakar in peak season (Dec 5 – Jan 4).",
+      "tarif_reference": "Classic",
+      "lien": "https://www.flytap.com/en-us/information/baggage/hold-baggage",
+      "verifie_le": "2026-12-13",
+      "visa_transit": true,
+      "visa_lien": "https://vistos.mne.gov.pt/",
+      "a_confirmer": true,
+      "a_confirmer_note": "Route New York – Lisbonne – Dakar à confirmer sur flytap.com."
+    },
+    {
+      "id": "turkish",
+      "code": "TK",
+      "nom": "Turkish Airlines",
+      "couleur": "#C8102E",
+      "destinations": [
+        "dakar",
+        "abidjan"
+      ],
+      "direct": false,
+      "escales": {
+        "dakar": "Istanbul",
+        "abidjan": "Istanbul"
+      },
+      "trajet": "1 escale à Istanbul.",
+      "trajet_en": "1 stop in Istanbul.",
+      "valises_incluses": null,
+      "poids_max_kg": null,
+      "prix_valise_supp_usd": null,
+      "tarif_reference": "Économie",
+      "lien": "https://www.turkishairlines.com/en-us/flights/baggage-allowance/",
+      "verifie_le": "",
+      "visa_transit": true,
+      "visa_lien": "https://www.evisa.gov.tr/",
+      "a_confirmer": true,
+      "a_confirmer_note": "Routes et franchise bagages non lues (site inaccessible) : à vérifier avant publication."
+    }
+  ],
+  "compagnies_v2_note": "Fiches bagages de l'app à partir du build 6, dans l'ordre d'affichage. a_confirmer: true = cachée dans l'app tant que la route n'est pas vérifiée. Les anciennes versions lisent toujours « compagnies ».",
+  "vols_recherche_url": "https://www.google.com/travel/flights?q=Flights%20from%20JFK%20to%20{code}%20on%20{date}",
+  "vols_recherche_partenaire": false,
+  "logos_note": "Les logos appartiennent à leurs propriétaires respectifs.",
+  "logos_note_en": "Logos belong to their respective owners.",
   "compagnies_note": "La franchise dépend du tarif, de la classe et du statut de fidélité. Vérifiez toujours sur votre billet ou sur le site de la compagnie avant de partir.",
   "compagnies_note_en": "Allowances depend on fare, cabin and loyalty status. Always check your ticket or the airline's website before you travel.",
   "periodes": [

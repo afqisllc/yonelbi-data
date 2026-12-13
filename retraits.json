@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-12",
+  "maj": "2026-12-13",
   "note": "Modes de retrait par service et par pays. Fichier séparé de prix.json : la vérification quotidienne des prix ne le modifie pas.",
   "operateurs": {
     "wave": "Wave",
@@ -7,6 +7,19 @@
     "mtn": "MTN MoMo",
     "moov": "Moov Money"
   },
+  "operateurs_par_pays": {
+    "SN": [
+      "wave",
+      "orange"
+    ],
+    "CI": [
+      "wave",
+      "orange",
+      "mtn",
+      "moov"
+    ]
+  },
+  "operateurs_par_pays_note": "Moyens de réception proposés dans les filtres « Je reçois sur », par pays. MTN et Moov n'existent pas au Sénégal.",
   "pays": {
     "CI": {
       "taptap": {

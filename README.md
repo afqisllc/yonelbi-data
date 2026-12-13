@@ -1,3 +1,39 @@
 # yonelbi-data
 
 Data file for the Yonelbi app.
+
+## Règle B — compatibilité avec les anciennes versions de l'app
+
+Des personnes gardent d'anciennes versions de Yonelbi. Dans tous les fichiers de ce dépôt :
+
+- ne jamais **renommer** ni **supprimer** un champ existant, ne jamais changer son **type** (texte, nombre, liste…) ;
+- seulement **ajouter** des champs (ou un nouveau fichier) ;
+- si un changement incompatible est vraiment nécessaire : créer une nouvelle version (ex. `schemaVersion: 2` ou `prix-v2.json`) **et** garder l'ancien fichier à jour ;
+- l'app ignore les champs qu'elle ne connaît pas, et ne plante pas si un champ manque.
+
+Exemple : les fiches bagages du build 6 sont dans `voyage.json` › `compagnies_v2` ; l'ancienne liste `compagnies` reste pour les builds 5 et moins.
+
+## config.json — réglages généraux de l'app (build 6 et plus)
+
+| Champ | Rôle |
+|---|---|
+| `version_min_conseillee`, `build_min_conseille` | En dessous, l'app affiche « Une mise à jour est disponible ». |
+| `app_publiee` | `false` tant que l'app n'est pas sur l'App Store (« Noter Yonelbi » affiche alors un message). Passer à `true` le jour de la publication. |
+| `app_store_url` | Page App Store (avis, partage). |
+| `lien_partage`, `message_partage`, `message_partage_en` | « Partager Yonelbi » sur WhatsApp. `{lien}` est remplacé par le lien. |
+| `confidentialite_url(_en)`, `support_url(_en)` | Liens « Politique de confidentialité » et « Aide et support » des Réglages. |
+| `signaler_prix_url` | Formulaire Tally « Signaler un prix incorrect ». Vide : l'app ouvre un e-mail prérempli. Champs ajoutés au lien : `service`, `pays`, `montant_usd`, `recu_fcfa`, `taux`, `frais_usd`, `verifie`. |
+| `mentions` | Textes légaux (comparateur, lien partenaire, logos, prix non vérifié), en français et `_en`. |
+
+## prix.json — champs ajoutés au build 6
+
+- `checkedAt` (à côté de `checkedOn`, gardé) : heure de la vérification, format ISO avec fuseau, ex. `"2026-12-13T12:23:00-05:00"`. L'app affiche « Prix vérifiés aujourd'hui à 12 h 23 » et un badge « à vérifier » après 24 h.
+- Par service : `source` = `"auto"` (vérification automatique) ou `"manuel"` (relevé à la main) ; `manualCheckedOn` (`"AAAA-MM-JJ"`) pour un relevé manuel → « Vérifié manuellement le … ».
+- Un service avec `rate: 0` (et `paused: false`) est affiché « sans prix » : nom + lien vers son site + « Prix non vérifié par Yonelbi », hors classement. C'est le cas de Remitly et Ria tant qu'aucun relevé manuel n'est fait. **Si Remitly ou Ria demande le retrait de ses prix : remettre `rate: 0` immédiatement.**
+
+## Autres champs ajoutés au build 6
+
+- `retraits.json` › `operateurs_par_pays` : moyens de réception proposés par pays (Sénégal : Wave, Orange ; Côte d'Ivoire : Wave, Orange, MTN, Moov).
+- `villes.json` : `nom_en` des villes ; pour les restaurants `pays`, `notre_selection`, `plats(_en)`, `autres_adresses`, `prix_moyen`, `horaires`, `note`, `menu`, `instagram`.
+- `colis.json` : `telephones` (plusieurs numéros), `description_en`.
+- `voyage.json` : `compagnies_v2` (ordre d'affichage fixe ; `a_confirmer: true` = cachée), `vols_recherche_url`, `vols_recherche_partenaire`, `logos_note(_en)`.

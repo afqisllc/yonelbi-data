@@ -15,18 +15,21 @@
         "welcomeOffer": false,
         "laterRate": null,
         "laterFee": null,
-        "bonusUsd": 0
+        "bonusUsd": 0,
+        "source": "auto"
       },
       {
         "id": "remitly",
         "name": "Remitly",
         "rate": 0,
         "fee": 0,
-        "paused": true,
+        "paused": false,
         "welcomeOffer": false,
         "laterRate": null,
         "laterFee": null,
-        "bonusUsd": 0
+        "bonusUsd": 0,
+        "source": "manuel",
+        "manualCheckedOn": null
       },
       {
         "id": "sendwave",
@@ -37,7 +40,8 @@
         "welcomeOffer": true,
         "laterRate": 587.88,
         "laterFee": 0.99,
-        "bonusUsd": 0
+        "bonusUsd": 0,
+        "source": "auto"
       },
       {
         "id": "worldremit",
@@ -48,7 +52,8 @@
         "welcomeOffer": false,
         "laterRate": null,
         "laterFee": null,
-        "bonusUsd": 0
+        "bonusUsd": 0,
+        "source": "auto"
       },
       {
         "id": "westernunion",
@@ -59,18 +64,21 @@
         "welcomeOffer": true,
         "laterRate": 598.44,
         "laterFee": 1.99,
-        "bonusUsd": 0
+        "bonusUsd": 0,
+        "source": "auto"
       },
       {
         "id": "ria",
         "name": "Ria",
         "rate": 0,
         "fee": 0,
-        "paused": true,
+        "paused": false,
         "welcomeOffer": false,
         "laterRate": null,
         "laterFee": null,
-        "bonusUsd": 0
+        "bonusUsd": 0,
+        "source": "manuel",
+        "manualCheckedOn": null
       },
       {
         "id": "moneygram",
@@ -81,7 +89,8 @@
         "welcomeOffer": true,
         "laterRate": 601.21,
         "laterFee": 0.99,
-        "bonusUsd": 0
+        "bonusUsd": 0,
+        "source": "auto"
       },
       {
         "id": "xoom",
@@ -92,7 +101,8 @@
         "welcomeOffer": false,
         "laterRate": null,
         "laterFee": null,
-        "bonusUsd": 0
+        "bonusUsd": 0,
+        "source": "auto"
       },
       {
         "id": "lemfi",
@@ -103,7 +113,8 @@
         "welcomeOffer": false,
         "laterRate": 596.0,
         "laterFee": 0.0,
-        "bonusUsd": 5
+        "bonusUsd": 5,
+        "source": "auto"
       }
     ],
     "CI": [
@@ -116,18 +127,21 @@
         "welcomeOffer": false,
         "laterRate": null,
         "laterFee": null,
-        "bonusUsd": 0
+        "bonusUsd": 0,
+        "source": "auto"
       },
       {
         "id": "remitly",
         "name": "Remitly",
         "rate": 0,
         "fee": 0,
-        "paused": true,
+        "paused": false,
         "welcomeOffer": false,
         "laterRate": null,
         "laterFee": null,
-        "bonusUsd": 0
+        "bonusUsd": 0,
+        "source": "manuel",
+        "manualCheckedOn": null
       },
       {
         "id": "sendwave",
@@ -138,7 +152,8 @@
         "welcomeOffer": true,
         "laterRate": 583.15,
         "laterFee": 0.99,
-        "bonusUsd": 0
+        "bonusUsd": 0,
+        "source": "auto"
       },
       {
         "id": "worldremit",
@@ -149,7 +164,8 @@
         "welcomeOffer": false,
         "laterRate": null,
         "laterFee": null,
-        "bonusUsd": 0
+        "bonusUsd": 0,
+        "source": "auto"
       },
       {
         "id": "westernunion",
@@ -160,18 +176,21 @@
         "welcomeOffer": true,
         "laterRate": 598.87,
         "laterFee": 1.99,
-        "bonusUsd": 0
+        "bonusUsd": 0,
+        "source": "auto"
       },
       {
         "id": "ria",
         "name": "Ria",
         "rate": 0,
         "fee": 0,
-        "paused": true,
+        "paused": false,
         "welcomeOffer": false,
         "laterRate": null,
         "laterFee": null,
-        "bonusUsd": 0
+        "bonusUsd": 0,
+        "source": "manuel",
+        "manualCheckedOn": null
       },
       {
         "id": "xoom",
@@ -182,7 +201,8 @@
         "welcomeOffer": false,
         "laterRate": null,
         "laterFee": null,
-        "bonusUsd": 0
+        "bonusUsd": 0,
+        "source": "auto"
       },
       {
         "id": "lemfi",
@@ -193,7 +213,8 @@
         "welcomeOffer": false,
         "laterRate": 596.0,
         "laterFee": 0.0,
-        "bonusUsd": 5
+        "bonusUsd": 5,
+        "source": "auto"
       }
     ]
   }
