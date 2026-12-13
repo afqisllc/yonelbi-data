@@ -23,5 +23,7 @@
     "logos_en": "Logos belong to their respective owners.",
     "prix_non_verifie": "Prix non vérifié par Yonelbi",
     "prix_non_verifie_en": "Price not checked by Yonelbi"
-  }
+  },
+  "telemetrydeck_app_id": "",
+  "telemetrydeck_namespace": ""
 }

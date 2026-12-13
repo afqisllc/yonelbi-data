@@ -37,3 +37,9 @@ Exemple : les fiches bagages du build 6 sont dans `voyage.json` › `compagnies_
 - `villes.json` : `nom_en` des villes ; pour les restaurants `pays`, `notre_selection`, `plats(_en)`, `autres_adresses`, `prix_moyen`, `horaires`, `note`, `menu`, `instagram`.
 - `colis.json` : `telephones` (plusieurs numéros), `description_en`.
 - `voyage.json` : `compagnies_v2` (ordre d'affichage fixe ; `a_confirmer: true` = cachée), `vols_recherche_url`, `vols_recherche_partenaire`, `logos_note(_en)`.
+
+## Champs ajoutés au build 7
+
+- `config.json` : `telemetrydeck_app_id`, `telemetrydeck_namespace` — compteur de clics anonyme des restaurants (TelemetryDeck). Vides = rien n'est envoyé.
+- `demarches.json` (lu par l'app à partir du build 7, Voyage › Consulat et Papiers) : `onglet.mention(_en)` (« non affilié ») ; `contacts` › `source` ; `demarches` › `documents(_en)` (listes), `frais(_en)` (vide = « vérifiez auprès du consulat »), `source`. Sources officielles uniquement.
+- `villes.json` : catégorie `"epicerie"` pour Sondel › Épiceries (les builds 6 et moins l'ignorent). Brouillon dans `brouillons/epiceries.json` : n'y copier que les épiceries confirmées par Mansour.

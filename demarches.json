@@ -6,17 +6,47 @@
     "sous_titre": "Consulat, papiers, voyage et vos droits",
     "sous_titre_en": "Consulate, papers, travel and your rights",
     "note": "Informations résumées à partir de sources officielles. Vérifiez toujours auprès du consulat avant une démarche.",
-    "note_en": "Summarized from official sources. Always check with the consulate before starting a procedure."
+    "note_en": "Summarized from official sources. Always check with the consulate before starting a procedure.",
+    "mention": "Yonelbi n'est pas affilié aux consulats ni aux ambassades. Informations indicatives : vérifiez toujours auprès du consulat.",
+    "mention_en": "Yonelbi is not affiliated with any consulate or embassy. For information only: always check with the consulate."
   },
   "pays": [
-    { "id": "SN", "nom": "Sénégal", "nom_en": "Senegal" },
-    { "id": "CI", "nom": "Côte d'Ivoire", "nom_en": "Côte d'Ivoire" }
+    {
+      "id": "SN",
+      "nom": "Sénégal",
+      "nom_en": "Senegal"
+    },
+    {
+      "id": "CI",
+      "nom": "Côte d'Ivoire",
+      "nom_en": "Côte d'Ivoire"
+    }
   ],
   "sections": [
-    { "id": "consulat", "titre": "Consulat", "titre_en": "Consulate", "contenu": "annonces + contacts" },
-    { "id": "papiers", "titre": "Papiers", "titre_en": "Papers", "contenu": "demarches" },
-    { "id": "voyage", "titre": "Voyage", "titre_en": "Travel", "contenu": "voyage.json (inchangé)" },
-    { "id": "droits", "titre": "Vos droits", "titre_en": "Your rights", "contenu": "droits" }
+    {
+      "id": "consulat",
+      "titre": "Consulat",
+      "titre_en": "Consulate",
+      "contenu": "annonces + contacts"
+    },
+    {
+      "id": "papiers",
+      "titre": "Papiers",
+      "titre_en": "Papers",
+      "contenu": "demarches"
+    },
+    {
+      "id": "voyage",
+      "titre": "Voyage",
+      "titre_en": "Travel",
+      "contenu": "voyage.json (inchangé)"
+    },
+    {
+      "id": "droits",
+      "titre": "Vos droits",
+      "titre_en": "Your rights",
+      "contenu": "droits"
+    }
   ],
   "contacts": [
     {
@@ -32,22 +62,24 @@
       "horaires": "",
       "note": "Compétent pour l'ensemble des États-Unis selon son site.",
       "note_en": "Covers the whole United States, according to its website.",
-      "verifie_le": "2026-12-13"
+      "verifie_le": "2026-12-13",
+      "source": "https://consulsenusa.org/"
     },
     {
       "id": "ci-ambassade-washington",
       "pays": "CI",
       "nom": "Ambassade de Côte d'Ivoire aux États-Unis (service consulaire)",
       "nom_en": "Embassy of Côte d'Ivoire in the US (consular service)",
-      "adresse": "",
+      "adresse": "2424 Massachusetts Avenue NW, Washington, DC 20008",
       "telephone": "+12029380310",
-      "email": "",
-      "site": "https://www.ambaciusa.org/",
+      "email": "info@ambacidc.org",
+      "site": "https://ambaciusa.org/",
       "rendez_vous": "",
       "horaires": "",
-      "note": "Washington, DC. Adresse et horaires à confirmer avec l'ambassade.",
-      "note_en": "Washington, DC. Address and hours to be confirmed with the embassy.",
-      "verifie_le": "2026-12-13"
+      "note": "Service consulaire : 202-938-0310 (poste 1720 ou 1724) ; passeport biométrique : postes 1725 ou 1727. Horaires non publiés sur le site : appelez avant de vous déplacer.",
+      "note_en": "Consular service: 202-938-0310 (ext. 1720 or 1724); biometric passport: ext. 1725 or 1727. Hours not published on the website: call before you go.",
+      "verifie_le": "2026-12-13",
+      "source": "https://ambaciusa.org/contact.html"
     }
   ],
   "annonces": [
@@ -78,7 +110,8 @@
       "lien": "https://consulsenusa.org/services/",
       "lien_texte": "Prendre rendez-vous",
       "lien_texte_en": "Book an appointment",
-      "verifie_le": "2026-12-13"
+      "verifie_le": "2026-12-13",
+      "source": "https://consulsenusa.org/services/"
     },
     {
       "id": "sn-carte-identite",
@@ -90,7 +123,8 @@
       "lien": "https://consulsenusa.org/services/",
       "lien_texte": "Prendre rendez-vous",
       "lien_texte_en": "Book an appointment",
-      "verifie_le": "2026-12-13"
+      "verifie_le": "2026-12-13",
+      "source": "https://consulsenusa.org/services/"
     },
     {
       "id": "sn-carte-consulaire",
@@ -102,7 +136,8 @@
       "lien": "https://consulsenusa.org/",
       "lien_texte": "Site du consulat",
       "lien_texte_en": "Consulate website",
-      "verifie_le": "2026-12-13"
+      "verifie_le": "2026-12-13",
+      "source": "https://consulsenusa.org/"
     },
     {
       "id": "sn-etat-civil",
@@ -114,7 +149,8 @@
       "lien": "https://consulsenusa.org/services/",
       "lien_texte": "Prendre rendez-vous",
       "lien_texte_en": "Book an appointment",
-      "verifie_le": "2026-12-13"
+      "verifie_le": "2026-12-13",
+      "source": "https://consulsenusa.org/services/"
     },
     {
       "id": "sn-legalisation",
@@ -126,7 +162,8 @@
       "lien": "https://consulsenusa.org/",
       "lien_texte": "Site du consulat",
       "lien_texte_en": "Consulate website",
-      "verifie_le": "2026-12-13"
+      "verifie_le": "2026-12-13",
+      "source": "https://consulsenusa.org/"
     },
     {
       "id": "sn-assistance",
@@ -138,7 +175,8 @@
       "lien": "https://consulsenusa.org/form/formulaire-demande-assistance",
       "lien_texte": "Demander une assistance",
       "lien_texte_en": "Request assistance",
-      "verifie_le": "2026-12-13"
+      "verifie_le": "2026-12-13",
+      "source": "https://consulsenusa.org/form/formulaire-demande-assistance"
     },
     {
       "id": "ci-cni",
@@ -150,7 +188,8 @@
       "lien": "tel:+12029380310",
       "lien_texte": "Appeler le service consulaire",
       "lien_texte_en": "Call the consular service",
-      "verifie_le": "2026-12-13"
+      "verifie_le": "2026-12-13",
+      "source": "https://ambaciusa.org/news-902-diaspora-ivoirienne-plus-besoin-de-rentrer-au-pays-pour-etablir-sa-cni.html"
     },
     {
       "id": "ci-visa",
@@ -162,6 +201,104 @@
       "lien": "https://www.ambaciusa.org/visa-infos.php",
       "lien_texte": "Infos visa",
       "lien_texte_en": "Visa info",
+      "verifie_le": "2026-12-13",
+      "source": "https://www.ambaciusa.org/visa-infos.php"
+    },
+    {
+      "id": "ci-passeport",
+      "pays": "CI",
+      "titre": "Passeport biométrique",
+      "titre_en": "Biometric passport",
+      "texte": "Demande à l'ambassade à Washington. Le paiement se fait d'abord en ligne sur monpasseport.ci, qui donne l'attestation et le formulaire à imprimer.",
+      "texte_en": "Apply at the embassy in Washington. Pay first online at monpasseport.ci, which gives you the payment receipt and the form to print.",
+      "documents": [
+        "Original du certificat de nationalité (1re demande)",
+        "Original de l'extrait d'acte de naissance (1re demande)",
+        "Photocopie de la CNI de l'un des parents (1re demande)",
+        "2 photos d'identité",
+        "Ancien passeport, ou en cas de perte la déclaration de perte (police report)",
+        "Copie de la CNI ou de la carte consulaire",
+        "Attestation de paiement et formulaire (monpasseport.ci)",
+        "Autorisation parentale légalisée, pour les mineurs",
+        "Copie de l'acte de mariage, pour les femmes mariées qui veulent porter le nom de l'époux",
+        "Enveloppe prépayée USPS Priority Mail"
+      ],
+      "documents_en": [
+        "Original nationality certificate (first passport)",
+        "Original birth certificate extract (first passport)",
+        "Copy of one parent's national ID card (first passport)",
+        "2 ID photos",
+        "Old passport, or if lost, the police report",
+        "Copy of the national ID card or consular card",
+        "Payment receipt and form (monpasseport.ci)",
+        "Certified parental authorization, for minors",
+        "Copy of the marriage certificate, for married women using their husband's name",
+        "Prepaid USPS Priority Mail envelope"
+      ],
+      "frais": "",
+      "frais_en": "",
+      "lien": "https://monpasseport.ci",
+      "lien_texte": "Payer sur monpasseport.ci",
+      "lien_texte_en": "Pay on monpasseport.ci",
+      "source": "https://ambaciusa.org/service-consulaire/passport-biometrique.php",
+      "verifie_le": "2026-12-13"
+    },
+    {
+      "id": "ci-carte-consulaire",
+      "pays": "CI",
+      "titre": "Carte consulaire",
+      "titre_en": "Consular card",
+      "texte": "Délivrée par l'ambassade à Washington. Les droits de chancellerie se paient en ligne.",
+      "texte_en": "Issued by the embassy in Washington. Chancery fees are paid online.",
+      "documents": [
+        "Photocopie du passeport",
+        "Photo d'identité format passeport, fond blanc",
+        "Photocopie de l'extrait d'acte de naissance",
+        "Preuve d'adresse actuelle aux États-Unis (facture, carte d'identité ou permis de conduire américain)",
+        "Reçu de paiement des droits de chancellerie"
+      ],
+      "documents_en": [
+        "Copy of the passport",
+        "Passport-size ID photo, white background",
+        "Copy of the birth certificate extract",
+        "Proof of current US address (bill, ID card or US driver's license)",
+        "Receipt for the chancery fees"
+      ],
+      "frais": "20 $ (droits de chancellerie, selon l'ambassade)",
+      "frais_en": "$20 (chancery fees, per the embassy)",
+      "lien": "https://www.ci-embassyepay.org/",
+      "lien_texte": "Payer en ligne",
+      "lien_texte_en": "Pay online",
+      "source": "https://ambaciusa.org/service-consulaire/carte-consulaire.php",
+      "verifie_le": "2026-12-13"
+    },
+    {
+      "id": "ci-etat-civil",
+      "pays": "CI",
+      "titre": "État civil",
+      "titre_en": "Civil records",
+      "texte": "Transcription d'un acte américain (naissance, mariage, décès) et copies d'extraits à l'ambassade. Pour une naissance ou un mariage, au moins un parent ou un conjoint doit être ivoirien. Apportez l'acte américain intégral (original et traduction certifiée) et les pièces d'identité.",
+      "texte_en": "Transcription of a US record (birth, marriage, death) and copies of extracts at the embassy. For a birth or marriage, at least one parent or spouse must be Ivorian. Bring the full US record (original and certified translation) and ID documents.",
+      "documents": [
+        "Copie intégrale de l'acte américain (original et traduction certifiée)",
+        "Pièces d'identité (CNI, carte consulaire, passeport valide ou certificat de nationalité)",
+        "Mariage : actes de naissance des deux conjoints",
+        "Décès : acte de naissance du défunt et justificatif de domicile",
+        "Reçu de paiement des droits de chancellerie"
+      ],
+      "documents_en": [
+        "Full US record (original and certified translation)",
+        "ID documents (national ID, consular card, valid passport or nationality certificate)",
+        "Marriage: birth certificates of both spouses",
+        "Death: birth certificate of the deceased and proof of address",
+        "Receipt for the chancery fees"
+      ],
+      "frais": "Transcription naissance ou mariage : 20 $ ; décès : gratuit. Copie d'extrait : naissance 10 $, mariage 10 $, décès gratuit (selon l'ambassade).",
+      "frais_en": "Birth or marriage transcription: $20; death: free. Copy of an extract: birth $10, marriage $10, death free (per the embassy).",
+      "lien": "https://www.ci-embassyepay.org/",
+      "lien_texte": "Payer en ligne",
+      "lien_texte_en": "Pay online",
+      "source": "https://ambaciusa.org/service-consulaire/actes-civils.php",
       "verifie_le": "2026-12-13"
     }
   ],
@@ -183,5 +320,6 @@
     "lien": "",
     "lien_texte": "",
     "lien_texte_en": ""
-  }
+  },
+  "champs_build7": "Ajoutés au build 7 (facultatifs) : contacts > source ; demarches > documents, documents_en (listes), frais, frais_en, source. Frais vide = l'app affiche « Frais : vérifiez auprès du consulat »."
 }
