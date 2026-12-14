@@ -42,4 +42,4 @@ Exemple : les fiches bagages du build 6 sont dans `voyage.json` › `compagnies_
 
 - `config.json` : `telemetrydeck_app_id`, `telemetrydeck_namespace` — compteur de clics anonyme des restaurants (TelemetryDeck). Vides = rien n'est envoyé.
 - `demarches.json` (lu par l'app à partir du build 7, Voyage › Consulat et Papiers) : `onglet.mention(_en)` (« non affilié ») ; `contacts` › `source` ; `demarches` › `documents(_en)` (listes), `frais(_en)` (vide = « vérifiez auprès du consulat »), `source`. Sources officielles uniquement.
-- `villes.json` : catégorie `"epicerie"` pour Sondel › Épiceries (les builds 6 et moins l'ignorent). Brouillon dans `brouillons/epiceries.json` : n'y copier que les épiceries confirmées par Mansour.
+- `villes.json` : catégorie `"epicerie"` pour Sondel › Épiceries (les builds 6 et moins l'ignorent). Le brouillon des épiceries est dans le dépôt privé `afqisllc/yonelbi-prive` (`brouillons/epiceries.json`) : ne copier ici que les épiceries confirmées par Mansour.
