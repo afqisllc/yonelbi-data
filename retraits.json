@@ -1,12 +1,12 @@
 {
-  "maj": "2026-12-13",
+  "maj": "2026-12-14",
   "note": "Modes de retrait par service et par pays. Fichier séparé de prix.json : la vérification quotidienne des prix ne le modifie pas.",
   "operateurs": {
     "wave": "Wave",
     "orange": "Orange Money",
     "mtn": "MTN MoMo",
     "moov": "Moov Money",
-    "free": "Free Money"
+    "free": "Mixx by Yas"
   },
   "operateurs_par_pays": {
     "SN": [
