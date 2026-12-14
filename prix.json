@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-11",
+  "checkedOn": "2026-12-13",
   "sendAmountUsd": 200,
   "currency": "XOF",
   "source": "Daily check of each provider's public website by AFQIS LLC (yonelbi.com)",
@@ -9,7 +9,7 @@
       {
         "id": "taptap",
         "name": "Taptap Send",
-        "rate": 597,
+        "rate": 600.0,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
@@ -34,11 +34,11 @@
       {
         "id": "sendwave",
         "name": "Sendwave",
-        "rate": 587.88,
+        "rate": 589.93,
         "fee": 0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 587.88,
+        "laterRate": 589.93,
         "laterFee": 0.99,
         "bonusUsd": 0,
         "source": "auto"
@@ -46,7 +46,7 @@
       {
         "id": "worldremit",
         "name": "WorldRemit",
-        "rate": 578.78,
+        "rate": 580.81,
         "fee": 2.99,
         "paused": false,
         "welcomeOffer": false,
@@ -58,11 +58,11 @@
       {
         "id": "westernunion",
         "name": "Western Union",
-        "rate": 598.44,
+        "rate": 601.18,
         "fee": 0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 598.44,
+        "laterRate": 601.18,
         "laterFee": 1.99,
         "bonusUsd": 0,
         "source": "auto"
@@ -83,11 +83,11 @@
       {
         "id": "moneygram",
         "name": "MoneyGram",
-        "rate": 632.12,
+        "rate": 628.63,
         "fee": 0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 601.21,
+        "laterRate": 600.62,
         "laterFee": 0.99,
         "bonusUsd": 0,
         "source": "auto"
@@ -95,7 +95,7 @@
       {
         "id": "xoom",
         "name": "Xoom (PayPal)",
-        "rate": 575.17,
+        "rate": 575.69,
         "fee": 4.99,
         "paused": false,
         "welcomeOffer": false,
@@ -107,7 +107,7 @@
       {
         "id": "lemfi",
         "name": "LemFi",
-        "rate": 596,
+        "rate": 596.0,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
@@ -121,7 +121,7 @@
       {
         "id": "taptap",
         "name": "Taptap Send",
-        "rate": 597,
+        "rate": 600.0,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
@@ -146,11 +146,11 @@
       {
         "id": "sendwave",
         "name": "Sendwave",
-        "rate": 583.15,
+        "rate": 585.19,
         "fee": 0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 583.15,
+        "laterRate": 585.19,
         "laterFee": 0.99,
         "bonusUsd": 0,
         "source": "auto"
@@ -158,7 +158,7 @@
       {
         "id": "worldremit",
         "name": "WorldRemit",
-        "rate": 583.15,
+        "rate": 585.19,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
@@ -195,7 +195,7 @@
       {
         "id": "xoom",
         "name": "Xoom (PayPal)",
-        "rate": 579.05,
+        "rate": 579.58,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
@@ -207,7 +207,7 @@
       {
         "id": "lemfi",
         "name": "LemFi",
-        "rate": 596,
+        "rate": 596.0,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
