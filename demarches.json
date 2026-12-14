@@ -66,6 +66,23 @@
       "source": "https://consulsenusa.org/"
     },
     {
+      "id": "sn-ambassade-washington",
+      "pays": "SN",
+      "nom": "Ambassade du Sénégal à Washington (section consulaire)",
+      "nom_en": "Embassy of Senegal in Washington (consular section)",
+      "adresse": "2215 M St NW, Washington, DC 20037",
+      "telephone": "+12022340540",
+      "email": "contact@ambasenegal-us.org",
+      "site": "https://www.ambasenegal-us.org/",
+      "rendez_vous": "",
+      "horaires": "Lundi au vendredi, 9 h 30 – 16 h 30. La section consulaire est ouverte au public de 10 h à 15 h.",
+      "horaires_en": "Monday to Friday, 9:30 am – 4:30 pm. The consular section is open to the public from 10 am to 3 pm.",
+      "note": "Fax : +1 202 629 2961. Métro : ligne rouge, station Dupont Circle.",
+      "note_en": "Fax: +1 202 629 2961. Metro: Red Line, Dupont Circle station.",
+      "verifie_le": "2026-12-13",
+      "source": "https://www.ambasenegal-us.org/"
+    },
+    {
       "id": "ci-ambassade-washington",
       "pays": "CI",
       "nom": "Ambassade de Côte d'Ivoire aux États-Unis (service consulaire)",
@@ -80,6 +97,22 @@
       "note_en": "Consular service: 202-938-0310 (ext. 1720 or 1724); biometric passport: ext. 1725 or 1727. Hours not published on the website: call before you go.",
       "verifie_le": "2026-12-13",
       "source": "https://ambaciusa.org/contact.html"
+    },
+    {
+      "id": "ci-consulat-new-york",
+      "pays": "CI",
+      "nom": "Consulat général de Côte d'Ivoire à New York",
+      "nom_en": "Consulate General of Côte d'Ivoire in New York",
+      "adresse": "800 Second Avenue, Fifth Floor, New York, NY 10017",
+      "telephone": "+16464767614",
+      "email": "cgci.newyork@diplomatie.gouv.ci",
+      "site": "https://newyork.diplomatie.gouv.ci/",
+      "rendez_vous": "",
+      "horaires": "",
+      "note": "Autres numéros publiés sur le site : (917) 392-2797 et (332) 261-3480. Fax : (646) 476-7634. Horaires non publiés sur la page contacts : appelez avant de vous déplacer.",
+      "note_en": "Other numbers listed on the website: (917) 392-2797 and (332) 261-3480. Fax: (646) 476-7634. Hours are not published on the contacts page: call before you go.",
+      "verifie_le": "2026-12-13",
+      "source": "https://newyork.diplomatie.gouv.ci/contacts.php"
     }
   ],
   "annonces": [
