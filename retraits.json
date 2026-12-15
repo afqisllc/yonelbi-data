@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-14",
+  "maj": "2026-12-15",
   "note": "Modes de retrait par service et par pays. Fichier séparé de prix.json : la vérification quotidienne des prix ne le modifie pas.",
   "operateurs": {
     "wave": "Wave",
@@ -267,13 +267,20 @@
         "modes": [
           {
             "type": "mobile_money",
-            "operateurs": []
+            "operateurs": [
+              "wave",
+              "orange",
+              "free"
+            ]
+          },
+          {
+            "type": "banque"
           }
         ],
-        "source": "https://www.moneygram.com/us/en/corridor/senegal",
-        "verifie_le": "2026-12-13",
-        "confirme": false,
-        "note": "Page US sans détail. Une page développeur (pays d'envoi non précisé) cite Orange, Free Money, Wave, Wizall et le dépôt bancaire : à vérifier dans l'app."
+        "source": "https://developer.moneygram.com/moneygram-developer/docs/direct-send-options-for-sn",
+        "verifie_le": "2026-12-15",
+        "confirme": true,
+        "note": "Portefeuilles : Orange, Wave, Mixx by Yas (Free Money) et Wizall (documentation MoneyGram), confirmé par Mansour. Dépôt sur compte bancaire. Plafond mobile money 600 000 FCFA."
       },
       "xoom": {
         "modes": [
