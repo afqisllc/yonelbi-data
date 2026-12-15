@@ -14,7 +14,8 @@
       "lien": "tel:+19295271348",
       "lien_texte": "Appeler l'infoline",
       "lien_texte_en": "Call the info line",
-      "ville": "new-york"
+      "ville": "new-york",
+      "epingle": true
     },
     {
       "id": "proposer-evenement",
