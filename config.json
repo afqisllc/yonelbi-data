@@ -26,7 +26,7 @@
   },
   "telemetrydeck_app_id": "",
   "telemetrydeck_namespace": "",
-  "formulaires_natifs": false,
+  "formulaires_natifs": true,
   "assistant_actif": false,
   "nouvel_accueil_actif": false,
   "statistiques_actives": false,
