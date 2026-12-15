@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "residences": [
+    {
+      "code": "US",
+      "nom": "États-Unis",
+      "nom_en": "United States",
+      "ouvert": true
+    },
+    {
+      "code": "FR",
+      "nom": "France",
+      "nom_en": "France",
+      "ouvert": false
+    },
+    {
+      "code": "IT",
+      "nom": "Italie",
+      "nom_en": "Italy",
+      "ouvert": false
+    }
+  ],
+  "pays": [
+    {
+      "code": "SN",
+      "nom": "Sénégal",
+      "nom_en": "Senegal",
+      "monnaie": "XOF",
+      "zone": "FCFA",
+      "zone_en": "FCFA",
+      "drapeau": {
+        "direction": "v",
+        "couleurs": [
+          "#00853F",
+          "#FDEF42",
+          "#E31B23"
+        ]
+      },
+      "ordre": 1
+    },
+    {
+      "code": "CI",
+      "nom": "Côte d'Ivoire",
+      "nom_en": "Ivory Coast",
+      "monnaie": "XOF",
+      "zone": "FCFA",
+      "zone_en": "FCFA",
+      "drapeau": {
+        "direction": "v",
+        "couleurs": [
+          "#F77F00",
+          "#FFFFFF",
+          "#009E60"
+        ]
+      },
+      "ordre": 2
+    },
+    {
+      "code": "TG",
+      "nom": "Togo",
+      "nom_en": "Togo",
+      "monnaie": "XOF",
+      "zone": "FCFA",
+      "zone_en": "FCFA",
+      "drapeau": {
+        "direction": "h",
+        "couleurs": [
+          "#006A4E",
+          "#FFCE00",
+          "#006A4E",
+          "#FFCE00",
+          "#006A4E"
+        ],
+        "simplifie": true
+      },
+      "ordre": 3
+    },
+    {
+      "code": "ML",
+      "nom": "Mali",
+      "nom_en": "Mali",
+      "monnaie": "XOF",
+      "zone": "FCFA",
+      "zone_en": "FCFA",
+      "drapeau": {
+        "direction": "v",
+        "couleurs": [
+          "#14B53A",
+          "#FCD116",
+          "#CE1126"
+        ]
+      },
+      "ordre": 4
+    },
+    {
+      "code": "BF",
+      "nom": "Burkina Faso",
+      "nom_en": "Burkina Faso",
+      "monnaie": "XOF",
+      "zone": "FCFA",
+      "zone_en": "FCFA",
+      "drapeau": {
+        "direction": "h",
+        "couleurs": [
+          "#EF2B2D",
+          "#009E49"
+        ]
+      },
+      "ordre": 5
+    },
+    {
+      "code": "BJ",
+      "nom": "Bénin",
+      "nom_en": "Benin",
+      "monnaie": "XOF",
+      "zone": "FCFA",
+      "zone_en": "FCFA",
+      "drapeau": {
+        "direction": "v",
+        "couleurs": [
+          "#008751",
+          "#FCD116",
+          "#E8112D"
+        ],
+        "simplifie": true
+      },
+      "ordre": 6
+    },
+    {
+      "code": "NE",
+      "nom": "Niger",
+      "nom_en": "Niger",
+      "monnaie": "XOF",
+      "zone": "FCFA",
+      "zone_en": "FCFA",
+      "drapeau": {
+        "direction": "h",
+        "couleurs": [
+          "#E05206",
+          "#FFFFFF",
+          "#0DB02B"
+        ]
+      },
+      "ordre": 7
+    },
+    {
+      "code": "GW",
+      "nom": "Guinée-Bissau",
+      "nom_en": "Guinea-Bissau",
+      "monnaie": "XOF",
+      "zone": "FCFA",
+      "zone_en": "FCFA",
+      "drapeau": {
+        "direction": "v",
+        "couleurs": [
+          "#CE1126",
+          "#FCD116",
+          "#009E49"
+        ],
+        "simplifie": true
+      },
+      "ordre": 8
+    },
+    {
+      "code": "CM",
+      "nom": "Cameroun",
+      "nom_en": "Cameroon",
+      "monnaie": "XAF",
+      "zone": "FCFA (CEMAC)",
+      "zone_en": "FCFA (CEMAC)",
+      "drapeau": {
+        "direction": "v",
+        "couleurs": [
+          "#007A5E",
+          "#CE1126",
+          "#FCD116"
+        ]
+      },
+      "ordre": 9
+    },
+    {
+      "code": "CG",
+      "nom": "Congo-Brazzaville",
+      "nom_en": "Congo-Brazzaville",
+      "monnaie": "XAF",
+      "zone": "FCFA (CEMAC)",
+      "zone_en": "FCFA (CEMAC)",
+      "drapeau": {
+        "direction": "v",
+        "couleurs": [
+          "#009543",
+          "#FBDE4A",
+          "#DC241F"
+        ],
+        "simplifie": true
+      },
+      "ordre": 10
+    },
+    {
+      "code": "GA",
+      "nom": "Gabon",
+      "nom_en": "Gabon",
+      "monnaie": "XAF",
+      "zone": "FCFA (CEMAC)",
+      "zone_en": "FCFA (CEMAC)",
+      "drapeau": {
+        "direction": "h",
+        "couleurs": [
+          "#009E60",
+          "#FCD116",
+          "#3A75C4"
+        ]
+      },
+      "ordre": 11
+    },
+    {
+      "code": "TD",
+      "nom": "Tchad",
+      "nom_en": "Chad",
+      "monnaie": "XAF",
+      "zone": "FCFA (CEMAC)",
+      "zone_en": "FCFA (CEMAC)",
+      "drapeau": {
+        "direction": "v",
+        "couleurs": [
+          "#002664",
+          "#FECB00",
+          "#C60C30"
+        ]
+      },
+      "ordre": 12
+    },
+    {
+      "code": "CF",
+      "nom": "Centrafrique",
+      "nom_en": "Central African Republic",
+      "monnaie": "XAF",
+      "zone": "FCFA (CEMAC)",
+      "zone_en": "FCFA (CEMAC)",
+      "drapeau": {
+        "direction": "h",
+        "couleurs": [
+          "#003082",
+          "#FFFFFF",
+          "#289728",
+          "#FFCE00"
+        ],
+        "simplifie": true
+      },
+      "ordre": 13
+    },
+    {
+      "code": "GQ",
+      "nom": "Guinée équatoriale",
+      "nom_en": "Equatorial Guinea",
+      "monnaie": "XAF",
+      "zone": "FCFA (CEMAC)",
+      "zone_en": "FCFA (CEMAC)",
+      "drapeau": {
+        "direction": "h",
+        "couleurs": [
+          "#3E9A00",
+          "#FFFFFF",
+          "#E32118"
+        ]
+      },
+      "ordre": 14
+    },
+    {
+      "code": "GN",
+      "nom": "Guinée",
+      "nom_en": "Guinea",
+      "monnaie": "GNF",
+      "zone": "GNF",
+      "zone_en": "GNF",
+      "drapeau": {
+        "direction": "v",
+        "couleurs": [
+          "#CE1126",
+          "#FCD116",
+          "#009460"
+        ]
+      },
+      "ordre": 15
+    },
+    {
+      "code": "CD",
+      "nom": "RD Congo",
+      "nom_en": "DR Congo",
+      "monnaie": "CDF",
+      "zone": "CDF / USD",
+      "zone_en": "CDF / USD",
+      "drapeau": {
+        "direction": "h",
+        "couleurs": [
+          "#007FFF",
+          "#F7D618",
+          "#CE1021"
+        ],
+        "simplifie": true
+      },
+      "ordre": 16
+    },
+    {
+      "code": "MG",
+      "nom": "Madagascar",
+      "nom_en": "Madagascar",
+      "monnaie": "MGA",
+      "zone": "MGA",
+      "zone_en": "MGA",
+      "drapeau": {
+        "direction": "v",
+        "couleurs": [
+          "#FFFFFF",
+          "#FC3D32",
+          "#007E3A"
+        ],
+        "simplifie": true
+      },
+      "ordre": 17
+    },
+    {
+      "code": "KM",
+      "nom": "Comores",
+      "nom_en": "Comoros",
+      "monnaie": "KMF",
+      "zone": "KMF",
+      "zone_en": "KMF",
+      "drapeau": {
+        "direction": "h",
+        "couleurs": [
+          "#FFC61E",
+          "#FFFFFF",
+          "#CE1126",
+          "#3A75C4"
+        ]
+      },
+      "ordre": 18
+    },
+    {
+      "code": "DJ",
+      "nom": "Djibouti",
+      "nom_en": "Djibouti",
+      "monnaie": "DJF",
+      "zone": "DJF",
+      "zone_en": "DJF",
+      "drapeau": {
+        "direction": "h",
+        "couleurs": [
+          "#6AB2E7",
+          "#12AD2B"
+        ],
+        "simplifie": true
+      },
+      "ordre": 19
+    },
+    {
+      "code": "BI",
+      "nom": "Burundi",
+      "nom_en": "Burundi",
+      "monnaie": "BIF",
+      "zone": "BIF",
+      "zone_en": "BIF",
+      "drapeau": {
+        "direction": "h",
+        "couleurs": [
+          "#CE1126",
+          "#1EB53A"
+        ],
+        "simplifie": true
+      },
+      "ordre": 20
+    },
+    {
+      "code": "RW",
+      "nom": "Rwanda",
+      "nom_en": "Rwanda",
+      "monnaie": "RWF",
+      "zone": "RWF",
+      "zone_en": "RWF",
+      "drapeau": {
+        "direction": "h",
+        "couleurs": [
+          "#00A1DE",
+          "#00A1DE",
+          "#FAD201",
+          "#20603D"
+        ]
+      },
+      "ordre": 21
+    },
+    {
+      "code": "MR",
+      "nom": "Mauritanie",
+      "nom_en": "Mauritania",
+      "monnaie": "MRU",
+      "zone": "MRU",
+      "zone_en": "MRU",
+      "drapeau": {
+        "direction": "h",
+        "couleurs": [
+          "#CD2A3E",
+          "#006233",
+          "#CD2A3E"
+        ]
+      },
+      "ordre": 22
+    }
+  ],
+  "corridors": [
+    {
+      "id": "US-SN",
+      "de": "US",
+      "vers": "SN",
+      "ouvert": true
+    },
+    {
+      "id": "US-CI",
+      "de": "US",
+      "vers": "CI",
+      "ouvert": true
+    },
+    {
+      "id": "US-CM",
+      "de": "US",
+      "vers": "CM",
+      "ouvert": false,
+      "note": "Corridor test : prix et partenaires à valider par Mansour avant ouverture."
+    }
+  ],
+  "mise_a_jour_conseillee": 0
+}

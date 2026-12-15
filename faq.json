@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "faq": [
+    {
+      "q": "Yonelbi envoie-t-il l'argent ?",
+      "r": "Non. Yonelbi compare les services et indique lequel donne le plus de FCFA ; on envoie ensuite directement avec le service choisi. Yonelbi ne touche jamais l'argent.",
+      "q_en": "Does Yonelbi send money?",
+      "r_en": "No. Yonelbi compares services and shows which one gives the most FCFA; you then send directly with that service. Yonelbi never handles your money."
+    },
+    {
+      "q": "Les prix sont-ils exacts ?",
+      "r": "Ce sont des prix indicatifs, vérifiés régulièrement ; le montant final s'affiche dans l'app du service avant de payer.",
+      "q_en": "Are prices exact?",
+      "r_en": "They are indicative and checked regularly; the final amount is shown in the service's app before you pay."
+    },
+    {
+      "q": "Quel service est le moins cher ?",
+      "r": "Onglet Comparer : indiquez le montant et le mode de réception (Wave, Orange Money, Mixx…) ; le service qui donne le plus de FCFA est en premier.",
+      "q_en": "Which service is cheapest?",
+      "r_en": "Comparer tab: enter the amount and how your relative receives (Wave, Orange Money, Mixx…); the service giving the most FCFA is first."
+    },
+    {
+      "q": "Comment envoyer un colis ?",
+      "r": "Onglet Colis : cargos vérifiés et GP qui voyagent bientôt ; on les contacte directement.",
+      "q_en": "How do I send a parcel?",
+      "r_en": "Colis tab: verified cargo companies and GPs travelling soon; contact them directly."
+    },
+    {
+      "q": "Qu'est-ce qu'un GP ?",
+      "r": "Une personne qui voyage et propose des kilos dans ses bagages ; chaque annonce est vérifiée.",
+      "q_en": "What is a GP?",
+      "r_en": "A traveller who offers spare luggage kilos; every listing is checked before it goes live."
+    },
+    {
+      "q": "Comment proposer mes kilos ?",
+      "r": "Colis → « Proposer des kilos » ; l'annonce est vérifiée puis publiée ; votre numéro n'est jamais affiché en public.",
+      "q_en": "How do I offer my kilos?",
+      "r_en": "Colis → \"Offer kilos\"; the listing is checked, then published; your number is never shown publicly."
+    },
+    {
+      "q": "J'ai un problème avec un service ou un GP.",
+      "r": "Contactez d'abord le service (il gère l'argent ou le colis), puis prévenez Yonelbi, qui retire les annonces à problème.",
+      "q_en": "I have a problem with a service or GP.",
+      "r_en": "Contact the service first (they handle the money or parcel), then tell Yonelbi; we remove problem listings."
+    },
+    {
+      "q": "Yonelbi est-il payant ?",
+      "r": "Non, c'est gratuit. Certains partenaires peuvent rémunérer Yonelbi, mais le classement ne s'achète jamais.",
+      "q_en": "Is Yonelbi free?",
+      "r_en": "Yes. Some partners may pay Yonelbi, but the ranking is never for sale."
+    },
+    {
+      "q": "Comment devenir partenaire ?",
+      "r": "Écrivez « Partenaire » avec le nom de votre entreprise et votre ville sur WhatsApp.",
+      "q_en": "How do I become a partner?",
+      "r_en": "Send \"Partner\" with your business name and city on WhatsApp."
+    },
+    {
+      "q": "Mon pays n'est pas dans l'app.",
+      "r": "Nous ouvrons pays par pays ; touchez « Prévenez-moi » pour être averti.",
+      "q_en": "My country isn't in the app.",
+      "r_en": "We open country by country; tap \"Notify me\" to be told."
+    }
+  ]
+}
