@@ -28,6 +28,7 @@
       "lieux": [
         {
           "id": "pikine",
+          "image_type": "senegalais",
           "categorie": "manger",
           "type": "Restaurant sénégalais",
           "nom": "Pikine",
@@ -43,6 +44,7 @@
         },
         {
           "id": "le-baobab-gouygui",
+          "image_type": "senegalais-2",
           "categorie": "manger",
           "type": "Restaurant sénégalais",
           "nom": "Le Baobab Gouygui",
@@ -58,6 +60,7 @@
         },
         {
           "id": "africa-kine",
+          "image_type": "senegalais",
           "categorie": "manger",
           "type": "Restaurant sénégalais",
           "nom": "Africa Kine",
@@ -86,6 +89,7 @@
         },
         {
           "id": "des-ambassades",
+          "image_type": "patisserie",
           "categorie": "manger",
           "type": "Restaurant et pâtisserie",
           "nom": "Des Ambassades",
@@ -101,6 +105,7 @@
         },
         {
           "id": "la-savane",
+          "image_type": "ivoirien",
           "categorie": "manger",
           "type": "Restaurant ivoirien",
           "nom": "La Savane d'Afrique",
@@ -116,6 +121,7 @@
         },
         {
           "id": "new-ivoire",
+          "image_type": "ivoirien-2",
           "categorie": "manger",
           "type": "Restaurant ivoirien",
           "nom": "New Ivoire",
@@ -227,6 +233,7 @@
       "lieux": [
         {
           "id": "chez-rama",
+          "image_type": "senegalais-2",
           "categorie": "manger",
           "type": "Restaurant sénégalais",
           "nom": "Chez Rama",
@@ -272,6 +279,7 @@
       "lieux": [
         {
           "id": "bamba-cuisine",
+          "image_type": "senegalais",
           "categorie": "manger",
           "type": "Restaurant sénégalais",
           "nom": "Bamba Cuisine",
@@ -363,6 +371,7 @@
       "lieux": [
         {
           "id": "koite-grill",
+          "image_type": "grillade",
           "categorie": "manger",
           "type": "Restaurant sénégalais",
           "nom": "Koité Grill",
@@ -425,6 +434,7 @@
       "lieux": [
         {
           "id": "tima-african-restaurant",
+          "image_type": "africain",
           "categorie": "manger",
           "type": "Restaurant ouest-africain",
           "nom": "Tima African Restaurant",
