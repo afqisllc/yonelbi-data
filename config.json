@@ -28,7 +28,7 @@
   "telemetrydeck_namespace": "com.afqisllc",
   "formulaires_natifs": true,
   "assistant_actif": false,
-  "nouvel_accueil_actif": false,
+  "nouvel_accueil_actif": true,
   "statistiques_actives": true,
   "api_base": "https://yonelbi-api.afqis.workers.dev"
 }
