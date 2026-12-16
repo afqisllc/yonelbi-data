@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-13",
+  "maj": "2026-12-15",
   "categories": [
     {
       "id": "manger",
@@ -50,12 +50,12 @@
           "nom": "Le Baobab Gouygui",
           "adresse": "120 W 116th St, New York, NY 10026",
           "quartier": "Harlem (Petit Sénégal)",
-          "telephone": "",
-          "site": "",
+          "telephone": "(212) 864-4700",
+          "site": "https://www.lebaobabharlem.com",
           "description": "Petit restaurant sénégalais halal sur la 116e rue, connu pour son thiéboudienne.",
           "description_en": "Small halal Senegalese spot on 116th Street, known for its thieboudienne.",
           "partenaire": false,
-          "verifie_le": "2026-12-12",
+          "verifie_le": "2026-12-15",
           "pays": "SN"
         },
         {
@@ -66,12 +66,12 @@
           "nom": "Africa Kine",
           "adresse": "2267 Adam Clayton Powell Jr Blvd, New York, NY 10027",
           "quartier": "Harlem",
-          "telephone": "",
-          "site": "",
+          "telephone": "(212) 666-9400",
+          "site": "https://africakinenyc.com",
           "description": "Adresse sénégalaise de Harlem depuis 1994 : thiéboudienne, yassa, mafé, dibi.",
           "description_en": "A Senegalese Harlem address since 1994: thieboudienne, yassa, mafé, dibi.",
           "partenaire": false,
-          "verifie_le": "2026-12-12",
+          "verifie_le": "2026-12-15",
           "pays": "SN",
           "notre_selection": true,
           "plats": [
@@ -95,12 +95,12 @@
           "nom": "Des Ambassades",
           "adresse": "2200 Frederick Douglass Blvd, New York, NY 10026",
           "quartier": "Harlem",
-          "telephone": "",
+          "telephone": "(212) 666-0078",
           "site": "",
           "description": "Restaurant franco-sénégalais avec pâtisserie, ouvert dès le petit-déjeuner.",
           "description_en": "French-Senegalese restaurant with a pastry shop, open from breakfast.",
           "partenaire": false,
-          "verifie_le": "2026-12-12",
+          "verifie_le": "2026-12-15",
           "pays": "SN"
         },
         {
@@ -111,12 +111,12 @@
           "nom": "La Savane d'Afrique",
           "adresse": "239 W 116th St, New York, NY 10026",
           "quartier": "Harlem (Petit Sénégal)",
-          "telephone": "",
-          "site": "",
+          "telephone": "(646) 490-4644",
+          "site": "https://www.lasavanerestaurant.com",
           "description": "Cuisine ivoirienne et ouest-africaine : attiéké, foutou, poisson et dibi.",
           "description_en": "Ivorian and West African food: attiéké, foutou, fish and dibi.",
           "partenaire": false,
-          "verifie_le": "2026-12-12",
+          "verifie_le": "2026-12-15",
           "pays": "CI"
         },
         {
@@ -127,12 +127,12 @@
           "nom": "New Ivoire",
           "adresse": "76 E 119th St, New York, NY 10035",
           "quartier": "East Harlem",
-          "telephone": "",
+          "telephone": "(212) 410-5982",
           "site": "",
           "description": "Restaurant ivoirien : poisson braisé, attiéké, alloco, sauce graine. Appelez avant pour les horaires.",
           "description_en": "Ivorian restaurant: braised fish, attiéké, alloco, palm-nut sauce. Call ahead for hours.",
           "partenaire": false,
-          "verifie_le": "2026-12-12",
+          "verifie_le": "2026-12-15",
           "pays": "CI"
         },
         {
