@@ -15,7 +15,8 @@
       "lien_texte": "Appeler l'infoline",
       "lien_texte_en": "Call the info line",
       "ville": "new-york",
-      "epingle": true
+      "epingle": true,
+      "lieu": "259-261 W 123rd St, Harlem"
     },
     {
       "id": "proposer-evenement",
