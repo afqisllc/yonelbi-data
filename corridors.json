@@ -36,7 +36,8 @@
           "#E31B23"
         ]
       },
-      "ordre": 1
+      "ordre": 1,
+      "affiche": true
     },
     {
       "code": "CI",
@@ -53,7 +54,8 @@
           "#009E60"
         ]
       },
-      "ordre": 2
+      "ordre": 2,
+      "affiche": true
     },
     {
       "code": "TG",
@@ -73,7 +75,8 @@
         ],
         "simplifie": true
       },
-      "ordre": 3
+      "ordre": 3,
+      "affiche": true
     },
     {
       "code": "ML",
@@ -90,7 +93,8 @@
           "#CE1126"
         ]
       },
-      "ordre": 4
+      "ordre": 4,
+      "affiche": true
     },
     {
       "code": "BF",
@@ -106,7 +110,8 @@
           "#009E49"
         ]
       },
-      "ordre": 5
+      "ordre": 5,
+      "affiche": true
     },
     {
       "code": "BJ",
@@ -124,7 +129,8 @@
         ],
         "simplifie": true
       },
-      "ordre": 6
+      "ordre": 6,
+      "affiche": true
     },
     {
       "code": "NE",
@@ -141,7 +147,8 @@
           "#0DB02B"
         ]
       },
-      "ordre": 7
+      "ordre": 7,
+      "affiche": true
     },
     {
       "code": "GW",
@@ -159,7 +166,8 @@
         ],
         "simplifie": true
       },
-      "ordre": 8
+      "ordre": 8,
+      "affiche": false
     },
     {
       "code": "CM",
@@ -176,7 +184,8 @@
           "#FCD116"
         ]
       },
-      "ordre": 9
+      "ordre": 9,
+      "affiche": false
     },
     {
       "code": "CG",
@@ -194,7 +203,8 @@
         ],
         "simplifie": true
       },
-      "ordre": 10
+      "ordre": 10,
+      "affiche": false
     },
     {
       "code": "GA",
@@ -211,7 +221,8 @@
           "#3A75C4"
         ]
       },
-      "ordre": 11
+      "ordre": 11,
+      "affiche": false
     },
     {
       "code": "TD",
@@ -228,7 +239,8 @@
           "#C60C30"
         ]
       },
-      "ordre": 12
+      "ordre": 12,
+      "affiche": false
     },
     {
       "code": "CF",
@@ -247,7 +259,8 @@
         ],
         "simplifie": true
       },
-      "ordre": 13
+      "ordre": 13,
+      "affiche": false
     },
     {
       "code": "GQ",
@@ -264,7 +277,8 @@
           "#E32118"
         ]
       },
-      "ordre": 14
+      "ordre": 14,
+      "affiche": false
     },
     {
       "code": "GN",
@@ -281,7 +295,8 @@
           "#009460"
         ]
       },
-      "ordre": 15
+      "ordre": 15,
+      "affiche": true
     },
     {
       "code": "CD",
@@ -299,7 +314,8 @@
         ],
         "simplifie": true
       },
-      "ordre": 16
+      "ordre": 16,
+      "affiche": false
     },
     {
       "code": "MG",
@@ -317,7 +333,8 @@
         ],
         "simplifie": true
       },
-      "ordre": 17
+      "ordre": 17,
+      "affiche": false
     },
     {
       "code": "KM",
@@ -335,7 +352,8 @@
           "#3A75C4"
         ]
       },
-      "ordre": 18
+      "ordre": 18,
+      "affiche": false
     },
     {
       "code": "DJ",
@@ -352,7 +370,8 @@
         ],
         "simplifie": true
       },
-      "ordre": 19
+      "ordre": 19,
+      "affiche": false
     },
     {
       "code": "BI",
@@ -369,7 +388,8 @@
         ],
         "simplifie": true
       },
-      "ordre": 20
+      "ordre": 20,
+      "affiche": false
     },
     {
       "code": "RW",
@@ -387,7 +407,8 @@
           "#20603D"
         ]
       },
-      "ordre": 21
+      "ordre": 21,
+      "affiche": false
     },
     {
       "code": "MR",
@@ -404,7 +425,8 @@
           "#CD2A3E"
         ]
       },
-      "ordre": 22
+      "ordre": 22,
+      "affiche": true
     }
   ],
   "corridors": [
