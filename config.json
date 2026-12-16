@@ -30,5 +30,7 @@
   "assistant_actif": false,
   "nouvel_accueil_actif": true,
   "statistiques_actives": true,
-  "api_base": "https://yonelbi-api.afqis.workers.dev"
+  "api_base": "https://yonelbi-api.afqis.workers.dev",
+  "logement_actif": true,
+  "logement_offres_actif": true
 }
