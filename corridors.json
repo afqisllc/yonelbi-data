@@ -481,6 +481,13 @@
       "vers": "CM",
       "ouvert": false,
       "note": "Corridor test : prix et partenaires à valider par Mansour avant ouverture."
+    },
+    {
+      "id": "US-GM",
+      "de": "US",
+      "vers": "GM",
+      "ouvert": false,
+      "note": "Gambie (GMD) : s'ouvre après la section 69 de l'app et l'OK de Mansour sur TestFlight."
     }
   ],
   "mise_a_jour_conseillee": 0

@@ -19,6 +19,11 @@
       "orange",
       "mtn",
       "moov"
+    ],
+    "GM": [
+      "wave",
+      "qmoney",
+      "afrimoney"
     ]
   },
   "operateurs_par_pays_note": "Moyens de réception proposés dans les filtres « Je reçois sur », par pays. MTN et Moov n'existent pas au Sénégal.",
