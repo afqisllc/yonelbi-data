@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-17T06:40:00Z",
+  "maj": "2026-12-17T15:25:00Z",
   "items": [
     {
       "id": "concert-fallou-family-2026-12-24",
@@ -17,23 +17,6 @@
       "ville": "new-york",
       "epingle": true,
       "lieu": "259-261 W 123rd St, Harlem"
-    },
-    {
-      "id": "gala-guinea-nouvel-an-2026-12-31",
-      "tag": "Événement",
-      "titre": "Guinea New Year's Eve Gala 2026",
-      "texte": "Le jeudi 31 décembre au Castle Royale, 92 Waverly St, Yonkers, NY 10701. Artiste invité : Azaya. Places limitées. Contact : 347-733-9323 ou (516) 201-8115.",
-      "titre_en": "Guinea New Year's Eve Gala 2026",
-      "texte_en": "Thursday, December 31 at Castle Royale, 92 Waverly St, Yonkers, NY 10701. Guest artist: Azaya. Limited seats. Contact: 347-733-9323 or (516) 201-8115.",
-      "date": "2026-12-31",
-      "expire": "2027-01-01",
-      "image": "https://afqisllc.github.io/yonelbi-data/images/sondel/gala-guinea-nouvel-an-2026-12-31.jpg",
-      "lien": "tel:+13477339323",
-      "lien_texte": "Appeler l'organisateur",
-      "lien_texte_en": "Call the organizer",
-      "ville": "new-york",
-      "epingle": false,
-      "lieu": "Castle Royale, 92 Waverly St, Yonkers"
     },
     {
       "id": "proposer-evenement",
