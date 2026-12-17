@@ -210,7 +210,7 @@
           "image_type": "epicerie",
           "type": "Épicerie et boucherie halal sénégalaise",
           "quartier": "Harlem (Petit Sénégal)",
-          "telephone": "",
+          "telephone": "(212) 933-0374",
           "site": "",
           "partenaire": false,
           "verifie_le": "2026-12-17",
@@ -220,14 +220,16 @@
           "adresse": "251 W 116th St, New York, NY 10026",
           "pays": "SN",
           "description": "Épicerie sénégalaise au cœur du Petit Sénégal : viande et poisson halal, araw, couscous de mil, sirop de bouye, café épicé, huile de palme.",
-          "description_en": "Senegalese grocery in the heart of Little Senegal: halal meat and fish, araw, millet couscous, baobab syrup, spiced coffee, palm oil."
+          "description_en": "Senegalese grocery in the heart of Little Senegal: halal meat and fish, araw, millet couscous, baobab syrup, spiced coffee, palm oil.",
+          "horaires": "Tous les jours, 9 h – minuit",
+          "horaires_en": "Every day, 9 am – midnight"
         },
         {
           "categorie": "epicerie",
           "image_type": "epicerie",
           "type": "Épicerie africaine",
           "quartier": "Longwood, Bronx",
-          "telephone": "",
+          "telephone": "(718) 620-1935",
           "site": "",
           "partenaire": false,
           "verifie_le": "2026-12-17",
@@ -237,23 +239,27 @@
           "adresse": "1339 Prospect Ave, Store 1, Bronx, NY 10459",
           "pays": "CI",
           "description": "Épicerie africaine du Bronx, produits de plusieurs pays d'Afrique de l'Ouest à petits prix.",
-          "description_en": "African grocery in the Bronx, West African products from several countries at low prices."
+          "description_en": "African grocery in the Bronx, West African products from several countries at low prices.",
+          "horaires": "Tous les jours, 10 h – 21 h",
+          "horaires_en": "Every day, 10 am – 9 pm"
         },
         {
           "categorie": "epicerie",
           "image_type": "epicerie",
           "type": "Épicerie africaine",
           "quartier": "Bathgate, Bronx",
-          "telephone": "",
+          "telephone": "(347) 820-7444",
           "site": "",
           "partenaire": false,
           "verifie_le": "2026-12-17",
           "notre_selection": false,
           "id": "assaha-african-market",
           "nom": "Assaha African Center and Market",
-          "adresse": "2388 Washington Ave, Bronx, NY",
+          "adresse": "2383 Washington Ave, Bronx, NY 10458",
           "description": "Épicerie et boutique africaine du Bronx (alimentation, beauté, bijoux), tenue par une commerçante guinéenne.",
-          "description_en": "African grocery and shop in the Bronx (food, beauty, jewelry), run by a Guinean owner."
+          "description_en": "African grocery and shop in the Bronx (food, beauty, jewelry), run by a Guinean owner.",
+          "horaires": "Tous les jours, 10 h – 21 h",
+          "horaires_en": "Every day, 10 am – 9 pm"
         }
       ]
     },
