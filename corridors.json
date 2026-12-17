@@ -486,8 +486,8 @@
       "id": "US-GM",
       "de": "US",
       "vers": "GM",
-      "ouvert": false,
-      "note": "Gambie (GMD) : s'ouvre après la section 69 de l'app et l'OK de Mansour sur TestFlight."
+      "ouvert": true,
+      "note": "Gambie (GMD) ouverte le 17 déc. 2026 à la demande de Mansour : taux Taptap 69,50 vérifié sur sa capture."
     }
   ],
   "mise_a_jour_conseillee": 0
