@@ -384,7 +384,11 @@
       "date": "2027-03-10",
       "provisoire": true,
       "conseil": "Date à confirmer selon l'observation du croissant lunaire.",
-      "conseil_en": "Date to be confirmed by moon sighting."
+      "conseil_en": "Date to be confirmed by moon sighting.",
+      "destinations": [
+        "dakar",
+        "abidjan"
+      ]
     },
     {
       "id": "tabaski-2027",
@@ -393,7 +397,11 @@
       "date": "2027-05-16",
       "provisoire": true,
       "conseil": "Période très demandée : réservez tôt. Date à confirmer selon le croissant lunaire.",
-      "conseil_en": "Peak period: book early. Date to be confirmed by moon sighting."
+      "conseil_en": "Peak period: book early. Date to be confirmed by moon sighting.",
+      "destinations": [
+        "dakar",
+        "abidjan"
+      ]
     },
     {
       "id": "vacances-ete",

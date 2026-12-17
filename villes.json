@@ -88,7 +88,8 @@
           "description": "Association d'entraide de la communauté sénégalaise aux États-Unis.",
           "description_en": "Mutual-aid association for the Senegalese community in the US.",
           "partenaire": false,
-          "verifie_le": "2026-12-12"
+          "verifie_le": "2026-12-12",
+          "pays": "SN"
         },
         {
           "id": "masjid-aqsa",
@@ -102,7 +103,8 @@
           "description": "Mosquée fréquentée en grande partie par la communauté ouest-africaine et sénégalaise.",
           "description_en": "Mosque attended largely by the West African and Senegalese community.",
           "partenaire": false,
-          "verifie_le": "2026-12-12"
+          "verifie_le": "2026-12-12",
+          "pays": "SN"
         },
         {
           "id": "marche-malcolm-shabazz",
