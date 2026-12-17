@@ -4,7 +4,7 @@
   "note": "Réglages généraux de l'app Yonelbi. Règle B : ne jamais renommer ni supprimer un champ, ne jamais changer son type ; seulement en ajouter. Voir README.md.",
   "version_min_conseillee": "1.0.0",
   "build_min_conseille": 6,
-  "app_publiee": false,
+  "app_publiee": true,
   "app_store_url": "https://apps.apple.com/app/id6846295694",
   "lien_partage": "https://yonelbi.com",
   "message_partage": "Tu envoies 200 $ au pays ? Compare d'abord sur Yonelbi, c'est gratuit : {lien}",
