@@ -77,7 +77,7 @@
           "partenaire": false,
           "verifie_le": "2026-12-15",
           "pays": "SN",
-          "notre_selection": true,
+          "notre_selection": false,
           "plats": [
             "Thiéboudienne",
             "Yassa poulet",
@@ -248,7 +248,7 @@
           "partenaire": false,
           "verifie_le": "2026-12-13",
           "pays": "SN",
-          "notre_selection": true,
+          "notre_selection": false,
           "plats": [
             "Thiébou djeun",
             "Yassa",
@@ -417,7 +417,7 @@
           ],
           "instagram": "koitegrill",
           "pays": "SN",
-          "notre_selection": true,
+          "notre_selection": false,
           "plats": [
             "Dibi d'agneau"
           ],
