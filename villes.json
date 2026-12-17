@@ -59,6 +59,24 @@
           "a_la_une": true
         },
         {
+          "id": "la-savane",
+          "image_type": "ivoirien",
+          "categorie": "manger",
+          "type": "Restaurant ivoirien",
+          "nom": "La Savane d'Afrique",
+          "adresse": "239 W 116th St, New York, NY 10026",
+          "quartier": "Harlem (Petit Sénégal)",
+          "telephone": "(646) 490-4644",
+          "site": "https://www.lasavanerestaurant.com",
+          "description": "Cuisine ivoirienne et ouest-africaine : attiéké, foutou, poisson et dibi.",
+          "description_en": "Ivorian and West African food: attiéké, foutou, fish and dibi.",
+          "partenaire": false,
+          "verifie_le": "2026-12-15",
+          "pays": "CI",
+          "horaires": "Tous les jours, 12 h – 1 h",
+          "horaires_en": "Every day, 12 pm – 1 am"
+        },
+        {
           "id": "association-senegalais-amerique",
           "categorie": "communaute",
           "type": "Association",
