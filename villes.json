@@ -132,7 +132,8 @@
           "description": "Passeports et démarches pour les Sénégalais. Souvent fermé les jours fériés : appelez avant.",
           "description_en": "Passports and paperwork for Senegalese nationals. Often closed on holidays: call ahead.",
           "partenaire": false,
-          "verifie_le": "2026-12-12"
+          "verifie_le": "2026-12-12",
+          "pays": "SN"
         },
         {
           "id": "consulat-cote-divoire",
@@ -146,7 +147,8 @@
           "description": "Passeports, visas et démarches pour les Ivoiriens.",
           "description_en": "Passports, visas and paperwork for Ivorian nationals.",
           "partenaire": false,
-          "verifie_le": "2026-12-12"
+          "verifie_le": "2026-12-12",
+          "pays": "CI"
         }
       ]
     },
