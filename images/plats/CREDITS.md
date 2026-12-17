@@ -16,3 +16,7 @@ Photos libres d'usage, recadrées en 4:3 et en carré. L'app écrit toujours « 
 | `epicerie-2.jpg`, `epicerie-2-carre.jpg` | Étal de fruits et légumes en Ouganda | Ivan Sabayuki | https://unsplash.com/photos/abundant-fresh-fruits-and-vegetables-at-an-outdoor-market-2WmVYrCwEKg | [Licence Unsplash](https://unsplash.com/license) | 2026-12-15 |
 | `grillade.jpg`, `grillade-carre.jpg` | Côtelettes d'agneau grillées | Diego Arenas de Rodrigo | https://unsplash.com/photos/a-close-up-of-grilled-lamb-chops-on-a-platter-V65tvNj3GXI | [Licence Unsplash](https://unsplash.com/license) | 2026-12-15 |
 | `grillade-2.jpg`, `grillade-2-carre.jpg` | Brochettes et plantains au charbon, Douala | Edouard TAMBA | https://unsplash.com/photos/grilled-meat-on-charcoal-grill-4jRyugKbQdw | [Licence Unsplash](https://unsplash.com/license) | 2026-12-15 |
+
+## Illustrations des services (dessinées pour Yonelbi)
+
+`service-immigration`, `service-sante`, `service-impots`, `service-anglais`, `service-tresses` (et leurs versions `-carre`) : illustrations originales dessinées par code pour Yonelbi le 2026-12-17. Aucune photo ni image tierce. La croix de `service-sante` est verte, jamais rouge : la croix rouge sur fond blanc est un emblème protégé.

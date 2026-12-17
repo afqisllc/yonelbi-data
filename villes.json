@@ -286,7 +286,8 @@
           "description": "Aide juridique gratuite et sûre pour l'immigration, payée par la Ville, quel que soit votre statut. Vous pouvez aussi appeler le 311 et dire « ActionNYC ».",
           "description_en": "Free, safe immigration legal help paid for by the City, whatever your status. You can also call 311 and say \"ActionNYC\".",
           "horaires": "Lun.–ven. 9 h – 18 h",
-          "horaires_en": "Mon–Fri 9 am – 6 pm"
+          "horaires_en": "Mon–Fri 9 am – 6 pm",
+          "image_type": "service-immigration"
         },
         {
           "categorie": "services",
@@ -301,7 +302,8 @@
           "quartier": "Plusieurs centres dans la ville",
           "telephone": "(646) 664-9400",
           "description": "Service gratuit et confidentiel de l'université CUNY : citoyenneté, carte verte, renouvellement de documents.",
-          "description_en": "Free, confidential service from CUNY: citizenship, green cards, document renewals."
+          "description_en": "Free, confidential service from CUNY: citizenship, green cards, document renewals.",
+          "image_type": "service-immigration"
         },
         {
           "categorie": "services",
@@ -318,7 +320,8 @@
           "description": "Association de Harlem pour les nouveaux arrivants africains : aide juridique gratuite, santé, logement, accompagnement social.",
           "description_en": "Harlem nonprofit for African newcomers: free legal help, health, housing and social support.",
           "horaires": "Lun.–ven. 9 h – 17 h",
-          "horaires_en": "Mon–Fri 9 am – 5 pm"
+          "horaires_en": "Mon–Fri 9 am – 5 pm",
+          "image_type": "service-immigration"
         },
         {
           "categorie": "services",
@@ -335,7 +338,8 @@
           "description": "Programme santé de la Ville pour ceux qui n'ont pas d'assurance : soins gratuits ou à bas prix selon vos revenus, quel que soit votre statut.",
           "description_en": "City health program for people without insurance: free or low-cost care based on income, whatever your status.",
           "horaires": "Ligne ouverte 24 h/24, 7 j/7",
-          "horaires_en": "Phone line open 24/7"
+          "horaires_en": "Phone line open 24/7",
+          "image_type": "service-sante"
         },
         {
           "categorie": "services",
@@ -352,7 +356,8 @@
           "description": "Déclaration d'impôts gratuite avec des bénévoles certifiés par l'IRS, sous conditions de revenus. Appelez le 311 et demandez « tax preparation ».",
           "description_en": "Free tax filing with IRS-certified volunteers, within income limits. Call 311 and ask for \"tax preparation\".",
           "horaires": "Saison principale : janvier – avril",
-          "horaires_en": "Main season: January – April"
+          "horaires_en": "Main season: January – April",
+          "image_type": "service-impots"
         },
         {
           "categorie": "services",
@@ -367,7 +372,8 @@
           "quartier": "Bronx, Manhattan, Staten Island",
           "telephone": "",
           "description": "Cours d'anglais gratuits pour adultes, en ligne ou en bibliothèque, sans papiers à fournir. Inscription : ESOL@nypl.org.",
-          "description_en": "Free English classes for adults, online or at the library, no documents needed. Sign up: ESOL@nypl.org."
+          "description_en": "Free English classes for adults, online or at the library, no documents needed. Sign up: ESOL@nypl.org.",
+          "image_type": "service-anglais"
         },
         {
           "categorie": "services",
@@ -382,7 +388,8 @@
           "quartier": "Harlem",
           "telephone": "(646) 407-8402",
           "description": "Salon de tresses africaines sur la 125th St : box braids, nattes, locks.",
-          "description_en": "African braiding salon on 125th St: box braids, cornrows, locs."
+          "description_en": "African braiding salon on 125th St: box braids, cornrows, locs.",
+          "image_type": "service-tresses"
         },
         {
           "categorie": "services",
@@ -397,7 +404,8 @@
           "quartier": "Harlem (Petit Sénégal)",
           "telephone": "(347) 469-5470",
           "description": "Salon de tresses africaines dans le Petit Sénégal.",
-          "description_en": "African braiding salon in Little Senegal."
+          "description_en": "African braiding salon in Little Senegal.",
+          "image_type": "service-tresses"
         },
         {
           "categorie": "services",
@@ -412,7 +420,8 @@
           "quartier": "Harlem",
           "telephone": "(929) 309-9042",
           "description": "Salon de tresses africaines sur la 125th St : box braids, nattes, tresses Fulani.",
-          "description_en": "African braiding salon on 125th St: box braids, cornrows, Fulani braids."
+          "description_en": "African braiding salon on 125th St: box braids, cornrows, Fulani braids.",
+          "image_type": "service-tresses"
         }
       ]
     },
