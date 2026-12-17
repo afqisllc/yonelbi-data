@@ -216,6 +216,22 @@
           "partenaire": false,
           "verifie_le": "2026-12-17",
           "pays": "GM"
+        },
+        {
+          "id": "atlanta-meat-fish-market",
+          "image_type": "senegalais",
+          "categorie": "manger",
+          "type": "Restaurant sénégambien",
+          "nom": "Atlanta Meat & Fish Market",
+          "adresse": "3131 Campbellton Rd SW, Suite N, Atlanta, GA",
+          "quartier": "Southwest Atlanta",
+          "telephone": "",
+          "site": "",
+          "description": "Cuisine sénégalaise et gambienne (riz jollof, dibi, poisson grillé), avec une petite épicerie africaine.",
+          "description_en": "Senegalese and Gambian cooking (jollof rice, dibi, grilled fish), with a small African grocery.",
+          "partenaire": false,
+          "verifie_le": "2026-12-17",
+          "pays": "SN"
         }
       ]
     },
