@@ -34,13 +34,15 @@
           "nom": "Pikine",
           "adresse": "243 W 116th St, New York, NY 10026",
           "quartier": "Harlem (Petit Sénégal)",
-          "telephone": "",
+          "telephone": "(646) 922-7015",
           "site": "",
           "description": "Cuisine sénégalaise au cœur du Petit Sénégal : thiéboudienne, thiébou yapp, dibi.",
           "description_en": "Senegalese food in the heart of Little Senegal: thieboudienne, thiebou yapp, dibi.",
           "partenaire": false,
           "verifie_le": "2026-12-12",
-          "pays": "SN"
+          "pays": "SN",
+          "horaires": "Tous les jours, 12 h – minuit",
+          "horaires_en": "Every day, 12 pm – midnight"
         },
         {
           "id": "le-baobab-gouygui",
@@ -56,7 +58,9 @@
           "description_en": "Small halal Senegalese spot on 116th Street, known for its thieboudienne.",
           "partenaire": false,
           "verifie_le": "2026-12-15",
-          "pays": "SN"
+          "pays": "SN",
+          "horaires": "Tous les jours, 13 h – 1 h",
+          "horaires_en": "Every day, 1 pm – 1 am"
         },
         {
           "id": "africa-kine",
@@ -85,7 +89,9 @@
             "Chicken yassa",
             "Mafé",
             "Dibi"
-          ]
+          ],
+          "horaires": "Tous les jours, 13 h – 1 h 30",
+          "horaires_en": "Every day, 1 pm – 1:30 am"
         },
         {
           "id": "des-ambassades",
@@ -101,7 +107,9 @@
           "description_en": "French-Senegalese restaurant with a pastry shop, open from breakfast.",
           "partenaire": false,
           "verifie_le": "2026-12-15",
-          "pays": "SN"
+          "pays": "SN",
+          "horaires": "Lun.–ven. 7 h – minuit ; sam.–dim. 8 h – minuit",
+          "horaires_en": "Mon–Fri 7 am – midnight; Sat–Sun 8 am – midnight"
         },
         {
           "id": "la-savane",
@@ -117,7 +125,9 @@
           "description_en": "Ivorian and West African food: attiéké, foutou, fish and dibi.",
           "partenaire": false,
           "verifie_le": "2026-12-15",
-          "pays": "CI"
+          "pays": "CI",
+          "horaires": "Tous les jours, 12 h – 1 h",
+          "horaires_en": "Every day, 12 pm – 1 am"
         },
         {
           "id": "new-ivoire",
