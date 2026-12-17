@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-13",
+  "maj": "2026-12-17",
   "destinations": [
     {
       "id": "dakar",
@@ -18,6 +18,15 @@
       "code": "ABJ",
       "vols_url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20ABJ",
       "infos_officielles_url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/CotedIvoire.html"
+    },
+    {
+      "id": "banjul",
+      "nom": "Banjul",
+      "pays": "Gambie",
+      "aeroport": "Aéroport international de Banjul",
+      "code": "BJL",
+      "vols_url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20BJL",
+      "infos_officielles_url": "https://travel.state.gov/en/international-travel/travel-advisories/the-gambia.html"
     }
   ],
   "checklist": [
@@ -25,7 +34,8 @@
       "id": "passeport",
       "destinations": [
         "dakar",
-        "abidjan"
+        "abidjan",
+        "banjul"
       ],
       "titre": "Passeport valide",
       "texte": "Vérifiez la date d'expiration de votre passeport bien avant le départ. Certains pays exigent une validité de 6 mois à l'entrée.",
@@ -51,7 +61,8 @@
       "id": "conditions-entree",
       "destinations": [
         "dakar",
-        "abidjan"
+        "abidjan",
+        "banjul"
       ],
       "titre": "Conditions d'entrée",
       "texte": "Les conditions (visa, validité du passeport, vaccins) dépendent de votre nationalité. Vérifiez-les sur une source officielle avant de réserver.",
@@ -66,7 +77,8 @@
       "id": "vaccins",
       "destinations": [
         "dakar",
-        "abidjan"
+        "abidjan",
+        "banjul"
       ],
       "titre": "Vaccins et certificat",
       "texte": "Un certificat de vaccination contre la fièvre jaune peut être exigé à l'arrivée selon le pays. Gardez votre carnet jaune avec votre passeport.",
@@ -81,7 +93,8 @@
       "id": "assurance",
       "destinations": [
         "dakar",
-        "abidjan"
+        "abidjan",
+        "banjul"
       ],
       "titre": "Assurance voyage",
       "texte": "Vérifiez si votre assurance santé vous couvre à l'étranger, sinon prenez une assurance voyage.",
@@ -106,7 +119,8 @@
       "id": "bagages",
       "destinations": [
         "dakar",
-        "abidjan"
+        "abidjan",
+        "banjul"
       ],
       "titre": "Trop de bagages ?",
       "texte": "Envoyez le surplus avec un GP ou un cargo plutôt que de payer l'excédent.",
@@ -119,7 +133,8 @@
       "id": "enregistrement",
       "destinations": [
         "dakar",
-        "abidjan"
+        "abidjan",
+        "banjul"
       ],
       "titre": "Enregistrement en ligne",
       "texte": "Enregistrez-vous en ligne auprès de votre compagnie la veille du départ.",
