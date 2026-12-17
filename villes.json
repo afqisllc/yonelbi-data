@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-15",
+  "maj": "2026-12-17",
   "categories": [
     {
       "id": "manger",
@@ -200,6 +200,22 @@
           ],
           "horaires": "Dim.–jeu. 11 h 30 – 22 h ; ven.–sam. 11 h 30 – 23 h",
           "horaires_en": "Sun–Thu 11:30 am – 10 pm; Fri–Sat 11:30 am – 11 pm"
+        },
+        {
+          "id": "manding-cafe",
+          "image_type": "africain",
+          "categorie": "manger",
+          "type": "Restaurant gambien",
+          "nom": "Manding Cafe",
+          "adresse": "5145 Old National Hwy, College Park, GA 30349",
+          "quartier": "Old National (College Park)",
+          "telephone": "",
+          "site": "",
+          "description": "Cuisine gambienne familiale : riz jollof, grillades, plats mijotés.",
+          "description_en": "Family-run Gambian cooking: jollof rice, grilled meats, stews.",
+          "partenaire": false,
+          "verifie_le": "2026-12-17",
+          "pays": "GM"
         }
       ]
     },
@@ -263,6 +279,22 @@
           ],
           "note": "Les deux adresses sont dans le Maryland (région de Washington DC).",
           "note_en": "Both locations are in Maryland (Washington DC area)."
+        },
+        {
+          "id": "mansa-kunda",
+          "image_type": "africain",
+          "categorie": "manger",
+          "type": "Restaurant gambien",
+          "nom": "Mansa Kunda",
+          "adresse": "8000 Flower Ave, Takoma Park, MD 20912",
+          "quartier": "Takoma Park (Maryland)",
+          "telephone": "",
+          "site": "https://mansakunda.com",
+          "description": "Cuisine gambienne et ouest-africaine faite maison.",
+          "description_en": "Homemade Gambian and West African cuisine.",
+          "partenaire": false,
+          "verifie_le": "2026-12-17",
+          "pays": "GM"
         }
       ]
     }
