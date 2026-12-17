@@ -313,31 +313,6 @@
       ]
     },
     {
-      "id": "philadelphie",
-      "nom": "Philadelphie",
-      "nom_en": "Philadelphia",
-      "etat": "PA",
-      "depuis_new_york": [
-        {
-          "mode": "train",
-          "libelle": "Train (Amtrak)",
-          "libelle_en": "Train (Amtrak)",
-          "url": "https://www.amtrak.com",
-          "duree": "environ 1 h 30",
-          "duree_en": "about 1.5 h"
-        },
-        {
-          "mode": "bus",
-          "libelle": "Bus (comparateur)",
-          "libelle_en": "Bus (compare)",
-          "url": "https://www.wanderu.com",
-          "duree": "environ 2 h",
-          "duree_en": "about 2 h"
-        }
-      ],
-      "lieux": []
-    },
-    {
       "id": "washington",
       "nom": "Washington DC et environs",
       "nom_en": "Washington DC and area",
