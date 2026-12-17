@@ -33,5 +33,7 @@
   "api_base": "https://yonelbi-api.afqis.workers.dev",
   "logement_actif": true,
   "logement_offres_actif": true,
-  "logement_offres_ouvertes": true
+  "logement_offres_ouvertes": true,
+  "services_actif": false,
+  "sondel_epiceries_actif": false
 }
