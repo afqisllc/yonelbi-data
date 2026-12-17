@@ -283,11 +283,27 @@
           "adresse": "",
           "quartier": "Toute la ville (par téléphone)",
           "telephone": "1-800-354-0365",
-          "description": "Aide juridique gratuite et sûre pour l'immigration, payée par la Ville, quel que soit votre statut. Vous pouvez aussi appeler le 311 et dire « ActionNYC ».",
-          "description_en": "Free, safe immigration legal help paid for by the City, whatever your status. You can also call 311 and say \"ActionNYC\".",
+          "description": "Aide juridique gratuite et sûre pour l'immigration, payée par la Ville, quel que soit votre statut. Services : consultation juridique gratuite, citoyenneté, renouvellement de carte verte, DACA, TPS, dans votre langue. Appelez le 1-800-354-0365, ou le 311 en disant « ActionNYC ».",
+          "description_en": "Free, safe immigration legal help paid for by the City, whatever your status. Services: free legal consultation, citizenship, green card renewal, DACA, TPS, in your language. Call 1-800-354-0365, or 311 and say \"ActionNYC\".",
           "horaires": "Lun.–ven. 9 h – 18 h",
           "horaires_en": "Mon–Fri 9 am – 6 pm",
-          "image_type": "service-immigration"
+          "image_type": "service-immigration",
+          "services": [
+            "Consultation juridique gratuite",
+            "Citoyenneté",
+            "Renouvellement de carte verte",
+            "DACA",
+            "TPS",
+            "Dans votre langue"
+          ],
+          "services_en": [
+            "Free legal consultation",
+            "Citizenship",
+            "Green card renewal",
+            "DACA",
+            "TPS",
+            "In your language"
+          ]
         },
         {
           "categorie": "services",
@@ -301,9 +317,29 @@
           "adresse": "",
           "quartier": "Plusieurs centres dans la ville",
           "telephone": "(646) 664-9400",
-          "description": "Service gratuit et confidentiel de l'université CUNY : citoyenneté, carte verte, renouvellement de documents.",
-          "description_en": "Free, confidential service from CUNY: citizenship, green cards, document renewals.",
-          "image_type": "service-immigration"
+          "description": "Service gratuit et confidentiel de l'université CUNY, ouvert à tous (pas besoin d'être étudiant). Services : naturalisation, ajustement de statut, demandes pour la famille, renouvellement de documents, loterie DV, visa de fiancé(e), DACA. Rendez-vous en personne ou à distance.",
+          "description_en": "Free, confidential service from CUNY, open to everyone (no need to be a student). Services: naturalization, adjustment of status, family petitions, document renewals, Diversity Visa lottery, fiancé visas, DACA. In-person or remote appointments.",
+          "image_type": "service-immigration",
+          "horaires": "Sur rendez-vous : appel, ou SMS au 929-334-3784",
+          "horaires_en": "By appointment: call, or text 929-334-3784",
+          "services": [
+            "Naturalisation",
+            "Ajustement de statut",
+            "Demandes pour la famille",
+            "Renouvellement de documents",
+            "Loterie DV",
+            "Visa de fiancé(e)",
+            "DACA"
+          ],
+          "services_en": [
+            "Naturalization",
+            "Adjustment of status",
+            "Family petitions",
+            "Document renewals",
+            "Diversity Visa lottery",
+            "Fiancé visas",
+            "DACA"
+          ]
         },
         {
           "categorie": "services",
@@ -317,11 +353,27 @@
           "adresse": "429 W 127th St, New York, NY 10027",
           "quartier": "Harlem",
           "telephone": "(212) 222-3882",
-          "description": "Association de Harlem pour les nouveaux arrivants africains : aide juridique gratuite, santé, logement, accompagnement social.",
-          "description_en": "Harlem nonprofit for African newcomers: free legal help, health, housing and social support.",
+          "description": "Association de Harlem pour les nouveaux arrivants africains, depuis 1981. Services : aide juridique pour l'immigration, dépistages santé, aide au logement, accompagnement social, traduction, soutien psychologique. Sans rendez-vous ou sur rendez-vous.",
+          "description_en": "Harlem nonprofit for African newcomers since 1981. Services: immigration legal help, health screenings, housing help, case management, translation, mental health support. Walk-in or by appointment.",
           "horaires": "Lun.–ven. 9 h – 17 h",
           "horaires_en": "Mon–Fri 9 am – 5 pm",
-          "image_type": "service-immigration"
+          "image_type": "service-immigration",
+          "services": [
+            "Aide juridique pour l'immigration",
+            "Dépistages santé",
+            "Aide au logement",
+            "Accompagnement social",
+            "Traduction",
+            "Soutien psychologique"
+          ],
+          "services_en": [
+            "Immigration legal help",
+            "Health screenings",
+            "Housing help",
+            "Case management",
+            "Translation",
+            "Mental health support"
+          ]
         },
         {
           "categorie": "services",
@@ -335,11 +387,27 @@
           "adresse": "",
           "quartier": "Hôpitaux NYC Health + Hospitals",
           "telephone": "(646) 692-2273",
-          "description": "Programme santé de la Ville pour ceux qui n'ont pas d'assurance : soins gratuits ou à bas prix selon vos revenus, quel que soit votre statut.",
-          "description_en": "City health program for people without insurance: free or low-cost care based on income, whatever your status.",
+          "description": "Programme santé de la Ville pour ceux qui n'ont pas d'assurance. Services : votre médecin traitant, 1er rendez-vous sous 2 semaines, médicaments à bas prix, tarif selon vos revenus dès 0 $, sans cotisation, quel que soit votre statut. Inscription par téléphone ou dans un hôpital NYC Health + Hospitals.",
+          "description_en": "City health program for people without insurance. Services: your own doctor, first visit within 2 weeks, low-cost medicine, income-based fees from $0, no membership fees, whatever your status. Sign up by phone or at any NYC Health + Hospitals site.",
           "horaires": "Ligne ouverte 24 h/24, 7 j/7",
           "horaires_en": "Phone line open 24/7",
-          "image_type": "service-sante"
+          "image_type": "service-sante",
+          "services": [
+            "Médecin traitant",
+            "1er rendez-vous sous 2 semaines",
+            "Médicaments à bas prix",
+            "Tarif selon vos revenus, dès 0 $",
+            "Sans cotisation",
+            "Quel que soit votre statut"
+          ],
+          "services_en": [
+            "Your own doctor",
+            "First visit within 2 weeks",
+            "Low-cost medicine",
+            "Income-based fees from $0",
+            "No membership fees",
+            "Whatever your status"
+          ]
         },
         {
           "categorie": "services",
@@ -353,11 +421,25 @@
           "adresse": "",
           "quartier": "Plus de 100 sites dans la ville",
           "telephone": "311",
-          "description": "Déclaration d'impôts gratuite avec des bénévoles certifiés par l'IRS, sous conditions de revenus. Appelez le 311 et demandez « tax preparation ».",
-          "description_en": "Free tax filing with IRS-certified volunteers, within income limits. Call 311 and ask for \"tax preparation\".",
-          "horaires": "Saison principale : janvier – avril",
-          "horaires_en": "Main season: January – April",
-          "image_type": "service-impots"
+          "description": "Déclaration d'impôts gratuite, sans frais retenus sur votre remboursement. Pour un revenu jusqu'à 97 000 $ avec personnes à charge, ou 68 000 $ sans (montants de la saison 2026, à revérifier en janvier). Appelez le 311 et demandez « tax preparation ».",
+          "description_en": "Free tax filing, with no fees taken from your refund. For income up to $97,000 with dependents, or $68,000 without (2026 season amounts, to be rechecked in January). Call 311 and ask for \"tax preparation\".",
+          "horaires": "Janvier – avril (le 311 répond 24 h/24)",
+          "horaires_en": "January – April (311 answers 24/7)",
+          "image_type": "service-impots",
+          "services": [
+            "Déclaration avec un bénévole certifié IRS",
+            "Déclaration en ligne assistée",
+            "Crédits d'impôt (EITC)",
+            "Aide ITIN dans certains sites",
+            "Vous gardez tout votre remboursement"
+          ],
+          "services_en": [
+            "Filing with an IRS-certified volunteer",
+            "Assisted online filing",
+            "Tax credits (EITC)",
+            "ITIN help at some sites",
+            "You keep your whole refund"
+          ]
         },
         {
           "categorie": "services",
@@ -371,9 +453,25 @@
           "adresse": "",
           "quartier": "Bronx, Manhattan, Staten Island",
           "telephone": "",
-          "description": "Cours d'anglais gratuits pour adultes, en ligne ou en bibliothèque, sans papiers à fournir. Inscription : ESOL@nypl.org.",
-          "description_en": "Free English classes for adults, online or at the library, no documents needed. Sign up: ESOL@nypl.org.",
-          "image_type": "service-anglais"
+          "description": "Cours d'anglais gratuits pour adultes dans les bibliothèques du Bronx, de Manhattan et de Staten Island. Services : niveau débutant à avancé, en ligne ou en bibliothèque, aucun papier demandé. Inscription : ESOL@nypl.org.",
+          "description_en": "Free English classes for adults at libraries in the Bronx, Manhattan and Staten Island. Services: beginner to advanced, online or at the library, no documents needed. Sign up: ESOL@nypl.org.",
+          "image_type": "service-anglais",
+          "horaires": "Inscription par e-mail : ESOL@nypl.org",
+          "horaires_en": "Sign up by email: ESOL@nypl.org",
+          "services": [
+            "Débutant à avancé",
+            "En ligne ou en bibliothèque",
+            "Aucun papier demandé",
+            "Adultes (18 ans et plus)",
+            "Gratuit"
+          ],
+          "services_en": [
+            "Beginner to advanced",
+            "Online or at the library",
+            "No documents needed",
+            "Adults (18+)",
+            "Free"
+          ]
         },
         {
           "categorie": "services",
@@ -387,9 +485,25 @@
           "adresse": "381 W 125th St, New York, NY 10027",
           "quartier": "Harlem",
           "telephone": "(646) 407-8402",
-          "description": "Salon de tresses africaines sur la 125th St : box braids, nattes, locks.",
-          "description_en": "African braiding salon on 125th St: box braids, cornrows, locs.",
-          "image_type": "service-tresses"
+          "description": "Salon de tresses africaines sur la 125th St. Services : tresses (box braids, knotless), nattes, locks, tissages, coiffure enfant. Demandez Nafi.",
+          "description_en": "African braiding salon on 125th St. Services: braids (box, knotless), cornrows, locs, weaves, kids' hair. Ask for Nafi.",
+          "image_type": "service-tresses",
+          "horaires": "Ouvert 7 j/7 : appelez pour les heures",
+          "horaires_en": "Open 7 days: call for hours",
+          "services": [
+            "Tresses (box braids, knotless)",
+            "Nattes",
+            "Locks",
+            "Tissages",
+            "Coiffure enfant"
+          ],
+          "services_en": [
+            "Braids (box, knotless)",
+            "Cornrows",
+            "Locs",
+            "Weaves",
+            "Kids' hair"
+          ]
         },
         {
           "categorie": "services",
@@ -403,9 +517,21 @@
           "adresse": "141 W 116th St, New York, NY 10026",
           "quartier": "Harlem (Petit Sénégal)",
           "telephone": "(347) 469-5470",
-          "description": "Salon de tresses africaines dans le Petit Sénégal.",
-          "description_en": "African braiding salon in Little Senegal.",
-          "image_type": "service-tresses"
+          "description": "Salon de tresses africaines dans le Petit Sénégal. Services : tresses, locks, coiffure enfant.",
+          "description_en": "African braiding salon in Little Senegal. Services: braids, locs, kids' hair.",
+          "image_type": "service-tresses",
+          "horaires": "Sur rendez-vous : appelez",
+          "horaires_en": "By appointment: call",
+          "services": [
+            "Tresses",
+            "Locks",
+            "Coiffure enfant"
+          ],
+          "services_en": [
+            "Braids",
+            "Locs",
+            "Kids' hair"
+          ]
         },
         {
           "categorie": "services",
@@ -419,9 +545,25 @@
           "adresse": "1 W 125th St, New York, NY 10027",
           "quartier": "Harlem",
           "telephone": "(929) 309-9042",
-          "description": "Salon de tresses africaines sur la 125th St : box braids, nattes, tresses Fulani.",
-          "description_en": "African braiding salon on 125th St: box braids, cornrows, Fulani braids.",
-          "image_type": "service-tresses"
+          "description": "Salon de tresses africaines sur la 125th St. Services : tresses (box, Fulani, nattes), locks, tissages, coloration, coupe femme.",
+          "description_en": "African braiding salon on 125th St. Services: braids (box, Fulani, cornrows), locs, weaves, hair coloring, women's haircut.",
+          "image_type": "service-tresses",
+          "horaires": "Lun.–ven. 9 h 30 – 21 h ; sam. 9 h – 22 h ; fermé le dimanche",
+          "horaires_en": "Mon–Fri 9:30 am – 9 pm; Sat 9 am – 10 pm; closed Sunday",
+          "services": [
+            "Tresses (box, Fulani, nattes)",
+            "Locks",
+            "Tissages",
+            "Coloration",
+            "Coupe femme"
+          ],
+          "services_en": [
+            "Braids (box, Fulani, cornrows)",
+            "Locs",
+            "Weaves",
+            "Hair coloring",
+            "Women's haircut"
+          ]
         }
       ]
     },
