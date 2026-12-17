@@ -36,7 +36,7 @@
   "logement_offres_ouvertes": true,
   "services_actif": false,
   "sondel_epiceries_actif": false,
-  "auto_actif": false,
+  "auto_actif": true,
   "auto_annonces_ouvertes": true,
-  "logement_identite_actif": false
+  "logement_identite_actif": true
 }
