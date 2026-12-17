@@ -216,6 +216,218 @@
           "verifie_le": "2026-12-12"
         }
       ]
+    },
+    {
+      "id": "atlanta",
+      "nom": "Atlanta",
+      "nom_en": "Atlanta",
+      "etat": "GA",
+      "depuis_new_york": [
+        {
+          "mode": "avion",
+          "libelle": "Avion",
+          "libelle_en": "Flight",
+          "duree": "environ 2 h 30 de vol",
+          "duree_en": "about 2.5 h flight",
+          "url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20ATL"
+        }
+      ],
+      "lieux": [
+        {
+          "id": "bamba-cuisine",
+          "image_type": "senegalais",
+          "categorie": "manger",
+          "type": "Restaurant sénégalais",
+          "nom": "Bamba Cuisine",
+          "adresse": "3700 Campbellton Rd SW, Suite 1, Atlanta, GA 30311",
+          "quartier": "Southwest Atlanta",
+          "telephone": "(678) 705-9683",
+          "site": "https://www.bambacuisine.com",
+          "description": "Cuisine sénégalaise authentique et jus maison.",
+          "description_en": "Authentic Senegalese cuisine and homemade juices.",
+          "partenaire": false,
+          "verifie_le": "2026-12-13",
+          "pays": "SN",
+          "notre_selection": true,
+          "plats": [
+            "Thiébou djeun",
+            "Yassa",
+            "Mafé",
+            "Dibi",
+            "Soupou kandja"
+          ],
+          "plats_en": [
+            "Thiebou djeun",
+            "Yassa",
+            "Mafé",
+            "Dibi",
+            "Soupou kandja"
+          ],
+          "horaires": "Dim.–jeu. 11 h 30 – 22 h ; ven.–sam. 11 h 30 – 23 h",
+          "horaires_en": "Sun–Thu 11:30 am – 10 pm; Fri–Sat 11:30 am – 11 pm"
+        },
+        {
+          "categorie": "manger",
+          "quartier": "Riverdale",
+          "telephone": "",
+          "site": "",
+          "partenaire": false,
+          "verifie_le": "2026-12-17",
+          "pays": "SN",
+          "notre_selection": false,
+          "id": "saint-louis-cuisine",
+          "image_type": "senegalais-2",
+          "type": "Restaurant sénégalais",
+          "nom": "Saint-Louis Cuisine",
+          "adresse": "5658 Riverdale Rd, Ste V, Atlanta, GA 30349",
+          "description": "Petit restaurant sénégalais, surtout à emporter. Thiébou dienne, attiéké et jus maison (bissap, gingembre, bouye).",
+          "description_en": "Small Senegalese spot, mostly takeout. Thiebou dienne, attieke and homemade juices (bissap, ginger, baobab).",
+          "plats": [
+            "Thiébou dienne",
+            "Attiéké",
+            "Chawarma"
+          ],
+          "plats_en": [
+            "Thiebou dienne",
+            "Attieke",
+            "Shawarma"
+          ]
+        },
+        {
+          "categorie": "manger",
+          "quartier": "Sandy Springs",
+          "telephone": "",
+          "site": "",
+          "partenaire": false,
+          "verifie_le": "2026-12-17",
+          "pays": "SN",
+          "notre_selection": false,
+          "id": "oasis-cafe-grill",
+          "image_type": "grillade",
+          "type": "Restaurant sénégalais",
+          "nom": "Oasis Cafe & Grill",
+          "adresse": "350 Northridge Rd, Atlanta, GA 30350",
+          "description": "Restaurant sénégalais ouvert en 2011, cuisine africaine et américaine, jus sénégalais faits maison.",
+          "description_en": "Senegalese restaurant open since 2011, African and American food, homemade Senegalese juices.",
+          "plats": [],
+          "plats_en": []
+        },
+        {
+          "categorie": "manger",
+          "quartier": "College Park",
+          "telephone": "",
+          "site": "",
+          "partenaire": false,
+          "verifie_le": "2026-12-17",
+          "pays": "SN",
+          "notre_selection": false,
+          "id": "lamp-cuisine",
+          "image_type": "senegalais",
+          "type": "Restaurant sénégalais",
+          "nom": "Lamp Cuisine",
+          "adresse": "4855 Old National Hwy, Suite D, College Park, GA 30337",
+          "description": "Cuisine sénégalaise et africaine : yassa, dibi, dakhine, couscous.",
+          "description_en": "Senegalese and African food: yassa, dibi, dakhine, couscous.",
+          "plats": [
+            "Yassa",
+            "Dibi",
+            "Dakhine",
+            "Couscous"
+          ],
+          "plats_en": [
+            "Yassa",
+            "Dibi",
+            "Dakhine",
+            "Couscous"
+          ]
+        },
+        {
+          "categorie": "manger",
+          "quartier": "Southwest Atlanta",
+          "telephone": "",
+          "site": "",
+          "partenaire": false,
+          "verifie_le": "2026-12-17",
+          "pays": "SN",
+          "notre_selection": false,
+          "id": "atlanta-meat-fish-market",
+          "image_type": "africain",
+          "type": "Restaurant sénégambien et marché",
+          "nom": "Atlanta Meat & Fish Market",
+          "adresse": "3131 Campbellton Rd SW, Ste N, Atlanta, GA",
+          "description": "Restaurant sénégalais-gambien à gauche, marché africain à droite. Riz au gras à l'agneau réputé.",
+          "description_en": "Senegalese-Gambian restaurant on the left, African market on the right. Known for its lamb jollof rice.",
+          "plats": [
+            "Riz au gras (agneau)"
+          ],
+          "plats_en": [
+            "Lamb jollof rice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "washington",
+      "nom": "Washington DC et environs",
+      "nom_en": "Washington DC and area",
+      "etat": "DC",
+      "depuis_new_york": [
+        {
+          "mode": "train",
+          "libelle": "Train (Amtrak)",
+          "libelle_en": "Train (Amtrak)",
+          "url": "https://www.amtrak.com",
+          "duree": "environ 3 h",
+          "duree_en": "about 3 h"
+        },
+        {
+          "mode": "bus",
+          "libelle": "Bus (comparateur)",
+          "libelle_en": "Bus (compare)",
+          "url": "https://www.wanderu.com",
+          "duree": "environ 4 h",
+          "duree_en": "about 4 h"
+        },
+        {
+          "mode": "avion",
+          "libelle": "Avion",
+          "libelle_en": "Flight",
+          "duree": "environ 1 h 15 de vol",
+          "duree_en": "about 1.25 h flight",
+          "url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20Washington"
+        }
+      ],
+      "lieux": [
+        {
+          "id": "koite-grill",
+          "image_type": "grillade",
+          "categorie": "manger",
+          "type": "Restaurant sénégalais",
+          "nom": "Koité Grill",
+          "adresse": "8626 Colesville Rd, Silver Spring, MD 20910",
+          "quartier": "Silver Spring et College Park (Maryland)",
+          "telephone": "",
+          "site": "https://koitegrillmobile.square.site",
+          "description": "Authentic Senegalese Cuisine : cuisine sénégalaise de famille, deux adresses dans la région de Washington DC.",
+          "description_en": "Authentic Senegalese Cuisine: family Senegalese cooking, two locations in the Washington DC area.",
+          "partenaire": false,
+          "verifie_le": "2026-12-13",
+          "autres_adresses": [
+            "4936 Edgewood Rd, College Park, MD 20740"
+          ],
+          "instagram": "koitegrill",
+          "pays": "SN",
+          "notre_selection": true,
+          "plats": [
+            "Dibi d'agneau"
+          ],
+          "plats_en": [
+            "Lamb dibi"
+          ],
+          "note": "Les deux adresses sont dans le Maryland (région de Washington DC).",
+          "note_en": "Both locations are in Maryland (Washington DC area)."
+        }
+      ]
     }
   ],
   "modele_lieu": {
