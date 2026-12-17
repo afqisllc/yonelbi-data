@@ -91,7 +91,8 @@
             "Dibi"
           ],
           "horaires": "Tous les jours, 13 h – 1 h 30",
-          "horaires_en": "Every day, 1 pm – 1:30 am"
+          "horaires_en": "Every day, 1 pm – 1:30 am",
+          "a_la_une": true
         },
         {
           "id": "des-ambassades",
