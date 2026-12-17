@@ -36,11 +36,11 @@
       {
         "id": "sendwave",
         "name": "Sendwave",
-        "rate": 595.88,
+        "rate": 594.0,
         "fee": 0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 595.88,
+        "laterRate": 594.0,
         "laterFee": 0.99,
         "bonusUsd": 0,
         "source": "auto",
@@ -49,7 +49,7 @@
       {
         "id": "worldremit",
         "name": "WorldRemit",
-        "rate": 586.67,
+        "rate": 584.81,
         "fee": 2.99,
         "paused": false,
         "welcomeOffer": false,
@@ -102,7 +102,7 @@
       {
         "id": "xoom",
         "name": "Xoom (PayPal)",
-        "rate": 582.67,
+        "rate": 582.66,
         "fee": 4.99,
         "paused": false,
         "welcomeOffer": false,
@@ -157,11 +157,11 @@
       {
         "id": "sendwave",
         "name": "Sendwave",
-        "rate": 591.09,
+        "rate": 589.22,
         "fee": 0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 591.09,
+        "laterRate": 589.22,
         "laterFee": 0.99,
         "bonusUsd": 0,
         "source": "auto",
@@ -170,7 +170,7 @@
       {
         "id": "worldremit",
         "name": "WorldRemit",
-        "rate": 591.1,
+        "rate": 589.22,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
@@ -210,7 +210,7 @@
       {
         "id": "xoom",
         "name": "Xoom (PayPal)",
-        "rate": 586.61,
+        "rate": 586.59,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
@@ -233,6 +233,65 @@
         "source": "auto",
         "logo": ""
       }
+    ],
+    "GM": [
+      {
+        "id": "taptap",
+        "name": "Taptap Send",
+        "rate": 69.5,
+        "fee": 0,
+        "paused": false,
+        "welcomeOffer": false,
+        "laterRate": null,
+        "laterFee": null,
+        "bonusUsd": 0,
+        "source": "auto",
+        "logo": ""
+      },
+      {
+        "id": "sendwave",
+        "name": "Sendwave",
+        "rate": 69.5,
+        "fee": 0,
+        "paused": false,
+        "welcomeOffer": false,
+        "laterRate": null,
+        "laterFee": null,
+        "bonusUsd": 0,
+        "source": "auto",
+        "logo": ""
+      },
+      {
+        "id": "worldremit",
+        "name": "WorldRemit",
+        "rate": 0,
+        "fee": 0,
+        "paused": false,
+        "welcomeOffer": false,
+        "laterRate": null,
+        "laterFee": null,
+        "bonusUsd": 0,
+        "source": "auto",
+        "logo": ""
+      },
+      {
+        "id": "westernunion",
+        "name": "Western Union",
+        "rate": 67.0,
+        "fee": 0,
+        "paused": false,
+        "welcomeOffer": true,
+        "laterRate": 67.0,
+        "laterFee": 4.99,
+        "bonusUsd": 0,
+        "source": "auto",
+        "logo": ""
+      }
     ]
+  },
+  "currencies": {
+    "SN": "XOF",
+    "CI": "XOF",
+    "GM": "GMD"
   }
 }
