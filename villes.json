@@ -226,7 +226,7 @@
           "categorie": "epicerie",
           "image_type": "epicerie",
           "type": "Épicerie africaine",
-          "quartier": "Bronx",
+          "quartier": "Longwood, Bronx",
           "telephone": "",
           "site": "",
           "partenaire": false,
@@ -234,7 +234,7 @@
           "notre_selection": false,
           "id": "ivoire-african-market",
           "nom": "Ivoire African Market",
-          "adresse": "1339 Prospect Ave, Bronx, NY",
+          "adresse": "1339 Prospect Ave, Store 1, Bronx, NY 10459",
           "pays": "CI",
           "description": "Épicerie africaine du Bronx, produits de plusieurs pays d'Afrique de l'Ouest à petits prix.",
           "description_en": "African grocery in the Bronx, West African products from several countries at low prices."
@@ -252,8 +252,9 @@
           "id": "assaha-african-market",
           "nom": "Assaha African Center and Market",
           "adresse": "2388 Washington Ave, Bronx, NY",
-          "description": "Épicerie et boutique africaine du Bronx, tenue par une commerçante d'Afrique de l'Ouest.",
-          "description_en": "African grocery and shop in the Bronx, run by a West African owner."
+          "description": "Épicerie et boutique africaine du Bronx (alimentation, beauté, bijoux), tenue par une commerçante guinéenne.",
+          "description_en": "African grocery and shop in the Bronx (food, beauty, jewelry), run by a Guinean owner.",
+          "pays": "GN"
         }
       ]
     },
