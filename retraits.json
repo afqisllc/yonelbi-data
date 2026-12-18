@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-15",
+  "maj": "2026-12-17",
   "note": "Modes de retrait par service et par pays. Fichier séparé de prix.json : la vérification quotidienne des prix ne le modifie pas.",
   "operateurs": {
     "wave": "Wave",
@@ -320,6 +320,52 @@
         "verifie_le": "2026-12-13",
         "confirme": false,
         "note": "Sénégal desservi depuis les États-Unis ; portefeuilles, banque et espèces non confirmés par une source officielle."
+      }
+    },
+    "GM": {
+      "taptap": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": [
+              "wave",
+              "qmoney",
+              "afrimoney"
+            ]
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://help.taptapsend.com/en/receiving-countries/how-can-i-send-money-to-the-gambia",
+        "verifie_le": "2026-12-17",
+        "confirme": true,
+        "note": "Retrait en espèces via Easy Financial. Plafonds par envoi : Wave 200 000 GMD, QMoney 25 000, Afrimoney 30 000."
+      },
+      "sendwave": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": [
+              "wave"
+            ]
+          }
+        ],
+        "source": "https://www.sendwave.com/en/countries/gambia/us",
+        "verifie_le": "2026-12-17",
+        "confirme": false,
+        "note": "Sendwave indique envoyer vers les portefeuilles Wave ; à confirmer dans l'app pour la Gambie."
+      },
+      "westernunion": {
+        "modes": [
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.westernunion.com/GM/en/home.html",
+        "verifie_le": "2026-12-17",
+        "confirme": true,
+        "note": "Retrait en agence en Gambie. Portefeuille mobile non confirmé."
       }
     }
   }
