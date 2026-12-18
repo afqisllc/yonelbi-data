@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "maj": "2026-12-17",
   "note": "Onglet Voyage › Aide juridique (section 87). Informations générales et liens officiels uniquement, vérifiés sur les sources indiquées. Yonelbi ne donne pas de conseil juridique et ne demande jamais le statut ni le dossier de la personne.",
-  "avertissement": "Yonelbi n'est pas un avocat. Ces informations générales viennent de sites officiels. Pour votre cas, parlez à un avocat ou à un représentant accrédité.",
-  "avertissement_en": "Yonelbi is not a lawyer. This general information comes from official websites. For your own case, talk to a lawyer or an accredited representative.",
+  "avertissement": "Ces informations viennent de sites officiels et sont gratuites. Pour votre dossier, demandez conseil à un avocat ou à un représentant accrédité : à New York, cette aide peut être gratuite.",
+  "avertissement_en": "This information comes from official websites and is free. For your own case, get advice from a lawyer or an accredited representative: in New York, this help can be free.",
   "items": [
     {
       "id": "audience-tribunal",
