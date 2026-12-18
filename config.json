@@ -38,5 +38,7 @@
   "sondel_epiceries_actif": false,
   "auto_actif": true,
   "auto_annonces_ouvertes": true,
-  "logement_identite_actif": true
+  "logement_identite_actif": true,
+  "consulat_sous_titre": "Passeport, carte d'identité, rendez-vous, contacts",
+  "consulat_sous_titre_en": "Passport, ID card, appointments, contacts"
 }
