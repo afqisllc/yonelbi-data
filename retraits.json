@@ -6,7 +6,9 @@
     "orange": "Orange Money",
     "mtn": "MTN MoMo",
     "moov": "Moov Money",
-    "free": "Mixx by Yas"
+    "free": "Mixx by Yas",
+    "qmoney": "QMoney",
+    "afrimoney": "Afrimoney"
   },
   "operateurs_par_pays": {
     "SN": [
