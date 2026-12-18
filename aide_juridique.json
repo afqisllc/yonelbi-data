@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "maj": "2026-12-17",
+  "note": "Onglet Voyage › Aide juridique (section 87). Informations générales et liens officiels uniquement, vérifiés sur les sources indiquées. Yonelbi ne donne pas de conseil juridique et ne demande jamais le statut ni le dossier de la personne.",
+  "avertissement": "Yonelbi n'est pas un avocat. Ces informations générales viennent de sites officiels. Pour votre cas, parlez à un avocat ou à un représentant accrédité.",
+  "avertissement_en": "Yonelbi is not a lawyer. This general information comes from official websites. For your own case, talk to a lawyer or an accredited representative.",
+  "items": [
+    {
+      "id": "audience-tribunal",
+      "icone": "gavel",
+      "titre": "Vérifier ma prochaine audience",
+      "titre_en": "Check my next court hearing",
+      "texte": "Le système officiel du tribunal d'immigration (EOIR) donne la date, l'heure et le lieu de votre prochaine audience avec votre numéro A (9 chiffres ; s'il en a 8, ajoutez un 0 devant). C'est gratuit. Vérifiez au moins une fois par semaine : la date peut changer.",
+      "texte_en": "The immigration court's official system (EOIR) gives the date, time and place of your next hearing with your A-number (9 digits; if it has 8, add a 0 in front). It's free. Check at least once a week: the date can change.",
+      "liens": [
+        {
+          "texte": "Vérifier en ligne",
+          "texte_en": "Check online",
+          "url": "https://acis.eoir.justice.gov/en/"
+        }
+      ],
+      "tel": "+18008987180",
+      "tel_texte": "Ligne automatique : 1-800-898-7180",
+      "tel_texte_en": "Automated line: 1-800-898-7180",
+      "source": "https://www.justice.gov/eoir/check-case-status",
+      "verifie_le": "2026-12-17"
+    },
+    {
+      "id": "changement-adresse",
+      "icone": "home-move",
+      "titre": "J'ai déménagé : prévenir le tribunal et l'USCIS",
+      "titre_en": "I moved: tell the court and USCIS",
+      "texte": "Si vous avez un dossier au tribunal d'immigration : formulaire EOIR-33 dans les 5 jours ouvrés après le déménagement. Pour l'USCIS : changement d'adresse dans les 10 jours, en ligne ou avec le formulaire AR-11. Ce sont deux démarches séparées : l'une ne remplace pas l'autre. Sans cela, vous risquez de ne pas recevoir votre convocation.",
+      "texte_en": "If you have an immigration court case: Form EOIR-33 within 5 working days of moving. For USCIS: change of address within 10 days, online or with Form AR-11. These are two separate steps: one does not replace the other. Otherwise you may miss your hearing notice.",
+      "liens": [
+        {
+          "texte": "Tribunal : EOIR-33 en ligne",
+          "texte_en": "Court: EOIR-33 online",
+          "url": "https://respondentaccess.eoir.justice.gov/en/forms/eoir33ic"
+        },
+        {
+          "texte": "USCIS : changer d'adresse",
+          "texte_en": "USCIS: change address",
+          "url": "https://www.uscis.gov/addresschange"
+        }
+      ],
+      "source": "https://www.justice.gov/eoir/update-respondent-or-alien-information",
+      "source2": "https://www.uscis.gov/addresschange",
+      "verifie_le": "2026-12-17"
+    },
+    {
+      "id": "dossier-uscis",
+      "icone": "file-search",
+      "titre": "Suivre mon dossier USCIS",
+      "titre_en": "Track my USCIS case",
+      "texte": "Avec le numéro de reçu (3 lettres et 10 chiffres) inscrit sur votre avis de l'USCIS, vous voyez où en est votre demande. C'est gratuit, sur le site officiel.",
+      "texte_en": "With the receipt number (3 letters and 10 digits) on your USCIS notice, you can see where your application stands. It's free, on the official website.",
+      "liens": [
+        {
+          "texte": "Voir mon dossier",
+          "texte_en": "Check my case",
+          "url": "https://egov.uscis.gov/casestatus/landing.do"
+        }
+      ],
+      "source": "https://egov.uscis.gov/casestatus/landing.do",
+      "verifie_le": "2026-12-17"
+    },
+    {
+      "id": "permis-travail-asile",
+      "icone": "briefcase",
+      "titre": "Permis de travail pendant l'asile",
+      "titre_en": "Work permit while your asylum case is pending",
+      "texte": "Une personne qui a demandé l'asile peut déposer le formulaire I-765 (catégorie (c)(8)) au plus tôt 150 jours après le dépôt de sa demande d'asile complète. Le permis ne peut pas être délivré avant 180 jours. Des frais fixés par la loi s'appliquent et ne peuvent pas être annulés : vérifiez le montant à jour sur le site de l'USCIS avant de payer.",
+      "texte_en": "A person who applied for asylum can file Form I-765 (category (c)(8)) no earlier than 150 days after filing a complete asylum application. The permit cannot be issued before 180 days. Fees set by law apply and cannot be waived: check the current amount on the USCIS website before paying.",
+      "liens": [
+        {
+          "texte": "Formulaire I-765 (USCIS)",
+          "texte_en": "Form I-765 (USCIS)",
+          "url": "https://www.uscis.gov/i-765"
+        },
+        {
+          "texte": "Frais à jour (USCIS)",
+          "texte_en": "Current fees (USCIS)",
+          "url": "https://www.uscis.gov/g-1055"
+        }
+      ],
+      "source": "https://www.uscis.gov/i-765",
+      "verifie_le": "2026-12-17"
+    },
+    {
+      "id": "aide-gratuite-nyc",
+      "icone": "phone",
+      "titre": "Aide juridique gratuite à New York",
+      "titre_en": "Free legal help in New York",
+      "texte": "La Ville de New York finance une aide juridique gratuite et sûre pour les immigrants, quel que soit leur statut : ligne MOIA / ActionNYC au 1-800-354-0365, ou appelez le 311 et dites « ActionNYC ». L'État de New York a aussi une ligne gratuite et confidentielle, multilingue : New Americans Hotline, 1-800-566-7636 (lundi au vendredi 8 h–20 h, week-end 9 h–17 h).",
+      "texte_en": "New York City funds free, safe immigration legal help for immigrants, whatever their status: MOIA / ActionNYC line at 1-800-354-0365, or call 311 and say “ActionNYC”. New York State also has a free, confidential, multilingual line: New Americans Hotline, 1-800-566-7636 (Monday–Friday 8 AM–8 PM, weekends 9 AM–5 PM).",
+      "liens": [
+        {
+          "texte": "ActionNYC (Ville de New York)",
+          "texte_en": "ActionNYC (NYC)",
+          "url": "https://access.nyc.gov/programs/actionnyc/"
+        },
+        {
+          "texte": "New Americans (État de New York)",
+          "texte_en": "New Americans (NY State)",
+          "url": "https://dos.ny.gov/office-new-Americans"
+        }
+      ],
+      "tel": "+18003540365",
+      "tel_texte": "Appeler ActionNYC",
+      "tel_texte_en": "Call ActionNYC",
+      "tel2": "+18005667636",
+      "tel2_texte": "Appeler New Americans",
+      "tel2_texte_en": "Call New Americans",
+      "villes": [
+        "new-york"
+      ],
+      "source": "https://access.nyc.gov/programs/actionnyc/",
+      "source2": "https://dos.ny.gov/office-new-Americans",
+      "verifie_le": "2026-12-17"
+    },
+    {
+      "id": "aide-gratuite-usa",
+      "icone": "list",
+      "titre": "Trouver une aide gratuite ailleurs aux États-Unis",
+      "titre_en": "Find free help elsewhere in the U.S.",
+      "texte": "Le ministère de la Justice publie la liste officielle des organisations d'aide juridique gratuite, par État et par tribunal, et la liste des organisations reconnues et des représentants accrédités.",
+      "texte_en": "The Department of Justice publishes the official list of free legal service providers, by state and court, and the list of recognized organizations and accredited representatives.",
+      "liens": [
+        {
+          "texte": "Aide gratuite (liste officielle)",
+          "texte_en": "Free legal help (official list)",
+          "url": "https://www.justice.gov/eoir/list-pro-bono-legal-service-providers"
+        },
+        {
+          "texte": "Représentants accrédités",
+          "texte_en": "Accredited representatives",
+          "url": "https://www.justice.gov/eoir/recognition-accreditation-roster-reports"
+        }
+      ],
+      "source": "https://www.justice.gov/eoir/list-pro-bono-legal-service-providers",
+      "verifie_le": "2026-12-17"
+    },
+    {
+      "id": "arnaques-notario",
+      "icone": "alert-triangle",
+      "alerte": true,
+      "titre": "Attention aux arnaques",
+      "titre_en": "Watch out for scams",
+      "texte": "Un notario, un notaire ou un « consultant » n'est pas un avocat et n'a pas le droit de vous conseiller sur votre dossier d'immigration. Seuls un avocat ou un représentant accrédité d'une organisation reconnue par le ministère de la Justice peuvent le faire. Ne signez jamais un formulaire vide ou que vous ne comprenez pas, et gardez une copie de tout. Les formulaires officiels sont gratuits sur uscis.gov. Pour signaler une arnaque : programme anti-fraude de l'EOIR, 1-877-388-3840.",
+      "texte_en": "A notario, notary or “consultant” is not a lawyer and may not advise you on your immigration case. Only a lawyer or an accredited representative of a DOJ-recognized organization can. Never sign a blank form or one you don't understand, and keep a copy of everything. Official forms are free at uscis.gov. To report a scam: EOIR Fraud Program, 1-877-388-3840.",
+      "liens": [
+        {
+          "texte": "Éviter les arnaques (USCIS)",
+          "texte_en": "Avoid scams (USCIS)",
+          "url": "https://www.uscis.gov/scams-fraud-and-misconduct/avoid-scams"
+        },
+        {
+          "texte": "Signaler une arnaque (EOIR)",
+          "texte_en": "Report a scam (EOIR)",
+          "url": "https://www.justice.gov/eoir/fraud-and-abuse-prevention-program"
+        }
+      ],
+      "tel": "+18773883840",
+      "tel_texte": "Signaler : 1-877-388-3840",
+      "tel_texte_en": "Report: 1-877-388-3840",
+      "source": "https://www.justice.gov/eoir/page/file/1480746/dl",
+      "verifie_le": "2026-12-17"
+    }
+  ]
+}
