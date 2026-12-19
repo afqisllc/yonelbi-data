@@ -21,7 +21,7 @@
   "villes": [
     {
       "id": "new-york",
-      "nom": "New York et New Jersey",
+      "nom": "New York & New Jersey",
       "nom_en": "New York & New Jersey",
       "etat": "NY",
       "depuis_new_york": [],
