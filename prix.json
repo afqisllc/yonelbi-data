@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-18",
+  "checkedOn": "2026-12-19",
   "sendAmountUsd": 200,
   "currency": "XOF",
   "source": "Daily check of each provider's public website by AFQIS LLC (yonelbi.com)",
@@ -62,11 +62,11 @@
       {
         "id": "westernunion",
         "name": "Western Union",
-        "rate": 605.03,
+        "rate": 607.94,
         "fee": 0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 605.03,
+        "laterRate": 607.94,
         "laterFee": 1.99,
         "bonusUsd": 0,
         "source": "auto",
