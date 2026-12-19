@@ -149,44 +149,6 @@
           "partenaire": false,
           "verifie_le": "2026-12-12",
           "pays": "CI"
-        },
-        {
-          "id": "diopkante-newark",
-          "categorie": "manger",
-          "type": "Restaurant ouest-africain halal",
-          "nom": "Diopkante Halal Restaurant",
-          "adresse": "283 Clinton Ave, Newark, NJ",
-          "quartier": "Newark (NJ)",
-          "telephone": "",
-          "site": "https://diopkantehalalrestaurants.com",
-          "description": "Cuisine ouest-africaine halal : thiéboudieune sénégalais, dibi d'agneau.",
-          "description_en": "Halal West African food: Senegalese thieboudieune, lamb dibi.",
-          "partenaire": false,
-          "verifie_le": "2026-12-19",
-          "plats": [
-            "Thiéboudieune",
-            "Dibi"
-          ],
-          "plats_en": [
-            "Thieboudieune",
-            "Dibi"
-          ]
-        },
-        {
-          "id": "burkindi-newark",
-          "categorie": "manger",
-          "type": "Restaurant africain",
-          "nom": "Burkindi Restaurant",
-          "adresse": "492 Clinton Ave, Newark, NJ 07108",
-          "quartier": "Newark (NJ)",
-          "telephone": "(973) 732-3310",
-          "site": "https://www.burkindirestaurant.com",
-          "description": "Cuisine africaine et caribéenne halal, avec thiéboudienne au menu.",
-          "description_en": "Halal African and Caribbean food, with thieboudienne on the menu.",
-          "partenaire": false,
-          "verifie_le": "2026-12-19",
-          "horaires": "Tous les jours, 11 h – minuit",
-          "horaires_en": "Every day, 11 am – midnight"
         }
       ]
     },
