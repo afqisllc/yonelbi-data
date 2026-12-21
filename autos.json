@@ -1,5 +1,31 @@
 {
-  "maj": "2026-12-17",
-  "annonces": [],
+  "maj": "2026-12-21",
+  "annonces": [
+    {
+      "id": "auto-toyota-camry-2006-harlem",
+      "marque": "Toyota",
+      "modele": "Camry",
+      "annee": 2006,
+      "miles": 125000,
+      "prix_usd": 4000,
+      "ville": "new-york",
+      "quartier": "Harlem",
+      "boite": "auto",
+      "carburant": "diesel",
+      "titre_propre": false,
+      "couleur": "argent",
+      "etat": "tres_bon",
+      "accident": "non",
+      "inspection": "oui",
+      "description": "Toyota Camry 2006, très bon état, 125 000 miles. Visible à Harlem.",
+      "photos": [],
+      "vendeur_prenom": "Mansour",
+      "vendeur_type": "particulier",
+      "whatsapp": "+13237946059",
+      "numero_affiche": true,
+      "publie_le": "2026-12-21",
+      "expire_le": "2027-01-20"
+    }
+  ],
   "pros": []
 }
