@@ -33,9 +33,9 @@
     },
     {
       "q": "Comment proposer mes kilos ?",
-      "r": "Colis → « Proposer des kilos » ; l'annonce est vérifiée puis publiée ; votre numéro n'est jamais affiché en public.",
+      "r": "Colis → « Proposer des kilos » ; l'annonce est vérifiée puis publiée. Votre numéro n'est pas affiché dans l'annonce : les personnes intéressées vous écrivent sur WhatsApp en touchant le bouton de l'annonce.",
       "q_en": "How do I offer my kilos?",
-      "r_en": "Colis → \"Offer kilos\"; the listing is checked, then published; your number is never shown publicly."
+      "r_en": "Parcels → \"Offer kilos\"; your listing is checked, then published. Your number isn't shown on the listing: people interested message you on WhatsApp by tapping the listing's button."
     },
     {
       "q": "J'ai un problème avec un service ou un GP.",
