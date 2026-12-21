@@ -36,11 +36,11 @@
       {
         "id": "sendwave",
         "name": "Sendwave",
-        "rate": 594.23,
+        "rate": 594.96,
         "fee": 0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 594.23,
+        "laterRate": 594.96,
         "laterFee": 0.99,
         "bonusUsd": 0,
         "source": "auto",
@@ -49,7 +49,7 @@
       {
         "id": "worldremit",
         "name": "WorldRemit",
-        "rate": 585.05,
+        "rate": 585.77,
         "fee": 2.99,
         "paused": false,
         "welcomeOffer": false,
@@ -102,7 +102,7 @@
       {
         "id": "xoom",
         "name": "Xoom (PayPal)",
-        "rate": 583.54,
+        "rate": 583.55,
         "fee": 4.99,
         "paused": false,
         "welcomeOffer": false,
@@ -157,11 +157,11 @@
       {
         "id": "sendwave",
         "name": "Sendwave",
-        "rate": 589.45,
+        "rate": 590.18,
         "fee": 0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 589.45,
+        "laterRate": 590.18,
         "laterFee": 0.99,
         "bonusUsd": 0,
         "source": "auto",
@@ -170,7 +170,7 @@
       {
         "id": "worldremit",
         "name": "WorldRemit",
-        "rate": 589.46,
+        "rate": 590.18,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
@@ -210,7 +210,7 @@
       {
         "id": "xoom",
         "name": "Xoom (PayPal)",
-        "rate": 587.48,
+        "rate": 587.49,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
