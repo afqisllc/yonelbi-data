@@ -186,7 +186,7 @@
       "franchise": "Économie (vols États-Unis ↔ Afrique) : 2 valises de 23 kg. Le tarif le plus bas peut inclure moins de bagages.",
       "franchise_en": "Economy (U.S. ↔ Africa): 2 bags of 23 kg. The lowest fare may include fewer bags.",
       "lien": "https://www.royalairmaroc.com/fr-fr/information/checked-baggage",
-      "verifie_le": "2026-12-12",
+      "verifie_le": "2026-12-21",
       "valises_incluses": 2,
       "poids_max_kg": 23,
       "prix_valise_supp_usd": null,
@@ -259,7 +259,7 @@
       "valise_supp_en": "Extra bag: price on flyairsenegal.com",
       "tarif_reference": "Vols internationaux",
       "lien": "https://flyairsenegal.com/service-client/police-de-bagages/",
-      "verifie_le": "2026-12-13",
+      "verifie_le": "2026-12-21",
       "visa_transit": true,
       "visa_lien": "https://france-visas.gouv.fr/web/france-visas/visa-de-transit",
       "a_confirmer": false
@@ -287,7 +287,7 @@
       "valise_supp_en": "Eco Essential fare: 1 bag only. Sometimes 1 bag in peak season.",
       "tarif_reference": "Économie",
       "lien": "https://www.royalairmaroc.com/us-en/checked-baggage",
-      "verifie_le": "2026-12-13",
+      "verifie_le": "2026-12-21",
       "visa_transit": true,
       "visa_lien": "https://www.consulat.ma/",
       "a_confirmer": false
