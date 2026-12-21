@@ -44,7 +44,7 @@
   "logement_numero_public": true,
   "consulat_sous_titre": "Passeport, carte d'identité, rendez-vous, contacts",
   "consulat_sous_titre_en": "Passport, ID card, appointments, contacts",
-  "aide_juridique_actif": true,
+  "aide_juridique_actif": false,
   "commentaires_actif": true,
   "evenements_publication_auto": true,
   "suivre_organisateur_actif": true,
