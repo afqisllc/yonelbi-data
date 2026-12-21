@@ -39,6 +39,9 @@
   "auto_actif": true,
   "auto_annonces_ouvertes": true,
   "logement_identite_actif": true,
+  "logement_publication_auto": true,
+  "logement_whatsapp_non_verifie": true,
+  "logement_numero_public": true,
   "consulat_sous_titre": "Passeport, carte d'identité, rendez-vous, contacts",
   "consulat_sous_titre_en": "Passport, ID card, appointments, contacts",
   "aide_juridique_actif": true
