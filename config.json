@@ -38,7 +38,7 @@
   "sondel_epiceries_actif": false,
   "auto_actif": true,
   "auto_annonces_ouvertes": true,
-  "logement_identite_actif": true,
+  "logement_identite_actif": false,
   "logement_publication_auto": true,
   "logement_whatsapp_non_verifie": true,
   "logement_numero_public": true,
