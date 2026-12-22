@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-19",
+  "maj": "2026-12-22",
   "categories": [
     {
       "id": "manger",
@@ -27,54 +27,30 @@
       "depuis_new_york": [],
       "lieux": [
         {
-          "id": "africa-kine",
+          "id": "baobab-gouygui",
           "image_type": "senegalais",
           "categorie": "manger",
           "type": "Restaurant sénégalais",
-          "nom": "Africa Kine",
-          "adresse": "2267 Adam Clayton Powell Jr Blvd, New York, NY 10027",
+          "nom": "Le Baobab Gouygui",
+          "adresse": "120 West 116th Street (entre Lenox et 7th Ave), New York, NY 10026",
           "quartier": "Harlem",
-          "telephone": "(212) 666-9400",
-          "site": "https://africakinenyc.com",
-          "description": "Adresse sénégalaise de Harlem depuis 1994 : thiéboudienne, yassa, mafé, dibi.",
-          "description_en": "A Senegalese Harlem address since 1994: thieboudienne, yassa, mafé, dibi.",
+          "telephone": "(212) 864-4700",
+          "site": "https://lebaobabharlem.com",
+          "description": "Cuisine sénégalaise authentique au cœur de Harlem, sur la 116e rue. Sur place ou à emporter, livraison gratuite.",
+          "description_en": "Authentic Senegalese cuisine in the heart of Harlem, on 116th Street. Dine in or take out, free delivery.",
           "partenaire": false,
-          "verifie_le": "2026-12-15",
+          "verifie_le": "2026-12-22",
           "pays": "SN",
           "notre_selection": false,
-          "plats": [
-            "Thiéboudienne",
-            "Yassa poulet",
-            "Mafé",
-            "Dibi"
+          "a_la_une": true,
+          "photo": "https://afqisllc.github.io/yonelbi-data/images/lieux/baobab-gouygui-1.jpg",
+          "photos": [
+            "https://afqisllc.github.io/yonelbi-data/images/lieux/baobab-gouygui-1.jpg",
+            "https://afqisllc.github.io/yonelbi-data/images/lieux/baobab-gouygui-2.jpg",
+            "https://afqisllc.github.io/yonelbi-data/images/lieux/baobab-gouygui-3.jpg",
+            "https://afqisllc.github.io/yonelbi-data/images/lieux/baobab-gouygui-4.jpg"
           ],
-          "plats_en": [
-            "Thieboudienne",
-            "Chicken yassa",
-            "Mafé",
-            "Dibi"
-          ],
-          "horaires": "Tous les jours, 13 h – 1 h 30",
-          "horaires_en": "Every day, 1 pm – 1:30 am",
-          "a_la_une": true
-        },
-        {
-          "id": "la-savane",
-          "image_type": "ivoirien",
-          "categorie": "manger",
-          "type": "Restaurant ivoirien",
-          "nom": "La Savane d'Afrique",
-          "adresse": "239 W 116th St, New York, NY 10026",
-          "quartier": "Harlem (Petit Sénégal)",
-          "telephone": "(646) 490-4644",
-          "site": "https://www.lasavanerestaurant.com",
-          "description": "Cuisine ivoirienne et ouest-africaine : attiéké, foutou, poisson et dibi.",
-          "description_en": "Ivorian and West African food: attiéké, foutou, fish and dibi.",
-          "partenaire": false,
-          "verifie_le": "2026-12-15",
-          "pays": "CI",
-          "horaires": "Tous les jours, 12 h – 1 h",
-          "horaires_en": "Every day, 12 pm – 1 am"
+          "photos_credit": "Photos prises par Yonelbi avec l'accord du propriétaire, 22 déc. 2026"
         },
         {
           "id": "association-senegalais-amerique",
@@ -167,73 +143,7 @@
           "url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20ATL"
         }
       ],
-      "lieux": [
-        {
-          "id": "bamba-cuisine",
-          "image_type": "senegalais",
-          "categorie": "manger",
-          "type": "Restaurant sénégalais",
-          "nom": "Bamba Cuisine",
-          "adresse": "3700 Campbellton Rd SW, Suite 1, Atlanta, GA 30311",
-          "quartier": "Southwest Atlanta",
-          "telephone": "(678) 705-9683",
-          "site": "https://www.bambacuisine.com",
-          "description": "Cuisine sénégalaise authentique et jus maison.",
-          "description_en": "Authentic Senegalese cuisine and homemade juices.",
-          "partenaire": false,
-          "verifie_le": "2026-12-13",
-          "pays": "SN",
-          "notre_selection": false,
-          "plats": [
-            "Thiébou djeun",
-            "Yassa",
-            "Mafé",
-            "Dibi",
-            "Soupou kandja"
-          ],
-          "plats_en": [
-            "Thiebou djeun",
-            "Yassa",
-            "Mafé",
-            "Dibi",
-            "Soupou kandja"
-          ],
-          "horaires": "Dim.–jeu. 11 h 30 – 22 h ; ven.–sam. 11 h 30 – 23 h",
-          "horaires_en": "Sun–Thu 11:30 am – 10 pm; Fri–Sat 11:30 am – 11 pm"
-        },
-        {
-          "id": "manding-cafe",
-          "image_type": "africain",
-          "categorie": "manger",
-          "type": "Restaurant gambien",
-          "nom": "Manding Cafe",
-          "adresse": "5145 Old National Hwy, College Park, GA 30349",
-          "quartier": "Old National (College Park)",
-          "telephone": "",
-          "site": "",
-          "description": "Cuisine gambienne familiale : riz jollof, grillades, plats mijotés.",
-          "description_en": "Family-run Gambian cooking: jollof rice, grilled meats, stews.",
-          "partenaire": false,
-          "verifie_le": "2026-12-17",
-          "pays": "GM"
-        },
-        {
-          "id": "atlanta-meat-fish-market",
-          "image_type": "senegalais",
-          "categorie": "manger",
-          "type": "Restaurant sénégambien",
-          "nom": "Atlanta Meat & Fish Market",
-          "adresse": "3131 Campbellton Rd SW, Suite N, Atlanta, GA",
-          "quartier": "Southwest Atlanta",
-          "telephone": "",
-          "site": "",
-          "description": "Cuisine sénégalaise et gambienne (riz jollof, dibi, poisson grillé), avec une petite épicerie africaine.",
-          "description_en": "Senegalese and Gambian cooking (jollof rice, dibi, grilled fish), with a small African grocery.",
-          "partenaire": false,
-          "verifie_le": "2026-12-17",
-          "pays": "SN"
-        }
-      ]
+      "lieux": []
     },
     {
       "id": "washington",
@@ -266,53 +176,7 @@
           "url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20Washington"
         }
       ],
-      "lieux": [
-        {
-          "id": "koite-grill",
-          "image_type": "grillade",
-          "categorie": "manger",
-          "type": "Restaurant sénégalais",
-          "nom": "Koité Grill",
-          "adresse": "8626 Colesville Rd, Silver Spring, MD 20910",
-          "quartier": "Silver Spring et College Park (Maryland)",
-          "telephone": "",
-          "site": "https://koitegrillmobile.square.site",
-          "description": "Authentic Senegalese Cuisine : cuisine sénégalaise de famille, deux adresses dans la région de Washington DC.",
-          "description_en": "Authentic Senegalese Cuisine: family Senegalese cooking, two locations in the Washington DC area.",
-          "partenaire": false,
-          "verifie_le": "2026-12-13",
-          "autres_adresses": [
-            "4936 Edgewood Rd, College Park, MD 20740"
-          ],
-          "instagram": "koitegrill",
-          "pays": "SN",
-          "notre_selection": false,
-          "plats": [
-            "Dibi d'agneau"
-          ],
-          "plats_en": [
-            "Lamb dibi"
-          ],
-          "note": "Les deux adresses sont dans le Maryland (région de Washington DC).",
-          "note_en": "Both locations are in Maryland (Washington DC area)."
-        },
-        {
-          "id": "mansa-kunda",
-          "image_type": "africain",
-          "categorie": "manger",
-          "type": "Restaurant gambien",
-          "nom": "Mansa Kunda",
-          "adresse": "8000 Flower Ave, Takoma Park, MD 20912",
-          "quartier": "Takoma Park (Maryland)",
-          "telephone": "",
-          "site": "https://mansakunda.com",
-          "description": "Cuisine gambienne et ouest-africaine faite maison.",
-          "description_en": "Homemade Gambian and West African cuisine.",
-          "partenaire": false,
-          "verifie_le": "2026-12-17",
-          "pays": "GM"
-        }
-      ]
+      "lieux": []
     }
   ],
   "modele_lieu": {
