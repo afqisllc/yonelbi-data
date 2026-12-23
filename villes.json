@@ -70,7 +70,20 @@
           "verifie_le": "2026-12-22",
           "pays": "SN",
           "notre_selection": false,
-          "a_la_une": false
+          "a_la_une": false,
+          "photo": "https://afqisllc.github.io/yonelbi-data/images/lieux/adja-khady-1.jpg",
+          "photos": [
+            "https://afqisllc.github.io/yonelbi-data/images/lieux/adja-khady-1.jpg",
+            "https://afqisllc.github.io/yonelbi-data/images/lieux/adja-khady-2.jpg",
+            "https://afqisllc.github.io/yonelbi-data/images/lieux/adja-khady-3.jpg",
+            "https://afqisllc.github.io/yonelbi-data/images/lieux/adja-khady-4.jpg",
+            "https://afqisllc.github.io/yonelbi-data/images/lieux/adja-khady-5.jpg",
+            "https://afqisllc.github.io/yonelbi-data/images/lieux/adja-khady-6.jpg",
+            "https://afqisllc.github.io/yonelbi-data/images/lieux/adja-khady-7.jpg",
+            "https://afqisllc.github.io/yonelbi-data/images/lieux/adja-khady-8.jpg"
+          ],
+          "photos_credit": "Photos fournies par Adja Khady",
+          "photos_credit_en": "Photos provided by Adja Khady"
         },
         {
           "id": "association-senegalais-amerique",
