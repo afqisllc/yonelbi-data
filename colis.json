@@ -19,8 +19,36 @@
       "couleur_texte": "#111111",
       "slogan": "Vos colis partout en Afrique, à prix compétitifs",
       "images": []
+    },
+    {
+      "id": "njambuur",
+      "nom": "Njambuur Shipping New York",
+      "partenaire": false,
+      "destinations": [
+        "Dakar"
+      ],
+      "description": "Envois New York ↔ Dakar depuis Harlem : 129 West 116th Street (Store 1), entre 7th Ave et Lenox. Livraison et ramassage gratuits, livraison par avion en 24 h, conteneurs, envoi de voitures.",
+      "description_en": "New York ↔ Dakar shipping from Harlem: 129 West 116th Street (Store 1), between 7th Ave and Lenox. Free delivery and pickup, next-day air delivery, containers, car shipping.",
+      "prix_kg_usd": null,
+      "delai": "Sur devis",
+      "telephones": [
+        "+16464271123",
+        "+19293168010",
+        "+12124701420"
+      ],
+      "services": [
+        "avion",
+        "bateau",
+        "domicile"
+      ],
+      "couleur": "#C8102E",
+      "couleur_texte": "#FFFFFF",
+      "slogan": "Shipping New York – Dakar",
+      "images": [
+        "https://afqisllc.github.io/yonelbi-data/images/lieux/njambuur-1.jpg"
+      ]
     }
   ],
   "annonces": [],
-  "maj": "2026-12-13T12:00:00Z"
+  "maj": "2026-12-22T00:00:00Z"
 }
