@@ -52,7 +52,178 @@
             "https://afqisllc.github.io/yonelbi-data/images/lieux/baobab-v5.jpg"
           ],
           "photos_credit": "Photos du 22 déc. 2026",
-          "photos_credit_en": "Photos from Dec 22, 2026"
+          "photos_credit_en": "Photos from Dec 22, 2026",
+          "menu_midi": {
+            "titre": "Menu du midi",
+            "titre_en": "Daily lunch",
+            "devise": "USD",
+            "note": "Jours : 1 = lundi … 7 = dimanche. Prix du menu papier, déc. 2026.",
+            "maj_le": "2026-12-23",
+            "plats": {
+              "djeun": {
+                "nom": "Thiébou Djeun (riz au poisson)",
+                "nom_en": "Thiebou Djeun (fish & jollof rice)",
+                "prix": 18,
+                "description": "Riz rouge et blanc façon jollof, servi avec poisson, aubergine, chou et carottes.",
+                "description_en": "Red and white jollof-style rice served with fish, eggplant, cabbage and carrots."
+              },
+              "yapp": {
+                "nom": "Thiébou Yapp (agneau)",
+                "nom_en": "Thiebou Yapp (lamb)",
+                "prix": 18,
+                "description": "Agneau et riz jollof, œufs et légumes, sauce oignon à part.",
+                "description_en": "Lamb with jollof rice, eggs and vegetables, onion sauce on the side."
+              },
+              "thiou-poisson": {
+                "nom": "Thiou poisson",
+                "nom_en": "Thiou with fish",
+                "prix": 18,
+                "description": "Poisson mijoté en sauce tomate, légumes frais et oignons, servi avec riz blanc.",
+                "description_en": "Fish stewed in tomato sauce with fresh vegetables and onions, served with white rice."
+              },
+              "soupou-kandja": {
+                "nom": "Soupou kandja (sauce gombo)",
+                "nom_en": "Suppu Kandja (okra sauce)",
+                "prix": 18,
+                "description": "Poisson en sauce à l’huile de palme et gombo frais, servi avec riz blanc.",
+                "description_en": "Fish in palm oil sauce with fresh chopped okra, served with white rice."
+              },
+              "thiebou-naar": {
+                "nom": "Thiébou Naar",
+                "nom_en": "Thiebou Naar",
+                "prix": 20,
+                "description": "Agneau mijoté avec riz jollof.",
+                "description_en": "Stewed lamb with jollof rice."
+              },
+              "dakhine": {
+                "nom": "Dakhine",
+                "nom_en": "Dakhine",
+                "prix": 18,
+                "description": "Agneau, riz et haricots mijotés dans une sauce à l’arachide.",
+                "description_en": "Lamb, rice and beans stewed in a rich peanut sauce."
+              },
+              "thiou-kandja": {
+                "nom": "Thiou kandja",
+                "nom_en": "Thiou Kandja",
+                "prix": 18,
+                "description": "Agneau mijoté en sauce tomate avec gombo, légumes frais et oignons, servi avec riz blanc.",
+                "description_en": "Lamb stewed in tomato sauce with okra, fresh vegetables and onions, served with white rice."
+              },
+              "mafe": {
+                "nom": "Mafé d’agneau",
+                "nom_en": "Lamb maffe (peanut stew)",
+                "prix": 18,
+                "description": "Agneau mariné, cuit dans une sauce crémeuse à l’arachide, servi avec riz blanc.",
+                "description_en": "Marinated lamb cooked in a creamy peanut sauce, served with white rice."
+              },
+              "mbakhal": {
+                "nom": "Mbakhal",
+                "nom_en": "Mbakhal",
+                "prix": 18,
+                "description": "Agneau mijoté avec riz.",
+                "description_en": "Lamb stewed with rice."
+              },
+              "borokhe": {
+                "nom": "Borokhé",
+                "nom_en": "Borokhe",
+                "prix": 18,
+                "description": "Agneau et poisson fumé en sauce à l’huile de palme et à l’arachide, aux feuilles de manioc, servi avec riz blanc.",
+                "description_en": "Lamb and smoked fish in a palm oil and peanut sauce with cassava leaves, served with white rice."
+              },
+              "domoda": {
+                "nom": "Domoda Yapp",
+                "nom_en": "Domoda Yapp",
+                "prix": 18,
+                "description": "Agneau mijoté en sauce tomate liée à la farine, légumes frais et oignon, servi avec riz blanc.",
+                "description_en": "Lamb stewed in a tomato sauce thickened with flour, fresh vegetables and onion, served with white rice."
+              },
+              "saha-saha": {
+                "nom": "Saha Saha (feuilles de patate)",
+                "nom_en": "Saha Saha (potato leaf)",
+                "prix": 18,
+                "description": "Agneau mariné et feuilles de patate en sauce crémeuse à l’arachide, servi avec riz blanc.",
+                "description_en": "Marinated lamb and potato leaves in a creamy peanut sauce, served with white rice."
+              },
+              "kethiakh": {
+                "nom": "Thiébou Kéthiakh",
+                "nom_en": "Thiebou Kethiakh",
+                "prix": 18,
+                "description": "Riz rouge façon jollof avec poisson séché et haricots en sauce tomate.",
+                "description_en": "Red jollof-style rice with dried fish and beans in tomato sauce."
+              },
+              "yassa": {
+                "nom": "Yassa poulet",
+                "nom_en": "Chicken yassa",
+                "prix": 18,
+                "description": "Poulet mariné au citron et aux oignons, servi avec riz blanc.",
+                "description_en": "Chicken marinated in lemon and onions, served with white rice."
+              },
+              "guinar": {
+                "nom": "Thiébou Guinar (poulet)",
+                "nom_en": "Thiebou Ginar (chicken)",
+                "prix": 18,
+                "description": "Poulet et riz jollof, œufs et légumes, sauce oignon à part.",
+                "description_en": "Chicken with jollof rice, eggs and vegetables, onion sauce on the side."
+              },
+              "soulou": {
+                "nom": "Soulou",
+                "nom_en": "Sulukhu",
+                "prix": 18,
+                "description": "Sauce crémeuse à l’arachide avec poisson et gombo, servie avec riz blanc.",
+                "description_en": "Rich peanut stew with fish and okra, served with white rice."
+              }
+            },
+            "jours": {
+              "1": [
+                "djeun",
+                "yapp",
+                "thiou-poisson",
+                "soupou-kandja",
+                "thiebou-naar",
+                "dakhine"
+              ],
+              "2": [
+                "djeun",
+                "yapp",
+                "thiou-kandja",
+                "mafe",
+                "mbakhal"
+              ],
+              "3": [
+                "djeun",
+                "yapp",
+                "borokhe",
+                "domoda"
+              ],
+              "4": [
+                "djeun",
+                "yapp",
+                "mafe",
+                "saha-saha"
+              ],
+              "5": [
+                "djeun",
+                "yapp",
+                "domoda",
+                "soupou-kandja",
+                "kethiakh"
+              ],
+              "6": [
+                "djeun",
+                "yapp",
+                "mafe",
+                "yassa",
+                "guinar"
+              ],
+              "7": [
+                "djeun",
+                "yapp",
+                "guinar",
+                "yassa",
+                "soulou"
+              ]
+            }
+          }
         },
         {
           "id": "adja-khady",
