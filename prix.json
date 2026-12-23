@@ -22,7 +22,7 @@
       {
         "id": "remitly",
         "name": "Remitly",
-        "rate": 629.06,
+        "rate": 632.18,
         "fee": 0.0,
         "paused": false,
         "welcomeOffer": true,
@@ -30,7 +30,7 @@
         "laterFee": 0,
         "bonusUsd": 0,
         "source": "manuel",
-        "manualCheckedOn": "2026-12-22",
+        "manualCheckedOn": "2026-12-23",
         "logo": ""
       },
       {
@@ -75,15 +75,15 @@
       {
         "id": "ria",
         "name": "Ria",
-        "rate": 620.368,
+        "rate": 621.76,
         "fee": 1.0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 606.0,
+        "laterRate": 608.0,
         "laterFee": 1.0,
         "bonusUsd": 0,
         "source": "manuel",
-        "manualCheckedOn": "2026-12-22",
+        "manualCheckedOn": "2026-12-23",
         "logo": ""
       },
       {
@@ -143,7 +143,7 @@
       {
         "id": "remitly",
         "name": "Remitly",
-        "rate": 615.49,
+        "rate": 615.64,
         "fee": 0.0,
         "paused": false,
         "welcomeOffer": true,
@@ -151,7 +151,7 @@
         "laterFee": 0,
         "bonusUsd": 0,
         "source": "manuel",
-        "manualCheckedOn": "2026-12-22",
+        "manualCheckedOn": "2026-12-23",
         "logo": ""
       },
       {
@@ -196,15 +196,15 @@
       {
         "id": "ria",
         "name": "Ria",
-        "rate": 617.921,
+        "rate": 619.307,
         "fee": 0.0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 602.297,
+        "laterRate": 601.457,
         "laterFee": 0.0,
         "bonusUsd": 0,
         "source": "manuel",
-        "manualCheckedOn": "2026-12-22",
+        "manualCheckedOn": "2026-12-23",
         "logo": ""
       },
       {
