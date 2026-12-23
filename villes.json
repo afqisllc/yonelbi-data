@@ -51,8 +51,8 @@
             "https://afqisllc.github.io/yonelbi-data/images/lieux/baobab-v4.jpg",
             "https://afqisllc.github.io/yonelbi-data/images/lieux/baobab-v5.jpg"
           ],
-          "photos_credit": "Photos prises par Yonelbi avec l'accord du propriétaire, 22 déc. 2026",
-          "photos_credit_en": "Photos taken by Yonelbi with the owner's permission, Dec 22, 2026"
+          "photos_credit": "Photos du 22 déc. 2026",
+          "photos_credit_en": "Photos from Dec 22, 2026"
         },
         {
           "id": "adja-khady",
@@ -81,9 +81,7 @@
             "https://afqisllc.github.io/yonelbi-data/images/lieux/adja-khady-6.jpg",
             "https://afqisllc.github.io/yonelbi-data/images/lieux/adja-khady-7.jpg",
             "https://afqisllc.github.io/yonelbi-data/images/lieux/adja-khady-8.jpg"
-          ],
-          "photos_credit": "Photos fournies par Adja Khady",
-          "photos_credit_en": "Photos provided by Adja Khady"
+          ]
         },
         {
           "id": "association-senegalais-amerique",
