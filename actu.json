@@ -20,6 +20,24 @@
       "pays": "SN"
     },
     {
+      "id": "dakar-banjul-by-night-2026-12-24",
+      "tag": "Événement",
+      "titre": "Dakar & Banjul by Night : réveillon de Noël",
+      "texte": "Le jeudi 24 décembre, de 22 h à 4 h, au Golf Ultra Lounge, 8123 Georgia Ave, Silver Spring (Maryland). Soirée sénégalaise et gambienne, présentée par AMG Entertainment et TAF Sound. Infos : 443 248 5780 ou 773 814 1105.",
+      "titre_en": "Dakar & Banjul by Night: Christmas Eve party",
+      "texte_en": "Thursday, December 24, 10 PM to 4 AM, at Golf Ultra Lounge, 8123 Georgia Ave, Silver Spring, Maryland. Senegalese and Gambian night presented by AMG Entertainment and TAF Sound. Info: 443 248 5780 or 773 814 1105.",
+      "date": "2026-12-24",
+      "expire": "2026-12-25",
+      "image": "https://afqisllc.github.io/yonelbi-data/images/sondel/dakar-banjul-by-night-2026-12-24.jpg",
+      "lien": "tel:+14432485780",
+      "lien_texte": "Appeler pour infos",
+      "lien_texte_en": "Call for info",
+      "ville": "washington",
+      "epingle": false,
+      "lieu": "Golf Ultra Lounge, 8123 Georgia Ave, Silver Spring, MD",
+      "pays": "SN"
+    },
+    {
       "id": "proposer-evenement",
       "tag": "Info",
       "titre": "Vous organisez un événement ?",
