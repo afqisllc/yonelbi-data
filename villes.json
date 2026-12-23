@@ -56,6 +56,24 @@
           "photos_credit_en": "Photos taken by Yonelbi with the owner's permission, Dec 22, 2026"
         },
         {
+          "id": "adja-khady",
+          "image_type": "epicerie",
+          "categorie": "manger",
+          "type": "Épicerie africaine · boucherie halal",
+          "nom": "Adja Khady",
+          "adresse": "251 West 116th Street, New York, NY 10026",
+          "quartier": "Harlem",
+          "telephone": "(212) 933-0374",
+          "site": "https://app.adjakhadyfood.com",
+          "description": "Grande épicerie sénégalaise du Petit Sénégal : viande et poisson halal, poisson fumé et séché, légumes frais, produits importés du Sénégal et cosmétiques.",
+          "description_en": "Large Senegalese grocery in Little Senegal: halal meat and fish, smoked and dried fish, fresh produce, imports from Senegal and beauty products.",
+          "partenaire": false,
+          "verifie_le": "2026-12-22",
+          "pays": "SN",
+          "notre_selection": false,
+          "a_la_une": false
+        },
+        {
           "id": "association-senegalais-amerique",
           "categorie": "communaute",
           "type": "Association",
