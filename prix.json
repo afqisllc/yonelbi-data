@@ -293,5 +293,10 @@
     "SN": "XOF",
     "CI": "XOF",
     "GM": "GMD"
+  },
+  "marketRate": {
+    "XOF": 613.33,
+    "date": "2026-12-24",
+    "source": "BCE"
   }
 }
