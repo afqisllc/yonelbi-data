@@ -30,7 +30,7 @@
         "laterFee": 0,
         "bonusUsd": 0,
         "source": "manuel",
-        "manualCheckedOn": "2026-12-24",
+        "manualCheckedOn": "2026-12-25",
         "logo": ""
       },
       {
@@ -75,15 +75,15 @@
       {
         "id": "ria",
         "name": "Ria",
-        "rate": 622.108,
+        "rate": 620.89,
         "fee": 1.0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 607.0,
+        "laterRate": 604.316,
         "laterFee": 1.0,
         "bonusUsd": 0,
         "source": "manuel",
-        "manualCheckedOn": "2026-12-24",
+        "manualCheckedOn": "2026-12-25",
         "logo": ""
       },
       {
@@ -196,15 +196,15 @@
       {
         "id": "ria",
         "name": "Ria",
-        "rate": 619.654,
+        "rate": 618.44,
         "fee": 0.0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 603.534,
+        "laterRate": 602.972,
         "laterFee": 0.0,
         "bonusUsd": 0,
         "source": "manuel",
-        "manualCheckedOn": "2026-12-24",
+        "manualCheckedOn": "2026-12-25",
         "logo": ""
       },
       {
