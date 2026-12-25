@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-17T15:25:00Z",
+  "maj": "2026-12-25T21:20:00Z",
   "items": [
     {
       "id": "concert-fallou-family-2026-12-24",
@@ -9,13 +9,13 @@
       "titre_en": "Live concert: Fallou Family",
       "texte_en": "December 24 in Harlem, 259-261 W 123rd St, New York. Tickets: $30 presale, $50 at the door. Info line: 929 527 1348. Tickets also via Zelle: ABO · 929-708-7805 (paid directly to the organizer; Yonelbi does not sell tickets).",
       "date": "2026-12-24",
-      "expire": "2026-12-27",
+      "expire": "2026-12-25",
       "image": "https://afqisllc.github.io/yonelbi-data/images/sondel/concert-fallou-family-2026-12-24.jpg",
       "lien": "tel:+19295271348",
       "lien_texte": "Appeler l'infoline",
       "lien_texte_en": "Call the info line",
       "ville": "new-york",
-      "epingle": true,
+      "epingle": false,
       "lieu": "259-261 W 123rd St, Harlem",
       "pays": "SN"
     },
