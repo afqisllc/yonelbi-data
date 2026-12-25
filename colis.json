@@ -49,8 +49,23 @@
         "https://afqisllc.github.io/yonelbi-data/images/lieux/njambuur-2.jpg"
       ],
       "whatsapp": "+16464271123"
+    },
+    {
+      "id": "afroshipping",
+      "nom": "AFROSHIPPING",
+      "partenaire": false,
+      "destinations": [
+        "Dakar"
+      ],
+      "description": "Envois vers Dakar. Contactez-les sur WhatsApp ou par email pour un devis.",
+      "description_en": "Shipping to Dakar. Contact them on WhatsApp or by email for a quote.",
+      "prix_kg_usd": null,
+      "delai": "Sur devis",
+      "whatsapp": "+16469246601",
+      "email": "contact@afroshippinglogistics.com",
+      "images": []
     }
   ],
   "annonces": [],
-  "maj": "2026-12-22T00:00:00Z"
+  "maj": "2026-12-25T00:00:00Z"
 }
