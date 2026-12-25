@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-25T21:20:00Z",
+  "maj": "2026-12-25T22:00:00Z",
   "items": [
     {
       "id": "concert-fallou-family-2026-12-24",
@@ -17,7 +17,8 @@
       "ville": "new-york",
       "epingle": false,
       "lieu": "259-261 W 123rd St, Harlem",
-      "pays": "SN"
+      "pays": "SN",
+      "categorie": "sortie"
     },
     {
       "id": "dakar-banjul-by-night-2026-12-24",
@@ -35,7 +36,8 @@
       "ville": "washington",
       "epingle": false,
       "lieu": "Golf Ultra Lounge, 8123 Georgia Ave, Silver Spring, MD",
-      "pays": "SN"
+      "pays": "SN",
+      "categorie": "sortie"
     },
     {
       "id": "proposer-evenement",
@@ -46,7 +48,8 @@
       "texte_en": "Concert, party, religious celebration, talk or meetup: list it for free in Sondel. Every event is checked before it goes live.",
       "lien": "https://yonelbi.com/evenements",
       "lien_texte": "Proposez-le gratuitement",
-      "lien_texte_en": "List it for free"
+      "lien_texte_en": "List it for free",
+      "categorie": "sortie"
     }
   ]
 }
