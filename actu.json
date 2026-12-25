@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-25T22:20:00Z",
+  "maj": "2026-12-25T22:40:00Z",
   "items": [
     {
       "id": "concert-fallou-family-2026-12-24",
@@ -18,7 +18,8 @@
       "epingle": false,
       "lieu": "259-261 W 123rd St, Harlem",
       "pays": "SN",
-      "categorie": "sortie"
+      "categorie": "sortie",
+      "telephone": "+19295271348"
     },
     {
       "id": "concert-goudi-2027-01-09",
@@ -37,7 +38,8 @@
       "epingle": false,
       "lieu": "Racket NYC, 431 W 16th St, New York",
       "pays": "SN",
-      "categorie": "sortie"
+      "categorie": "sortie",
+      "telephone": "+19295278898"
     },
     {
       "id": "dakar-banjul-by-night-2026-12-24",
