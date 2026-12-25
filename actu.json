@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-25T22:00:00Z",
+  "maj": "2026-12-25T22:20:00Z",
   "items": [
     {
       "id": "concert-fallou-family-2026-12-24",
@@ -17,6 +17,25 @@
       "ville": "new-york",
       "epingle": false,
       "lieu": "259-261 W 123rd St, Harlem",
+      "pays": "SN",
+      "categorie": "sortie"
+    },
+    {
+      "id": "concert-goudi-2027-01-09",
+      "tag": "Événement",
+      "titre": "Concert : Goudi à New York",
+      "texte": "Le samedi 9 janvier au Racket NYC, 431 West 16th Street, New York. Avec Ibro Nadio en live. Présenté par Life Fetch Entertainment. Infoline : 929 527 8898. Billets sur le site de la salle (Yonelbi ne vend pas de billets).",
+      "titre_en": "Concert: Goudi in New York",
+      "texte_en": "Saturday, January 9 at Racket NYC, 431 West 16th Street, New York. With Ibro Nadio live. Presented by Life Fetch Entertainment. Info line: 929 527 8898. Tickets on the venue's website (Yonelbi does not sell tickets).",
+      "date": "2027-01-09",
+      "expire": "2027-01-10",
+      "image": "https://afqisllc.github.io/yonelbi-data/images/sondel/concert-goudi-2027-01-09.jpg",
+      "lien": "https://racketnyc.com/events/detail/?event_id=1649166",
+      "lien_texte": "Acheter des billets",
+      "lien_texte_en": "Buy tickets",
+      "ville": "new-york",
+      "epingle": false,
+      "lieu": "Racket NYC, 431 W 16th St, New York",
       "pays": "SN",
       "categorie": "sortie"
     },
