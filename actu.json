@@ -102,6 +102,24 @@
       "telephone": "+19295278898"
     },
     {
+      "id": "concert-ayra-starr-2027-03-28",
+      "tag": "Événement",
+      "titre": "Concert : Ayra Starr à Brooklyn",
+      "titre_en": "Concert: Ayra Starr in Brooklyn",
+      "texte": "Le dimanche 28 mars au Brooklyn Paramount, 385 Flatbush Ave. Extension, Brooklyn. La star nigériane Ayra Starr en tournée « Starrgirl ». Concert vers 19 h. Achète uniquement sur le site officiel de la salle, méfie-toi des revendeurs (Yonelbi ne vend pas de billets).",
+      "texte_en": "Sunday, March 28 at Brooklyn Paramount, 385 Flatbush Ave. Extension, Brooklyn. Nigerian star Ayra Starr on her “Starrgirl” tour. Show around 7 PM. Buy only from the venue's official site and beware of resellers (Yonelbi does not sell tickets).",
+      "date": "2027-03-28",
+      "expire": "2027-03-29",
+      "lien": "https://www.brooklynparamount.com/shows",
+      "lien_texte": "Acheter des billets",
+      "lien_texte_en": "Buy tickets",
+      "ville": "new-york",
+      "epingle": false,
+      "lieu": "Brooklyn Paramount, 385 Flatbush Ave Ext, Brooklyn",
+      "pays": "NG",
+      "categorie": "sortie"
+    },
+    {
       "id": "dakar-banjul-by-night-2026-12-24",
       "tag": "Événement",
       "titre": "Dakar & Banjul by Night : réveillon de Noël",
