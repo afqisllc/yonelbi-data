@@ -6,9 +6,9 @@
       "type": "projet",
       "tag": "Projet communautaire",
       "titre": "Masjid Touba NYC – Keur Serigne Touba",
-      "texte": "La Murid Islamic Community of America (M.I.C.A.) lance une campagne pour la Masjid Touba NYC. Objectif : 500 000 $, avec au moins 1 000 donateurs. Contribution suggérée (sass) : 313 $. Dons : site officiel (portal.masjidtoubanyc.org/donate), Zelle M.I.C.A. 917-717-3358 (Murid Islamic Community of America Inc.) ou Cash App. Les dons vont directement à la communauté ; Yonelbi ne collecte pas d'argent. Contacts : Djeuwrigne Babacar Ngom, 646-492-1845 · Bassirou Leye, 646-886-3596.",
+      "texte": "La Murid Islamic Community of America (M.I.C.A.) lance une campagne pour la Masjid Touba NYC. Objectif : 500 000 $, avec au moins 1 000 donateurs. Contribution suggérée (sass) : 313 $. Dons : site officiel (portal.masjidtoubanyc.org/donate), Zelle M.I.C.A. 917-717-3358 (Murid Islamic Community of America Inc.) ou Cash App ($KeurSerigneToubaNYC). Les dons vont directement à la communauté ; Yonelbi ne collecte pas d'argent. Contacts : Djeuwrigne Babacar Ngom, 646-492-1845 · Bassirou Leye, 646-886-3596.",
       "titre_en": "Masjid Touba NYC – Keur Serigne Touba",
-      "texte_en": "The Murid Islamic Community of America (M.I.C.A.) is running a campaign for Masjid Touba NYC. Goal: $500,000, with at least 1,000 donors. Suggested contribution (sass): $313. Donations: official website (portal.masjidtoubanyc.org/donate), Zelle M.I.C.A. 917-717-3358 (Murid Islamic Community of America Inc.) or Cash App. Donations go directly to the community; Yonelbi does not collect any money. Contacts: Djeuwrigne Babacar Ngom, 646-492-1845 · Bassirou Leye, 646-886-3596.",
+      "texte_en": "The Murid Islamic Community of America (M.I.C.A.) is running a campaign for Masjid Touba NYC. Goal: $500,000, with at least 1,000 donors. Suggested contribution (sass): $313. Donations: official website (portal.masjidtoubanyc.org/donate), Zelle M.I.C.A. 917-717-3358 (Murid Islamic Community of America Inc.) or Cash App ($KeurSerigneToubaNYC). Donations go directly to the community; Yonelbi does not collect any money. Contacts: Djeuwrigne Babacar Ngom, 646-492-1845 · Bassirou Leye, 646-886-3596.",
       "date": "2026-12-25",
       "expire": "2027-12-31",
       "image": "https://afqisllc.github.io/yonelbi-data/images/sondel/projet-masjid-touba-nyc.jpg",
@@ -33,15 +33,17 @@
       "lieu": "New York",
       "pays": "SN",
       "categorie": "religieux",
-      "sous_categorie": "mosquee"
+      "sous_categorie": "mosquee",
+      "lien_cashapp": "https://cash.app/$KeurSerigneToubaNYC",
+      "zelle": "9177173358"
     },
     {
       "id": "masjid-touba-presentation-2027-01-03",
       "tag": "Événement",
       "titre": "Masjid Touba NYC : présentation du comité et levée de fonds",
-      "texte": "Dimanche 3 janvier 2027, de 17 h à minuit, 2190 Adam Clayton Powell Jr. Blvd, New York (angle 7th Ave et 129th St). Présentation du Housing Committee de la Masjid Touba NYC – Keur Serigne Touba. Objectif : 500 000 $ ; il faut au moins 1 000 donateurs avant le 3 janvier. Sass : 313 $. Dons : site officiel (portal.masjidtoubanyc.org/donate), Zelle M.I.C.A. 917-717-3358 (Murid Islamic Community of America Inc.) ou Cash App. Les dons vont directement à la communauté ; Yonelbi ne collecte pas d'argent. Contacts : Djeuwrigne Babacar Ngom, 646-492-1845 · Bassirou Leye, 646-886-3596.",
+      "texte": "Dimanche 3 janvier 2027, de 17 h à minuit, 2190 Adam Clayton Powell Jr. Blvd, New York (angle 7th Ave et 129th St). Présentation du Housing Committee de la Masjid Touba NYC – Keur Serigne Touba. Objectif : 500 000 $ ; il faut au moins 1 000 donateurs avant le 3 janvier. Sass : 313 $. Dons : site officiel (portal.masjidtoubanyc.org/donate), Zelle M.I.C.A. 917-717-3358 (Murid Islamic Community of America Inc.) ou Cash App ($KeurSerigneToubaNYC). Les dons vont directement à la communauté ; Yonelbi ne collecte pas d'argent. Contacts : Djeuwrigne Babacar Ngom, 646-492-1845 · Bassirou Leye, 646-886-3596.",
       "titre_en": "Masjid Touba NYC: housing committee presentation and fundraiser",
-      "texte_en": "Sunday, January 3, 2027, 5 PM to midnight, 2190 Adam Clayton Powell Jr. Blvd, New York (corner of 7th Ave and 129th St). Presentation of the Masjid Touba NYC – Keur Serigne Touba Housing Committee. Goal: $500,000; at least 1,000 donors are needed before January 3. Sass: $313. Donations: official website (portal.masjidtoubanyc.org/donate), Zelle M.I.C.A. 917-717-3358 (Murid Islamic Community of America Inc.) or Cash App. Donations go directly to the community; Yonelbi does not collect any money. Contacts: Djeuwrigne Babacar Ngom, 646-492-1845 · Bassirou Leye, 646-886-3596.",
+      "texte_en": "Sunday, January 3, 2027, 5 PM to midnight, 2190 Adam Clayton Powell Jr. Blvd, New York (corner of 7th Ave and 129th St). Presentation of the Masjid Touba NYC – Keur Serigne Touba Housing Committee. Goal: $500,000; at least 1,000 donors are needed before January 3. Sass: $313. Donations: official website (portal.masjidtoubanyc.org/donate), Zelle M.I.C.A. 917-717-3358 (Murid Islamic Community of America Inc.) or Cash App ($KeurSerigneToubaNYC). Donations go directly to the community; Yonelbi does not collect any money. Contacts: Djeuwrigne Babacar Ngom, 646-492-1845 · Bassirou Leye, 646-886-3596.",
       "date": "2027-01-03",
       "expire": "2027-01-04",
       "image": "https://afqisllc.github.io/yonelbi-data/images/sondel/masjid-touba-nyc-2027-01-03.jpg",
@@ -55,7 +57,9 @@
       "lieu": "2190 Adam Clayton Powell Jr. Blvd, New York",
       "pays": "SN",
       "categorie": "religieux",
-      "sous_categorie": "mosquee"
+      "sous_categorie": "mosquee",
+      "lien_cashapp": "https://cash.app/$KeurSerigneToubaNYC",
+      "zelle": "9177173358"
     },
     {
       "id": "concert-fallou-family-2026-12-24",
