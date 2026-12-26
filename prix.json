@@ -30,7 +30,7 @@
         "laterFee": 0,
         "bonusUsd": 0,
         "source": "manuel",
-        "manualCheckedOn": "2026-12-25",
+        "manualCheckedOn": "2026-12-26",
         "logo": ""
       },
       {
@@ -79,11 +79,11 @@
         "fee": 1.0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 604.316,
+        "laterRate": 604.623,
         "laterFee": 1.0,
         "bonusUsd": 0,
         "source": "manuel",
-        "manualCheckedOn": "2026-12-25",
+        "manualCheckedOn": "2026-12-26",
         "logo": ""
       },
       {
@@ -151,7 +151,7 @@
         "laterFee": 0,
         "bonusUsd": 0,
         "source": "manuel",
-        "manualCheckedOn": "2026-12-25",
+        "manualCheckedOn": "2026-12-26",
         "logo": ""
       },
       {
@@ -200,11 +200,11 @@
         "fee": 0.0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 602.972,
+        "laterRate": 604.623,
         "laterFee": 0.0,
         "bonusUsd": 0,
         "source": "manuel",
-        "manualCheckedOn": "2026-12-25",
+        "manualCheckedOn": "2026-12-26",
         "logo": ""
       },
       {
