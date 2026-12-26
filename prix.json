@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-25",
+  "checkedOn": "2026-12-26",
   "sendAmountUsd": 200,
   "currency": "XOF",
   "source": "Daily check of each provider's public website by AFQIS LLC (yonelbi.com)",
@@ -9,7 +9,7 @@
       {
         "id": "taptap",
         "name": "Taptap Send",
-        "rate": 602.0,
+        "rate": 596.0,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
