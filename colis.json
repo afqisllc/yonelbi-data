@@ -27,8 +27,8 @@
       "destinations": [
         "Dakar"
       ],
-      "description": "Envois New York ↔ Dakar depuis Harlem : 129 West 116th Street (Store 1), entre 7th Ave et Lenox. Ouvert de 11 h à 22 h. Livraison et ramassage gratuits, livraison par avion en 24 h, conteneurs, envoi de voitures.",
-      "description_en": "New York ↔ Dakar shipping from Harlem: 129 West 116th Street (Store 1), between 7th Ave and Lenox. Open 11 AM – 10 PM. Free delivery and pickup, next-day air delivery, containers, car shipping.",
+      "description": "Envois New York ↔ Dakar depuis Harlem : 129 West 116th Street (Store 1), entre 7th Ave et Lenox. Ouvert de 11 h à 22 h. Livraison gratuite, livraison par avion le lendemain, envoi par conteneur.",
+      "description_en": "New York ↔ Dakar shipping from Harlem: 129 West 116th Street (Store 1), between 7th Ave and Lenox. Open 11 AM – 10 PM. Free delivery, next-day air delivery, container shipping.",
       "prix_kg_usd": null,
       "delai": "Sur devis",
       "telephones": [
@@ -56,16 +56,14 @@
       "horaires_en": "11 AM – 10 PM",
       "lien_itineraire": "https://maps.apple.com/?q=129%20West%20116th%20Street%2C%20New%20York%2C%20NY%2010026",
       "services_detail": [
-        "Avion 24 h",
+        "Avion le lendemain",
         "Conteneurs",
-        "Voitures",
-        "Ramassage gratuit"
+        "Livraison gratuite"
       ],
       "services_detail_en": [
         "Next-day air",
-        "Containers",
-        "Cars",
-        "Free pickup"
+        "Container shipping",
+        "Free delivery"
       ]
     },
     {
