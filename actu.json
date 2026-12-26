@@ -31,7 +31,7 @@
       "ville": "new-york",
       "epingle": false,
       "lieu": "New York",
-      "pays": "SN",
+      "pays": "toutes",
       "categorie": "religieux",
       "sous_categorie": "mosquee",
       "lien_cashapp": "https://cash.app/$KeurSerigneToubaNYC",
@@ -55,7 +55,7 @@
       "ville": "new-york",
       "epingle": false,
       "lieu": "2190 Adam Clayton Powell Jr. Blvd, New York",
-      "pays": "SN",
+      "pays": "toutes",
       "categorie": "religieux",
       "sous_categorie": "mosquee",
       "lien_cashapp": "https://cash.app/$KeurSerigneToubaNYC",
@@ -77,7 +77,7 @@
       "ville": "new-york",
       "epingle": false,
       "lieu": "259-261 W 123rd St, Harlem",
-      "pays": "SN",
+      "pays": "toutes",
       "categorie": "sortie",
       "telephone": "+19295271348"
     },
@@ -97,7 +97,7 @@
       "ville": "new-york",
       "epingle": false,
       "lieu": "Racket NYC, 431 W 16th St, New York",
-      "pays": "SN",
+      "pays": "toutes",
       "categorie": "sortie",
       "telephone": "+19295278898"
     },
@@ -136,7 +136,7 @@
       "ville": "washington",
       "epingle": false,
       "lieu": "Golf Ultra Lounge, 8123 Georgia Ave, Silver Spring, MD",
-      "pays": "SN",
+      "pays": "toutes",
       "categorie": "sortie"
     },
     {
