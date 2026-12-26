@@ -33,8 +33,7 @@
       "delai": "Sur devis",
       "telephones": [
         "+16464271123",
-        "+19293168010",
-        "+12124701420"
+        "+19293168010"
       ],
       "services": [
         "avion",
@@ -48,7 +47,26 @@
         "https://afqisllc.github.io/yonelbi-data/images/lieux/njambuur-1.jpg",
         "https://afqisllc.github.io/yonelbi-data/images/lieux/njambuur-2.jpg"
       ],
-      "whatsapp": "+16464271123"
+      "whatsapp": "+16464271123",
+      "ville_depart": "New York",
+      "adresse": "129 West 116th Street, Store 1, New York, NY 10026",
+      "adresse_detail": "Harlem · entre 7th Ave et Lenox",
+      "adresse_detail_en": "Harlem · between 7th Ave and Lenox",
+      "horaires": "11 h – 22 h",
+      "horaires_en": "11 AM – 10 PM",
+      "lien_itineraire": "https://maps.apple.com/?q=129%20West%20116th%20Street%2C%20New%20York%2C%20NY%2010026",
+      "services_detail": [
+        "Avion 24 h",
+        "Conteneurs",
+        "Voitures",
+        "Ramassage gratuit"
+      ],
+      "services_detail_en": [
+        "Next-day air",
+        "Containers",
+        "Cars",
+        "Free pickup"
+      ]
     },
     {
       "id": "afroshipping",
