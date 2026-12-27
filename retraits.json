@@ -11,7 +11,10 @@
     "afrimoney": "Afrimoney",
     "telecel": "Telecel Cash",
     "atmoney": "AT Money",
-    "bank": "Compte bancaire"
+    "bank": "Compte bancaire",
+    "opay": "OPay",
+    "palmpay": "PalmPay",
+    "moniepoint": "Moniepoint"
   },
   "operateurs_par_pays": {
     "SN": [
@@ -37,7 +40,10 @@
       "bank"
     ],
     "NG": [
-      "bank"
+      "bank",
+      "opay",
+      "palmpay",
+      "moniepoint"
     ]
   },
   "operateurs_par_pays_note": "Moyens de réception proposés dans les filtres « Je reçois sur », par pays. MTN et Moov n'existent pas au Sénégal.",
@@ -510,13 +516,21 @@
       "taptap": {
         "modes": [
           {
+            "type": "mobile_money",
+            "operateurs": [
+              "opay",
+              "palmpay",
+              "moniepoint"
+            ]
+          },
+          {
             "type": "banque"
           }
         ],
-        "source": "https://www.taptapsend.com/en/send-money-to/nigeria",
+        "source": "https://support.taptapsend.com/en/receiving-countries/how-can-i-send-money-to-nigeria",
         "verifie_le": "2026-12-27",
         "confirme": true,
-        "sans_mobile_money": true
+        "note": "OPay, PalmPay et Moniepoint sont dans la liste des banques de Taptap Send : numéro de compte à 10 chiffres. Cette page ne nomme pas le pays d'envoi."
       },
       "sendwave": {
         "modes": [
@@ -535,16 +549,22 @@
       "worldremit": {
         "modes": [
           {
+            "type": "mobile_money",
+            "operateurs": [
+              "opay"
+            ]
+          },
+          {
             "type": "banque"
           },
           {
             "type": "especes"
           }
         ],
-        "source": "https://www.worldremit.com/en-us/nigeria",
+        "source": "https://www.worldremit.com/en-us/nigeria/mobile-money",
         "verifie_le": "2026-12-27",
         "confirme": true,
-        "sans_mobile_money": true
+        "note": "Portefeuilles nommés pour les envois depuis les États-Unis : OPay et Paga."
       },
       "westernunion": {
         "modes": [

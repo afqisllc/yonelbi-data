@@ -333,7 +333,9 @@
           "verifie_le": "2026-12-12",
           "pays": "CI"
         }
-      ]
+      ],
+      "latitude": 40.71,
+      "longitude": -74.01
     },
     {
       "id": "atlanta",
@@ -350,7 +352,9 @@
           "url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20ATL"
         }
       ],
-      "lieux": []
+      "lieux": [],
+      "latitude": 33.75,
+      "longitude": -84.39
     },
     {
       "id": "washington",
@@ -383,7 +387,9 @@
           "url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20Washington"
         }
       ],
-      "lieux": []
+      "lieux": [],
+      "latitude": 38.9,
+      "longitude": -77.04
     },
     {
       "id": "houston",
@@ -401,7 +407,9 @@
         }
       ],
       "lieux": [],
-      "fuseau_utc": -6
+      "fuseau_utc": -6,
+      "latitude": 29.76,
+      "longitude": -95.37
     },
     {
       "id": "dallas",
@@ -410,7 +418,9 @@
       "etat": "TX",
       "fuseau_utc": -6,
       "depuis_new_york": [],
-      "lieux": []
+      "lieux": [],
+      "latitude": 32.78,
+      "longitude": -96.8
     },
     {
       "id": "chicago",
@@ -419,7 +429,9 @@
       "etat": "IL",
       "fuseau_utc": -6,
       "depuis_new_york": [],
-      "lieux": []
+      "lieux": [],
+      "latitude": 41.88,
+      "longitude": -87.63
     },
     {
       "id": "columbus",
@@ -428,7 +440,9 @@
       "etat": "OH",
       "fuseau_utc": -5,
       "depuis_new_york": [],
-      "lieux": []
+      "lieux": [],
+      "latitude": 39.96,
+      "longitude": -83.0
     },
     {
       "id": "worcester",
@@ -437,7 +451,9 @@
       "etat": "MA",
       "fuseau_utc": -5,
       "depuis_new_york": [],
-      "lieux": []
+      "lieux": [],
+      "latitude": 42.26,
+      "longitude": -71.8
     }
   ],
   "modele_lieu": {

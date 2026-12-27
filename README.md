@@ -47,6 +47,8 @@ Exemple : les fiches bagages du build 6 sont dans `voyage.json` › `compagnies_
 ## Ghana et Nigeria (section 131)
 - `corridors.json` › `ouvert_des_build` : ouvre le corridor (et montre son pays) seulement dans les versions de l'app à partir de ce build. Les versions plus anciennes lisent `ouvert: false`.
 - `retraits.json` › `sans_mobile_money` : `true` quand le service livre en banque ou en espèces, pas sur un portefeuille mobile.
+- `villes.json` › `latitude`, `longitude` : centre de la ville, pour « Près de moi » (calcul sur le téléphone) ; sans ces champs, la ville n'est pas proposée. `fuseau_utc` : heure d'hiver de la ville (-5 New York, -6 Chicago). Les anciennes versions ignorent ces champs.
+- `retraits.json`, Nigeria : `opay`, `palmpay`, `moniepoint` seulement pour un service dont le site officiel les nomme (relevé du 27 déc. 2026).
 - `actu.json` › `communautes` (facultatif) : liste de pays (`["GH"]`) pour les filtres d'événements.
 - `config.json` › `logement_villes` : villes où l'on peut publier un logement.
 - `lieux_culte.json` : églises et mosquées confirmées par leur site officiel. `site` et `verifie_le` obligatoires, sinon le lieu n'est pas affiché. Ordre alphabétique : ni classement, ni partenaire, ni commentaire.
