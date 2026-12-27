@@ -33,6 +33,7 @@
       "nom": "Accra",
       "pays": "Ghana",
       "aeroport": "Aéroport international d'Accra",
+      "aeroport_en": "Accra International Airport",
       "code": "ACC",
       "vols_url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20ACC",
       "infos_officielles_url": "https://travel.state.gov/en/international-travel/travel-advisories/ghana.html"
@@ -42,6 +43,7 @@
       "nom": "Lagos",
       "pays": "Nigeria",
       "aeroport": "Aéroport international Murtala Muhammed",
+      "aeroport_en": "Murtala Muhammed International Airport",
       "code": "LOS",
       "vols_url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20LOS",
       "infos_officielles_url": "https://travel.state.gov/en/international-travel/travel-advisories/nigeria.html"
@@ -51,6 +53,7 @@
       "nom": "Abuja",
       "pays": "Nigeria",
       "aeroport": "Aéroport international Nnamdi Azikiwe",
+      "aeroport_en": "Nnamdi Azikiwe International Airport",
       "code": "ABV",
       "vols_url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20ABV",
       "infos_officielles_url": "https://travel.state.gov/en/international-travel/travel-advisories/nigeria.html"
