@@ -43,3 +43,10 @@ Exemple : les fiches bagages du build 6 sont dans `voyage.json` › `compagnies_
 - `config.json` : `telemetrydeck_app_id`, `telemetrydeck_namespace` — compteur de clics anonyme des restaurants (TelemetryDeck). Vides = rien n'est envoyé.
 - `demarches.json` (lu par l'app à partir du build 7, Voyage › Consulat et Papiers) : `onglet.mention(_en)` (« non affilié ») ; `contacts` › `source` ; `demarches` › `documents(_en)` (listes), `frais(_en)` (vide = « vérifiez auprès du consulat »), `source`. Sources officielles uniquement.
 - `villes.json` : catégorie `"epicerie"` pour Sondel › Épiceries (les builds 6 et moins l'ignorent). Le brouillon des épiceries est dans le dépôt privé `afqisllc/yonelbi-prive` (`brouillons/epiceries.json`) : ne copier ici que les épiceries confirmées par Mansour.
+
+## Ghana et Nigeria (section 131)
+- `corridors.json` › `ouvert_des_build` : ouvre le corridor (et montre son pays) seulement dans les versions de l'app à partir de ce build. Les versions plus anciennes lisent `ouvert: false`.
+- `retraits.json` › `sans_mobile_money` : `true` quand le service livre en banque ou en espèces, pas sur un portefeuille mobile.
+- `actu.json` › `communautes` (facultatif) : liste de pays (`["GH"]`) pour les filtres d'événements.
+- `config.json` › `logement_villes` : villes où l'on peut publier un logement.
+- `lieux_culte.json` : églises et mosquées confirmées par leur site officiel. `site` et `verifie_le` obligatoires, sinon le lieu n'est pas affiché. Ordre alphabétique : ni classement, ni partenaire, ni commentaire.

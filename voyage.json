@@ -27,6 +27,33 @@
       "code": "BJL",
       "vols_url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20BJL",
       "infos_officielles_url": "https://travel.state.gov/en/international-travel/travel-advisories/the-gambia.html"
+    },
+    {
+      "id": "accra",
+      "nom": "Accra",
+      "pays": "Ghana",
+      "aeroport": "Aéroport international d'Accra",
+      "code": "ACC",
+      "vols_url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20ACC",
+      "infos_officielles_url": "https://travel.state.gov/en/international-travel/travel-advisories/ghana.html"
+    },
+    {
+      "id": "lagos",
+      "nom": "Lagos",
+      "pays": "Nigeria",
+      "aeroport": "Aéroport international Murtala Muhammed",
+      "code": "LOS",
+      "vols_url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20LOS",
+      "infos_officielles_url": "https://travel.state.gov/en/international-travel/travel-advisories/nigeria.html"
+    },
+    {
+      "id": "abuja",
+      "nom": "Abuja",
+      "pays": "Nigeria",
+      "aeroport": "Aéroport international Nnamdi Azikiwe",
+      "code": "ABV",
+      "vols_url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20ABV",
+      "infos_officielles_url": "https://travel.state.gov/en/international-travel/travel-advisories/nigeria.html"
     }
   ],
   "checklist": [
@@ -35,7 +62,10 @@
       "destinations": [
         "dakar",
         "abidjan",
-        "banjul"
+        "banjul",
+        "accra",
+        "lagos",
+        "abuja"
       ],
       "titre": "Passeport valide",
       "texte": "Vérifiez la date d'expiration de votre passeport bien avant le départ. Certains pays exigent une validité de 6 mois à l'entrée.",
@@ -62,7 +92,10 @@
       "destinations": [
         "dakar",
         "abidjan",
-        "banjul"
+        "banjul",
+        "accra",
+        "lagos",
+        "abuja"
       ],
       "titre": "Conditions d'entrée",
       "texte": "Les conditions (visa, validité du passeport, vaccins) dépendent de votre nationalité. Vérifiez-les sur une source officielle avant de réserver.",
@@ -78,7 +111,10 @@
       "destinations": [
         "dakar",
         "abidjan",
-        "banjul"
+        "banjul",
+        "accra",
+        "lagos",
+        "abuja"
       ],
       "titre": "Vaccins et certificat",
       "texte": "Un certificat de vaccination contre la fièvre jaune peut être exigé à l'arrivée selon le pays. Gardez votre carnet jaune avec votre passeport.",
@@ -94,7 +130,10 @@
       "destinations": [
         "dakar",
         "abidjan",
-        "banjul"
+        "banjul",
+        "accra",
+        "lagos",
+        "abuja"
       ],
       "titre": "Assurance voyage",
       "texte": "Vérifiez si votre assurance santé vous couvre à l'étranger, sinon prenez une assurance voyage.",
@@ -120,7 +159,10 @@
       "destinations": [
         "dakar",
         "abidjan",
-        "banjul"
+        "banjul",
+        "accra",
+        "lagos",
+        "abuja"
       ],
       "titre": "Trop de bagages ?",
       "texte": "Envoyez le surplus avec un GP ou un cargo plutôt que de payer l'excédent.",
@@ -134,7 +176,10 @@
       "destinations": [
         "dakar",
         "abidjan",
-        "banjul"
+        "banjul",
+        "accra",
+        "lagos",
+        "abuja"
       ],
       "titre": "Enregistrement en ligne",
       "texte": "Enregistrez-vous en ligne auprès de votre compagnie la veille du départ.",
@@ -271,12 +316,18 @@
       "couleur": "#C1272D",
       "destinations": [
         "dakar",
-        "abidjan"
+        "abidjan",
+        "accra",
+        "lagos",
+        "abuja"
       ],
       "direct": false,
       "escales": {
         "dakar": "Casablanca",
-        "abidjan": "Casablanca"
+        "abidjan": "Casablanca",
+        "accra": "Casablanca",
+        "lagos": "Casablanca",
+        "abuja": "Casablanca"
       },
       "trajet": "1 escale à Casablanca.",
       "trajet_en": "1 stop in Casablanca.",
@@ -373,6 +424,81 @@
       "visa_lien": "https://www.evisa.gov.tr/",
       "a_confirmer": true,
       "a_confirmer_note": "Routes et franchise bagages non lues (site inaccessible) : à vérifier avant publication."
+    },
+    {
+      "id": "delta-ghana",
+      "destinations": [
+        "accra"
+      ],
+      "direct": true,
+      "trajet": "Vol direct JFK → Accra (ACC), tous les jours, toute l'année. Aussi direct depuis Atlanta en hiver.",
+      "trajet_en": "Nonstop JFK → Accra (ACC), daily, year-round. Also nonstop from Atlanta in winter.",
+      "a_confirmer": false,
+      "code": "DL",
+      "nom": "Delta Air Lines",
+      "couleur": "#C8102E",
+      "escales": {},
+      "valises_incluses": 1,
+      "poids_max_kg": null,
+      "prix_valise_supp_usd": 100,
+      "valise_supp": "2e valise : 100 $ par trajet. Tarif Main Basic : 1re valise à 75 $.",
+      "valise_supp_en": "2nd bag: $100 each way. Main Basic fare: 1st bag $75.",
+      "tarif_reference": "Main",
+      "lien": "https://www.delta.com/us/en/baggage/checked-baggage/previous-baggage-fees",
+      "verifie_le": "2026-12-27",
+      "visa_transit": false
+    },
+    {
+      "id": "delta-nigeria",
+      "destinations": [
+        "lagos"
+      ],
+      "direct": true,
+      "trajet": "Vol direct Atlanta → Lagos (LOS).",
+      "trajet_en": "Nonstop Atlanta → Lagos (LOS).",
+      "a_confirmer": true,
+      "a_confirmer_note": "Vol direct JFK – Lagos de cet hiver à confirmer sur delta.com avant d'afficher la fiche.",
+      "code": "DL",
+      "nom": "Delta Air Lines",
+      "couleur": "#C8102E",
+      "escales": {},
+      "valises_incluses": 1,
+      "poids_max_kg": null,
+      "prix_valise_supp_usd": 100,
+      "valise_supp": "2e valise : 100 $ par trajet. Tarif Main Basic : 1re valise à 75 $.",
+      "valise_supp_en": "2nd bag: $100 each way. Main Basic fare: 1st bag $75.",
+      "tarif_reference": "Main",
+      "lien": "https://www.delta.com/us/en/baggage/checked-baggage/previous-baggage-fees",
+      "verifie_le": "2026-12-27",
+      "visa_transit": false
+    },
+    {
+      "id": "ethiopian",
+      "code": "ET",
+      "nom": "Ethiopian Airlines",
+      "couleur": "#078930",
+      "destinations": [
+        "accra",
+        "lagos",
+        "abuja"
+      ],
+      "direct": false,
+      "escales": {
+        "accra": "Addis-Abeba",
+        "lagos": "Addis-Abeba",
+        "abuja": "Addis-Abeba"
+      },
+      "trajet": "1 escale à Addis-Abeba.",
+      "trajet_en": "1 stop in Addis Ababa.",
+      "valises_incluses": 2,
+      "poids_max_kg": 23,
+      "prix_valise_supp_usd": null,
+      "tarif_reference": "Économie",
+      "lien": "https://www.ethiopianairlines.com/us/information/baggage-information/free-baggage-allowance",
+      "verifie_le": "",
+      "visa_transit": true,
+      "a_confirmer": true,
+      "a_confirmer_note": "Escale et franchise pour le Ghana et le Nigeria à confirmer : la page parle de 2 × 23 kg « selon les routes »."
     }
   ],
   "compagnies_v2_note": "Fiches bagages de l'app à partir du build 6, dans l'ordre d'affichage. a_confirmer: true = cachée dans l'app tant que la route n'est pas vérifiée. Les anciennes versions lisent toujours « compagnies ».",
@@ -403,7 +529,10 @@
       "destinations": [
         "dakar",
         "abidjan",
-        "banjul"
+        "banjul",
+        "accra",
+        "lagos",
+        "abuja"
       ]
     },
     {
@@ -417,7 +546,10 @@
       "destinations": [
         "dakar",
         "abidjan",
-        "banjul"
+        "banjul",
+        "accra",
+        "lagos",
+        "abuja"
       ]
     },
     {

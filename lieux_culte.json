@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "maj": "2026-12-27",
+  "note": "Lieux de culte confirmés par leur site officiel. Ordre alphabétique dans l'app : aucun classement, aucun partenaire, aucun commentaire.",
+  "lieux": [
+    {
+      "id": "first-ghana-sda-bronx",
+      "type": "eglise",
+      "nom": "First Ghana Seventh-day Adventist Church",
+      "adresse": "45 Goble Place, Bronx, NY 10452",
+      "ville": "new-york",
+      "pays": [
+        "GH"
+      ],
+      "horaires": "Samedi : école du sabbat 9 h 30 – 10 h 40, culte 11 h – 13 h.",
+      "horaires_en": "Saturday: Sabbath School 9:30–10:40 AM, Divine Service 11 AM–1 PM.",
+      "langues": [],
+      "langues_en": [],
+      "site": "https://www.firstghana.org/",
+      "verifie_le": "2026-12-27"
+    },
+    {
+      "id": "emmanuel-presbyterian-bronx",
+      "type": "eglise",
+      "nom": "Emmanuel Presbyterian Reformed Church",
+      "adresse": "4371 Martha Avenue, Bronx, NY 10470",
+      "ville": "new-york",
+      "pays": [
+        "GH"
+      ],
+      "horaires": "Dimanche : 10 h – 13 h et 17 h – 20 h.",
+      "horaires_en": "Sunday: 10 AM–1 PM and 5–8 PM.",
+      "langues": [],
+      "langues_en": [],
+      "site": "https://www.eprcweb.org/",
+      "verifie_le": "2026-12-27"
+    },
+    {
+      "id": "ebenezer-ghana-sda-newark",
+      "type": "eglise",
+      "nom": "Ebenezer Ghana SDA Church",
+      "adresse": "723-735 South 17th Street, Newark, NJ 07103",
+      "ville": "new-york",
+      "pays": [
+        "GH"
+      ],
+      "horaires": "Samedi : école du sabbat 9 h 30, culte 11 h.",
+      "horaires_en": "Saturday: Sabbath School 9:30 AM, worship 11 AM.",
+      "langues": [],
+      "langues_en": [],
+      "site": "https://ebenezerghanachunj.adventistchurch.org/",
+      "verifie_le": "2026-12-27"
+    },
+    {
+      "id": "st-fortunata-brooklyn",
+      "type": "eglise",
+      "nom": "St. Fortunata",
+      "adresse": "2609 Linden Blvd, Brooklyn, NY 11208",
+      "ville": "new-york",
+      "pays": [
+        "NG"
+      ],
+      "horaires": "Messe en igbo : dimanche 13 h 30.",
+      "horaires_en": "Igbo Mass: Sunday 1:30 PM.",
+      "langues": [
+        "Igbo"
+      ],
+      "langues_en": [
+        "Igbo"
+      ],
+      "site": "https://dioceseofbrooklyn.org/ethnic-apostolates/nigerian/",
+      "verifie_le": "2026-12-27"
+    },
+    {
+      "id": "st-clement-pope-queens",
+      "type": "eglise",
+      "nom": "St. Clement Pope",
+      "adresse": "141-11 123rd Ave, Queens, NY 11436",
+      "ville": "new-york",
+      "pays": [
+        "NG"
+      ],
+      "horaires": "Messe nigériane : dimanche 12 h 30.",
+      "horaires_en": "Nigerian Mass: Sunday 12:30 PM.",
+      "langues": [],
+      "langues_en": [],
+      "site": "https://dioceseofbrooklyn.org/ethnic-apostolates/nigerian/",
+      "verifie_le": "2026-12-27"
+    },
+    {
+      "id": "st-paul-apostle-corona",
+      "type": "eglise",
+      "nom": "St. Paul the Apostle",
+      "adresse": "98-16 55th Ave, Corona, NY 11368",
+      "ville": "new-york",
+      "pays": [
+        "NG"
+      ],
+      "horaires": "Messe nigériane : 3e dimanche du mois, 15 h.",
+      "horaires_en": "Nigerian Mass: third Sunday of the month, 3 PM.",
+      "langues": [],
+      "langues_en": [],
+      "site": "https://dioceseofbrooklyn.org/ethnic-apostolates/nigerian/",
+      "verifie_le": "2026-12-27"
+    },
+    {
+      "id": "masjid-rahmatillah-staten-island",
+      "type": "mosquee",
+      "nom": "Masjid Rahmatillah",
+      "adresse": "141 Parkhill Avenue, Staten Island, NY 10304",
+      "ville": "new-york",
+      "pays": [
+        "NG"
+      ],
+      "horaires": "Adresse provisoire pendant les travaux : prières du jour et du vendredi. Heures : voir avec la mosquée, (718) 727-7412.",
+      "horaires_en": "Temporary address during construction: daily and Friday prayers. Times: ask the mosque, (718) 727-7412.",
+      "langues": [],
+      "langues_en": [],
+      "site": "https://masjidrahmatillah.org/",
+      "verifie_le": "2026-12-27"
+    }
+  ]
+}

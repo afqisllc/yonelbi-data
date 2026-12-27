@@ -8,7 +8,10 @@
     "moov": "Moov Money",
     "free": "Mixx by Yas",
     "qmoney": "QMoney",
-    "afrimoney": "Afrimoney"
+    "afrimoney": "Afrimoney",
+    "telecel": "Telecel Cash",
+    "atmoney": "AT Money",
+    "bank": "Compte bancaire"
   },
   "operateurs_par_pays": {
     "SN": [
@@ -26,6 +29,15 @@
       "wave",
       "qmoney",
       "afrimoney"
+    ],
+    "GH": [
+      "mtn",
+      "telecel",
+      "atmoney",
+      "bank"
+    ],
+    "NG": [
+      "bank"
     ]
   },
   "operateurs_par_pays_note": "Moyens de réception proposés dans les filtres « Je reçois sur », par pays. MTN et Moov n'existent pas au Sénégal.",
@@ -368,6 +380,226 @@
         "verifie_le": "2026-12-17",
         "confirme": true,
         "note": "Retrait en agence en Gambie. Portefeuille mobile non confirmé."
+      }
+    },
+    "GH": {
+      "taptap": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": [
+              "mtn",
+              "telecel",
+              "atmoney"
+            ]
+          },
+          {
+            "type": "banque"
+          }
+        ],
+        "source": "https://www.taptapsend.com/en/send-money-to/ghana",
+        "verifie_le": "2026-12-27",
+        "confirme": true
+      },
+      "westernunion": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": [
+              "mtn",
+              "telecel",
+              "atmoney"
+            ]
+          },
+          {
+            "type": "banque"
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.westernunion.com/us/en/send-money-to-ghana.html",
+        "verifie_le": "2026-12-27",
+        "confirme": true,
+        "note": "« Vodafone Cash » sur le site = Telecel Cash."
+      },
+      "xoom": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": [
+              "mtn",
+              "telecel",
+              "atmoney"
+            ]
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.xoom.com/ghana/send-money",
+        "verifie_le": "2026-12-27",
+        "confirme": true,
+        "note": "Le site ne propose pas de dépôt bancaire au Ghana."
+      },
+      "worldremit": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": []
+          },
+          {
+            "type": "banque"
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.worldremit.com/en-us/ghana",
+        "verifie_le": "2026-12-27",
+        "confirme": false,
+        "note": "Banque, espèces et mobile money ; opérateurs non nommés."
+      },
+      "sendwave": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": []
+          }
+        ],
+        "source": "https://www.sendwave.com/en/countries/ghana/us",
+        "verifie_le": "2026-12-27",
+        "confirme": false,
+        "note": "Portefeuilles mobiles ; opérateurs non nommés."
+      },
+      "lemfi": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": []
+          },
+          {
+            "type": "banque"
+          }
+        ],
+        "source": "https://lemfi.com/en-us/international-money-transfer/ghana",
+        "verifie_le": "2026-12-27",
+        "confirme": false,
+        "note": "Mobile money et banques ; opérateurs non nommés."
+      },
+      "moneygram": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": []
+          },
+          {
+            "type": "banque"
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.moneygram.com/us/en/corridor/ghana",
+        "verifie_le": "2026-12-27",
+        "confirme": false,
+        "note": "Banque, espèces et portefeuilles ; opérateurs non lus."
+      }
+    },
+    "NG": {
+      "taptap": {
+        "modes": [
+          {
+            "type": "banque"
+          }
+        ],
+        "source": "https://www.taptapsend.com/en/send-money-to/nigeria",
+        "verifie_le": "2026-12-27",
+        "confirme": true,
+        "sans_mobile_money": true
+      },
+      "sendwave": {
+        "modes": [
+          {
+            "type": "banque"
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.sendwave.com/en/countries/nigeria/us",
+        "verifie_le": "2026-12-27",
+        "confirme": true,
+        "sans_mobile_money": true
+      },
+      "worldremit": {
+        "modes": [
+          {
+            "type": "banque"
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.worldremit.com/en-us/nigeria",
+        "verifie_le": "2026-12-27",
+        "confirme": true,
+        "sans_mobile_money": true
+      },
+      "westernunion": {
+        "modes": [
+          {
+            "type": "banque"
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.westernunion.com/us/en/web/send-money/start?ReceiveCountry=NG&ISOCurrency=NGN",
+        "verifie_le": "2026-12-27",
+        "confirme": true,
+        "sans_mobile_money": true,
+        "note": "Paiement en nairas seulement."
+      },
+      "xoom": {
+        "modes": [
+          {
+            "type": "banque"
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.xoom.com/nigeria/send-money",
+        "verifie_le": "2026-12-27",
+        "confirme": true,
+        "sans_mobile_money": true
+      },
+      "lemfi": {
+        "modes": [
+          {
+            "type": "banque"
+          }
+        ],
+        "source": "https://lemfi.com/en-us/international-money-transfer/nigeria",
+        "verifie_le": "2026-12-27",
+        "confirme": true,
+        "sans_mobile_money": true,
+        "note": "Le site cite aussi le mobile money, sans opérateur."
+      },
+      "moneygram": {
+        "modes": [
+          {
+            "type": "banque"
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.moneygram.com/us/en/corridor/nigeria",
+        "verifie_le": "2026-12-27",
+        "confirme": true,
+        "sans_mobile_money": true
       }
     }
   }

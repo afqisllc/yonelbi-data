@@ -60,6 +60,24 @@
       "r": "Nous ouvrons pays par pays ; touchez « Prévenez-moi » pour être averti.",
       "q_en": "My country isn't in the app.",
       "r_en": "We open country by country; tap \"Notify me\" to be told."
+    },
+    {
+      "q": "Comment envoyer de l'argent au Ghana ou au Nigeria ?",
+      "r": "Onglet Comparer : choisissez le Ghana (cedis) ou le Nigeria (nairas), puis le montant. Au Ghana, vos proches peuvent recevoir sur MTN MoMo, Telecel Cash, AT Money ou en banque ; au Nigeria, surtout sur un compte bancaire.",
+      "q_en": "How do I send money to Ghana or Nigeria?",
+      "r_en": "Comparer tab: choose Ghana (cedis) or Nigeria (naira), then the amount. In Ghana, your family can receive on MTN MoMo, Telecel Cash, AT Money or at a bank; in Nigeria, mostly to a bank account."
+    },
+    {
+      "q": "Où trouver les informations du consulat du Ghana ou du Nigeria ?",
+      "r": "Dans la rubrique Consulat : adresses, horaires, passeport, Ghana Card, NIN et visa, avec le lien officiel et la date de vérification. Yonelbi n'est affilié à aucun consulat.",
+      "q_en": "Where do I find Ghana or Nigeria consulate information?",
+      "r_en": "In the Consulate section: addresses, hours, passport, Ghana Card, NIN and visa, with the official link and the date we checked. Yonelbi is not affiliated with any consulate."
+    },
+    {
+      "q": "Comment sont choisies les églises et les mosquées ?",
+      "r": "Seulement des lieux confirmés par leur site officiel, avec la date de vérification. L'ordre est alphabétique : pas de classement, pas de publicité, pas de commentaires.",
+      "q_en": "How are churches and mosques chosen?",
+      "r_en": "Only places confirmed by their official website, with the date we checked. They are listed alphabetically: no ranking, no ads, no comments."
     }
   ]
 }

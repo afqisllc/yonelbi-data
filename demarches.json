@@ -20,6 +20,16 @@
       "id": "CI",
       "nom": "Côte d'Ivoire",
       "nom_en": "Côte d'Ivoire"
+    },
+    {
+      "id": "GH",
+      "nom": "Ghana",
+      "nom_en": "Ghana"
+    },
+    {
+      "id": "NG",
+      "nom": "Nigeria",
+      "nom_en": "Nigeria"
     }
   ],
   "sections": [
@@ -113,6 +123,74 @@
       "note_en": "Other numbers listed on the website: (917) 392-2797 and (332) 261-3480. Fax: (646) 476-7634. Hours are not published on the contacts page: call before you go.",
       "verifie_le": "2026-12-13",
       "source": "https://newyork.diplomatie.gouv.ci/contacts.php"
+    },
+    {
+      "id": "gh-consulat-new-york",
+      "pays": "GH",
+      "nom": "Consulat général du Ghana à New York",
+      "nom_en": "Consulate General of Ghana in New York",
+      "adresse": "19 East 47th Street, New York, NY 10017",
+      "telephone": "(212) 832-1300",
+      "email": "nyconsular@mfa.gov.gh",
+      "site": "https://newyork.mfa.gov.gh/",
+      "rendez_vous": "",
+      "horaires": "Lundi à jeudi, 10 h – 15 h",
+      "horaires_en": "Monday to Thursday, 10 AM – 3 PM",
+      "note": "Passeport : nypassport@mfa.gov.gh. Visa : nyvisa@mfa.gov.gh.",
+      "note_en": "Passport: nypassport@mfa.gov.gh. Visa: nyvisa@mfa.gov.gh.",
+      "verifie_le": "2026-12-27",
+      "source": "https://newyork.mfa.gov.gh/contact"
+    },
+    {
+      "id": "gh-ambassade-washington",
+      "pays": "GH",
+      "nom": "Ambassade du Ghana à Washington",
+      "nom_en": "Embassy of Ghana in Washington",
+      "adresse": "3512 International Dr NW, Washington, DC 20008",
+      "telephone": "(202) 686-4520",
+      "email": "info.washington@mfa.gov.gh",
+      "site": "https://washington.mfa.gov.gh/",
+      "rendez_vous": "",
+      "horaires": "Service consulaire : lundi à jeudi, 9 h 30 – 14 h",
+      "horaires_en": "Consular section: Monday to Thursday, 9:30 AM – 2 PM",
+      "note": "Appelez avant de vous déplacer.",
+      "note_en": "Call before you go.",
+      "verifie_le": "2026-12-27",
+      "source": "https://washington.mfa.gov.gh/working-hours"
+    },
+    {
+      "id": "ng-consulat-new-york",
+      "pays": "NG",
+      "nom": "Consulat général du Nigeria à New York",
+      "nom_en": "Consulate General of Nigeria in New York",
+      "adresse": "828 2nd Ave, New York, NY 10017",
+      "telephone": "(212) 808-0301",
+      "email": "",
+      "site": "",
+      "rendez_vous": "",
+      "horaires": "Lundi à vendredi, 8 h – 17 h",
+      "horaires_en": "Monday to Friday, 8 AM – 5 PM",
+      "note": "Le site officiel est peu mis à jour : appelez pour confirmer les horaires avant de vous déplacer.",
+      "note_en": "The official website is rarely updated: call to confirm the hours before you go.",
+      "verifie_le": "2026-12-27",
+      "source": "http://newyork.foreignaffairs.gov.ng/"
+    },
+    {
+      "id": "ng-ambassade-washington",
+      "pays": "NG",
+      "nom": "Ambassade du Nigeria à Washington",
+      "nom_en": "Embassy of Nigeria in Washington",
+      "adresse": "3519 International Court NW, Washington, DC 20008",
+      "telephone": "(202) 800-7201",
+      "email": "info@nigeriaembassyusa.org",
+      "site": "https://nigeriaembassyusa.org/",
+      "rendez_vous": "",
+      "horaires": "Lundi à vendredi, 10 h – 16 h. Pas de service consulaire le vendredi.",
+      "horaires_en": "Monday to Friday, 10 AM – 4 PM. No consular services on Fridays.",
+      "note": "Poste 100.",
+      "note_en": "Extension 100.",
+      "verifie_le": "2026-12-27",
+      "source": "https://nigeriaembassyusa.org/contact-us/"
     }
   ],
   "annonces": [
@@ -333,6 +411,310 @@
       "lien_texte_en": "Pay online",
       "source": "https://ambaciusa.org/service-consulaire/actes-civils.php",
       "verifie_le": "2026-12-13"
+    },
+    {
+      "id": "gh-passeport",
+      "pays": "GH",
+      "icone": "passeport",
+      "titre": "Passeport",
+      "titre_en": "Passport",
+      "texte": "Demande ou renouvellement sur le portail officiel, puis rendez-vous en personne à New York ou à Washington (enfants compris). Délai annoncé : 15 jours ouvrés.",
+      "texte_en": "Apply or renew on the official portal, then attend in person in New York or Washington (children too). Announced processing time: 15 working days.",
+      "documents": [
+        "Formulaire imprimé et signé",
+        "Ghana Card",
+        "Passeport actuel (renouvellement) ou acte de naissance (première demande)",
+        "Reçu de paiement",
+        "Preuve de profession, si elle est demandée",
+        "Enfant : Ghana Card ou copie du passeport du parent"
+      ],
+      "documents_en": [
+        "Printed and signed form",
+        "Ghana Card",
+        "Current passport (renewal) or birth certificate (first application)",
+        "Payment receipt",
+        "Proof of profession, if applicable",
+        "Child: parent's Ghana Card or passport copy"
+      ],
+      "etapes": [
+        "Créer un compte sur le portail",
+        "Remplir le formulaire",
+        "Payer en ligne",
+        "Choisir le consulat ou l'ambassade et prendre rendez-vous",
+        "Imprimer le formulaire et le faire signer par le témoin",
+        "Venir avec les originaux pour les empreintes et la photo"
+      ],
+      "etapes_en": [
+        "Create an account on the portal",
+        "Fill in the form",
+        "Pay online",
+        "Choose the consulate or embassy and book an appointment",
+        "Print the form and have your witness sign it",
+        "Attend with the originals for fingerprints and photo"
+      ],
+      "frais": "130 $ (32 pages), non remboursables",
+      "frais_en": "$130 (32 pages), non-refundable",
+      "lien": "https://passport.mfa.gov.gh/",
+      "lien_texte": "Portail officiel des passeports",
+      "lien_texte_en": "Official passport portal",
+      "verifie_le": "2026-12-27",
+      "source": "https://passport.mfa.gov.gh/faqs"
+    },
+    {
+      "id": "gh-carte",
+      "pays": "GH",
+      "icone": "carte",
+      "titre": "Ghana Card",
+      "titre_en": "Ghana Card",
+      "texte": "Première demande ou remplacement depuis les États-Unis : tout commence en ligne, puis les empreintes se prennent dans une mission du Ghana.",
+      "texte_en": "First application or replacement from the U.S.: everything starts online, then biometrics are taken at a Ghana mission.",
+      "documents": [
+        "Acte de naissance ghanéen original, ou passeport ghanéen valide, ou preuve de nationalité acquise"
+      ],
+      "documents_en": [
+        "Original Ghana birth certificate, or valid Ghana passport, or proof of acquired citizenship"
+      ],
+      "etapes": [
+        "Créer un compte et noter le numéro de demande",
+        "Remplir le formulaire et envoyer les documents",
+        "Payer",
+        "Réserver un entretien vidéo",
+        "Recevoir le code QR par e-mail, puis réserver les empreintes"
+      ],
+      "etapes_en": [
+        "Create an account and note the application ID",
+        "Fill in the form and upload the documents",
+        "Pay",
+        "Book a virtual interview",
+        "Receive the QR code by email, then book biometrics"
+      ],
+      "frais": "115 $ (hors d'Afrique)",
+      "frais_en": "$115 (outside Africa)",
+      "lien": "https://register.nia.gov.gh/",
+      "lien_texte": "Portail officiel (NIA)",
+      "lien_texte_en": "Official portal (NIA)",
+      "verifie_le": "2026-12-27",
+      "source": "https://nia.gov.gh/online-registration-and-booking-process-for-ghanaians-living-abroad/"
+    },
+    {
+      "id": "gh-naissance",
+      "pays": "GH",
+      "icone": "naissance",
+      "titre": "Acte de naissance",
+      "titre_en": "Birth certificate",
+      "texte": "Nous n'avons pas pu confirmer la démarche depuis les États-Unis sur une source officielle. Appelez le consulat.",
+      "texte_en": "We could not confirm the procedure from the U.S. on an official source. Call the consulate.",
+      "documents": [],
+      "documents_en": [],
+      "etapes": [],
+      "etapes_en": [],
+      "frais": "",
+      "frais_en": "",
+      "lien": "tel:+12128321300",
+      "lien_texte": "Appeler le consulat",
+      "lien_texte_en": "Call the consulate",
+      "verifie_le": "2026-12-27",
+      "source": "https://newyork.mfa.gov.gh/contact"
+    },
+    {
+      "id": "gh-visa",
+      "pays": "GH",
+      "icone": "autre",
+      "titre": "Visa pour le Ghana",
+      "titre_en": "Visa for Ghana",
+      "texte": "E-visa officiel, tourisme ou affaires : une seule entrée, à utiliser dans les 90 jours, séjour jusqu'à 60 jours. Passeport valable 6 mois après le départ du Ghana.",
+      "texte_en": "Official eVisa, tourist or business: single entry, use within 90 days, stay up to 60 days. Passport valid 6 months after leaving Ghana.",
+      "documents": [
+        "Passeport avec 3 pages libres",
+        "Photo récente",
+        "Billet retour",
+        "Preuve de logement, ou lettre de l'hôte avec sa pièce d'identité",
+        "Relevés bancaires des 3 derniers mois"
+      ],
+      "documents_en": [
+        "Passport with 3 blank pages",
+        "Recent photo",
+        "Return ticket",
+        "Proof of accommodation, or host letter with their ID",
+        "Bank statements for the last 3 months"
+      ],
+      "etapes": [
+        "Vérifier que votre nationalité est acceptée",
+        "Remplir la demande en ligne",
+        "Relire avant l'envoi : elle ne peut plus être modifiée",
+        "Payer et attendre la réponse"
+      ],
+      "etapes_en": [
+        "Check that your nationality is accepted",
+        "Fill in the application online",
+        "Review before sending: it cannot be edited afterwards",
+        "Pay and wait for the decision"
+      ],
+      "frais": "260 $ (96 h), 338 $ (48 h), 442 $ (5 h)",
+      "frais_en": "$260 (96 h), $338 (48 h), $442 (5 h)",
+      "lien": "https://evisa.immigration.gov.gh/",
+      "lien_texte": "E-visa officiel du Ghana",
+      "lien_texte_en": "Official Ghana eVisa",
+      "verifie_le": "2026-12-27",
+      "source": "https://evisa.immigration.gov.gh/visa-information"
+    },
+    {
+      "id": "ng-passeport",
+      "pays": "NG",
+      "icone": "passeport",
+      "titre": "Passeport",
+      "titre_en": "Passport",
+      "texte": "Demande ou renouvellement sur le portail officiel, puis rendez-vous en personne pour les empreintes. Le NIN est vérifié pendant la demande.",
+      "texte_en": "Apply or renew on the official portal, then attend in person for biometrics. Your NIN is checked during the application.",
+      "documents": [
+        "Formulaire en ligne rempli",
+        "Reçu de paiement et accusé de réception",
+        "Passeport expiré et copie de la page d'identité",
+        "2 photos sur fond blanc",
+        "Enveloppe retour prépayée à votre adresse",
+        "Moins de 18 ans : acte de naissance, accord signé des deux parents et copie de leurs passeports"
+      ],
+      "documents_en": [
+        "Completed online form",
+        "Payment receipt and acknowledgment slip",
+        "Expired passport and copy of the data page",
+        "2 photos on a white background",
+        "Prepaid self-addressed return envelope",
+        "Under 18: birth certificate, consent signed by both parents and copies of their passports"
+      ],
+      "etapes": [
+        "Faire la demande en ligne et vérifier le NIN",
+        "Choisir le lieu et le livret",
+        "Envoyer la photo et les documents",
+        "Payer",
+        "Prendre rendez-vous et venir en personne"
+      ],
+      "etapes_en": [
+        "Apply online and verify your NIN",
+        "Choose the processing centre and booklet",
+        "Upload the photo and documents",
+        "Pay",
+        "Book an appointment and attend in person"
+      ],
+      "frais": "",
+      "frais_en": "",
+      "lien": "https://passport.immigration.gov.ng/",
+      "lien_texte": "Portail officiel des passeports",
+      "lien_texte_en": "Official passport portal",
+      "verifie_le": "2026-12-27",
+      "source": "https://nigeriaembassyusa.org/passport/"
+    },
+    {
+      "id": "ng-nin",
+      "pays": "NG",
+      "icone": "carte",
+      "titre": "NIN (numéro d'identité nationale)",
+      "titre_en": "NIN (National Identification Number)",
+      "texte": "Aux États-Unis, l'inscription se fait chez un partenaire agréé par la NIMC. Choisissez « United States of America » dans la liste officielle.",
+      "texte_en": "In the U.S., enrolment is done by a partner licensed by NIMC. Choose \"United States of America\" in the official list.",
+      "documents": [
+        "16 ans et plus : passeport nigérian valide, ou lettre de la mission du Nigeria",
+        "Moins de 16 ans : acte de naissance original et NIN d'un parent"
+      ],
+      "documents_en": [
+        "16 and over: valid Nigerian passport, or a letter from the Nigerian mission",
+        "Under 16: original birth certificate and a parent's NIN"
+      ],
+      "etapes": [
+        "Choisir un centre dans la liste officielle",
+        "Se préinscrire en ligne et garder le code-barres",
+        "Payer sur le site du partenaire",
+        "Venir pour les empreintes et la photo"
+      ],
+      "etapes_en": [
+        "Choose a centre from the official list",
+        "Pre-enrol online and keep the barcode",
+        "Pay on the partner's website",
+        "Attend for fingerprints and photo"
+      ],
+      "frais": "",
+      "frais_en": "",
+      "lien": "https://nimc.gov.ng/enrolment-centres",
+      "lien_texte": "Liste officielle des centres",
+      "lien_texte_en": "Official list of centres",
+      "verifie_le": "2026-12-27",
+      "source": "https://nimc.gov.ng/diaspora"
+    },
+    {
+      "id": "ng-naissance",
+      "pays": "NG",
+      "icone": "naissance",
+      "titre": "Attestation de naissance",
+      "titre_en": "Birth attestation",
+      "texte": "Pour les 18 ans et plus, l'attestation se demande en ligne à la National Population Commission. La page officielle ne décrit pas de démarche propre à l'étranger : vérifiez auprès du consulat.",
+      "texte_en": "For people 18 and over, the attestation is requested online from the National Population Commission. The official page describes no procedure specific to people abroad: check with the consulate.",
+      "documents": [
+        "NIN",
+        "Déclaration sous serment faite devant un tribunal"
+      ],
+      "documents_en": [
+        "NIN",
+        "Court-sworn affidavit"
+      ],
+      "etapes": [
+        "Ouvrir « Services », puis « Birth Attestation »",
+        "S'inscrire avec le NIN et la vérification du visage",
+        "Télécharger l'attestation une fois acceptée"
+      ],
+      "etapes_en": [
+        "Open \"Services\", then \"Birth Attestation\"",
+        "Sign up with your NIN and face verification",
+        "Download the attestation once approved"
+      ],
+      "frais": "",
+      "frais_en": "",
+      "lien": "https://nationalpopulation.gov.ng/FAQs",
+      "lien_texte": "Page officielle (NPC)",
+      "lien_texte_en": "Official page (NPC)",
+      "verifie_le": "2026-12-27",
+      "source": "https://nationalpopulation.gov.ng/FAQs"
+    },
+    {
+      "id": "ng-visa",
+      "pays": "NG",
+      "icone": "autre",
+      "titre": "Visa pour le Nigeria",
+      "titre_en": "Visa for Nigeria",
+      "texte": "E-visa officiel pour le tourisme ou la visite d'un proche : une entrée, séjour de 30 jours, à utiliser dans les 90 jours. Un e-visa existe aussi pour les personnes nées nigérianes qui voyagent avec un autre passeport.",
+      "texte_en": "Official e-Visa for tourism or visiting a relative: single entry, 30-day stay, use within 90 days. There is also an e-Visa for Nigerians by birth travelling on another passport.",
+      "documents": [
+        "Passeport valable au moins 6 mois",
+        "Photo",
+        "Billet retour",
+        "Réservation d'hôtel ou adresse de l'hôte",
+        "Relevés bancaires de 180 jours",
+        "Visite d'un proche : lettre d'invitation et passeport de l'hôte"
+      ],
+      "documents_en": [
+        "Passport valid for at least 6 months",
+        "Photo",
+        "Return ticket",
+        "Hotel booking or host address",
+        "180-day bank statement",
+        "Visiting a relative: invitation letter and host's passport"
+      ],
+      "etapes": [
+        "Créer un compte sur le portail",
+        "Remplir la demande et envoyer les documents",
+        "Payer en ligne"
+      ],
+      "etapes_en": [
+        "Create an account on the portal",
+        "Fill in the application and upload the documents",
+        "Pay online"
+      ],
+      "frais": "",
+      "frais_en": "",
+      "lien": "https://evisa.immigration.gov.ng/",
+      "lien_texte": "E-visa officiel du Nigeria",
+      "lien_texte_en": "Official Nigeria e-Visa",
+      "verifie_le": "2026-12-27",
+      "source": "https://immigration.gov.ng/nigerian-visa/"
     }
   ],
   "droits": [],

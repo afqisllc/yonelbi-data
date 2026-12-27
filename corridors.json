@@ -91,6 +91,43 @@
       "affiche": true
     },
     {
+      "code": "GH",
+      "nom": "Ghana",
+      "nom_en": "Ghana",
+      "monnaie": "GHS",
+      "zone": "GHS",
+      "zone_en": "GHS",
+      "drapeau": {
+        "direction": "h",
+        "couleurs": [
+          "#CE1126",
+          "#FCD116",
+          "#006B3F"
+        ],
+        "simplifie": true
+      },
+      "ordre": 3,
+      "affiche": false
+    },
+    {
+      "code": "NG",
+      "nom": "Nigeria",
+      "nom_en": "Nigeria",
+      "monnaie": "NGN",
+      "zone": "NGN",
+      "zone_en": "NGN",
+      "drapeau": {
+        "direction": "v",
+        "couleurs": [
+          "#008751",
+          "#FFFFFF",
+          "#008751"
+        ]
+      },
+      "ordre": 3,
+      "affiche": false
+    },
+    {
       "code": "TG",
       "nom": "Togo",
       "nom_en": "Togo",
@@ -488,6 +525,22 @@
       "vers": "GM",
       "ouvert": true,
       "note": "Gambie (GMD) ouverte le 17 déc. 2026 à la demande de Mansour : taux Taptap 69,50 vérifié sur sa capture."
+    },
+    {
+      "id": "US-GH",
+      "de": "US",
+      "vers": "GH",
+      "ouvert": false,
+      "ouvert_des_build": 35,
+      "note": "Ghana (GHS) : s'ouvre seulement dans les versions de l'app à partir du build 35. Les versions plus anciennes lisent « ouvert: false »."
+    },
+    {
+      "id": "US-NG",
+      "de": "US",
+      "vers": "NG",
+      "ouvert": false,
+      "ouvert_des_build": 35,
+      "note": "Nigeria (NGN) : s'ouvre seulement dans les versions de l'app à partir du build 35. Les versions plus anciennes lisent « ouvert: false »."
     }
   ],
   "mise_a_jour_conseillee": 0

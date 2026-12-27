@@ -384,6 +384,23 @@
         }
       ],
       "lieux": []
+    },
+    {
+      "id": "houston",
+      "nom": "Houston",
+      "nom_en": "Houston",
+      "etat": "TX",
+      "depuis_new_york": [
+        {
+          "mode": "avion",
+          "libelle": "Avion",
+          "libelle_en": "Flight",
+          "duree": "environ 4 h de vol",
+          "duree_en": "about 4 h flight",
+          "url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20Houston"
+        }
+      ],
+      "lieux": []
     }
   ],
   "modele_lieu": {
