@@ -53,11 +53,5 @@
   "suivre_organisateur_actif": true,
   "notif_evenements_actif": true,
   "auto_publication_auto": true,
-  "auto_numero_public": true,
-  "logement_villes": [
-    "new-york",
-    "atlanta",
-    "washington",
-    "houston"
-  ]
+  "auto_numero_public": true
 }

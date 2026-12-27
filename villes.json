@@ -400,6 +400,43 @@
           "url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20Houston"
         }
       ],
+      "lieux": [],
+      "fuseau_utc": -6
+    },
+    {
+      "id": "dallas",
+      "nom": "Dallas",
+      "nom_en": "Dallas",
+      "etat": "TX",
+      "fuseau_utc": -6,
+      "depuis_new_york": [],
+      "lieux": []
+    },
+    {
+      "id": "chicago",
+      "nom": "Chicago",
+      "nom_en": "Chicago",
+      "etat": "IL",
+      "fuseau_utc": -6,
+      "depuis_new_york": [],
+      "lieux": []
+    },
+    {
+      "id": "columbus",
+      "nom": "Columbus",
+      "nom_en": "Columbus",
+      "etat": "OH",
+      "fuseau_utc": -5,
+      "depuis_new_york": [],
+      "lieux": []
+    },
+    {
+      "id": "worcester",
+      "nom": "Worcester",
+      "nom_en": "Worcester",
+      "etat": "MA",
+      "fuseau_utc": -5,
+      "depuis_new_york": [],
       "lieux": []
     }
   ],
