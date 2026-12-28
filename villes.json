@@ -245,7 +245,8 @@
                 "nom": "Thiou Poisson",
                 "description_fr": "Poisson mijoté à la sauce tomate, légumes frais et oignons, riz blanc",
                 "description_en": "Fish stewed in tomato sauce with fresh vegetables and onions, white rice",
-                "prix": 18
+                "prix": 18,
+                "plat_du_jour": true
               },
               {
                 "nom": "Soupou Kandja",
@@ -283,7 +284,8 @@
                 "nom": "Thiou Kandja",
                 "description_fr": "Agneau mijoté à la sauce tomate, gombo, légumes frais et oignons, riz blanc",
                 "description_en": "Lamb stewed in tomato sauce with okra, fresh vegetables and onions, white rice",
-                "prix": 18
+                "prix": 18,
+                "plat_du_jour": true
               },
               {
                 "nom": "Mafé à l'agneau",
@@ -315,7 +317,8 @@
                 "nom": "Borokhé",
                 "description_fr": "Agneau et poisson fumé, feuilles de manioc, huile de palme et arachide, riz blanc",
                 "description_en": "Lamb and smoked fish with cassava leaves, palm oil and peanut, white rice",
-                "prix": 18
+                "prix": 18,
+                "plat_du_jour": true
               },
               {
                 "nom": "Domoda Yapp",
@@ -341,7 +344,8 @@
                 "nom": "Mafé à l'agneau",
                 "description_fr": "Agneau dans une sauce onctueuse à l'arachide, riz blanc",
                 "description_en": "Lamb in a creamy peanut sauce, white rice",
-                "prix": 18
+                "prix": 18,
+                "plat_du_jour": true
               },
               {
                 "nom": "Saha Saha",
@@ -367,7 +371,8 @@
                 "nom": "Domoda Yapp",
                 "description_fr": "Agneau à la sauce tomate liée à la farine, légumes frais et oignons, riz blanc",
                 "description_en": "Lamb in tomato sauce thickened with wheat flour, fresh vegetables and onions, white rice",
-                "prix": 18
+                "prix": 18,
+                "plat_du_jour": true
               },
               {
                 "nom": "Soupou Kandja",
@@ -399,7 +404,8 @@
                 "nom": "Mafé à l'agneau",
                 "description_fr": "Agneau dans une sauce onctueuse à l'arachide, riz blanc",
                 "description_en": "Lamb in a creamy peanut sauce, white rice",
-                "prix": 18
+                "prix": 18,
+                "plat_du_jour": true
               },
               {
                 "nom": "Poulet Yassa",
@@ -432,7 +438,8 @@
                 "nom": "Thiébou Guinaar",
                 "description_fr": "Riz au poulet, légumes, sauce oignon à part",
                 "description_en": "Chicken jollof rice, vegetables, onion sauce on the side",
-                "prix": 18
+                "prix": 18,
+                "plat_du_jour": true
               },
               {
                 "nom": "Poulet Yassa",
