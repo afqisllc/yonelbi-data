@@ -390,6 +390,70 @@
       "lieux": [],
       "latitude": 38.9,
       "longitude": -77.04
+    },
+    {
+      "id": "houston",
+      "nom": "Houston",
+      "nom_en": "Houston",
+      "etat": "TX",
+      "depuis_new_york": [
+        {
+          "mode": "avion",
+          "libelle": "Avion",
+          "libelle_en": "Flight",
+          "duree": "environ 4 h de vol",
+          "duree_en": "about 4 h flight",
+          "url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20Houston"
+        }
+      ],
+      "lieux": [],
+      "fuseau_utc": -6,
+      "latitude": 29.76,
+      "longitude": -95.37
+    },
+    {
+      "id": "dallas",
+      "nom": "Dallas",
+      "nom_en": "Dallas",
+      "etat": "TX",
+      "fuseau_utc": -6,
+      "depuis_new_york": [],
+      "lieux": [],
+      "latitude": 32.78,
+      "longitude": -96.8
+    },
+    {
+      "id": "chicago",
+      "nom": "Chicago",
+      "nom_en": "Chicago",
+      "etat": "IL",
+      "fuseau_utc": -6,
+      "depuis_new_york": [],
+      "lieux": [],
+      "latitude": 41.88,
+      "longitude": -87.63
+    },
+    {
+      "id": "columbus",
+      "nom": "Columbus",
+      "nom_en": "Columbus",
+      "etat": "OH",
+      "fuseau_utc": -5,
+      "depuis_new_york": [],
+      "lieux": [],
+      "latitude": 39.96,
+      "longitude": -83.0
+    },
+    {
+      "id": "worcester",
+      "nom": "Worcester",
+      "nom_en": "Worcester",
+      "etat": "MA",
+      "fuseau_utc": -5,
+      "depuis_new_york": [],
+      "lieux": [],
+      "latitude": 42.26,
+      "longitude": -71.8
     }
   ],
   "modele_lieu": {
