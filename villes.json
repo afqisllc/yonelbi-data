@@ -363,6 +363,33 @@
           "partenaire": false,
           "verifie_le": "2026-12-27",
           "ajoute_le": "2026-12-27"
+        },
+        {
+          "id": "khalifa-king-barber",
+          "categorie": "services",
+          "type": "Coiffeur · barbier",
+          "nom": "Khalifa King Barber",
+          "adresse": "191 W 116th St, New York, NY 10026",
+          "quartier": "Harlem",
+          "telephone": "(516) 748-2458",
+          "site": "",
+          "description": "Coiffure pour enfants, hommes et femmes : coupes, dégradés, couleurs et tresses.",
+          "description_en": "Haircuts for kids, men and women: cuts, fades, color and braids.",
+          "services": [
+            "Enfants",
+            "Hommes",
+            "Femmes",
+            "Tresses"
+          ],
+          "services_en": [
+            "Kids",
+            "Men",
+            "Women",
+            "Braids"
+          ],
+          "partenaire": false,
+          "verifie_le": "2026-12-27",
+          "ajoute_le": "2026-12-27"
         }
       ],
       "latitude": 40.71,
