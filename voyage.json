@@ -6,6 +6,7 @@
       "nom": "Dakar",
       "pays": "Sénégal",
       "aeroport": "Aéroport international Blaise Diagne",
+      "aeroport_en": "Blaise Diagne International Airport",
       "code": "DSS",
       "vols_url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20DSS",
       "infos_officielles_url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Senegal.html"
@@ -15,6 +16,7 @@
       "nom": "Abidjan",
       "pays": "Côte d'Ivoire",
       "aeroport": "Aéroport international Félix-Houphouët-Boigny",
+      "aeroport_en": "Félix-Houphouët-Boigny International Airport",
       "code": "ABJ",
       "vols_url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20ABJ",
       "infos_officielles_url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/CotedIvoire.html"
@@ -24,6 +26,7 @@
       "nom": "Banjul",
       "pays": "Gambie",
       "aeroport": "Aéroport international de Banjul",
+      "aeroport_en": "Banjul International Airport",
       "code": "BJL",
       "vols_url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20BJL",
       "infos_officielles_url": "https://travel.state.gov/en/international-travel/travel-advisories/the-gambia.html"
@@ -57,6 +60,18 @@
       "code": "ABV",
       "vols_url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20ABV",
       "infos_officielles_url": "https://travel.state.gov/en/international-travel/travel-advisories/nigeria.html"
+    }
+  ],
+  "destinations_bientot": [
+    {
+      "id": "conakry",
+      "nom": "Conakry",
+      "pays": "Guinée"
+    },
+    {
+      "id": "bamako",
+      "nom": "Bamako",
+      "pays": "Mali"
     }
   ],
   "checklist": [
@@ -238,7 +253,8 @@
       "valises_incluses": 2,
       "poids_max_kg": 23,
       "prix_valise_supp_usd": null,
-      "tarif_reference": "Économie"
+      "tarif_reference": "Économie",
+      "tarif_reference_en": "Economy"
     },
     {
       "id": "air-france",
@@ -256,7 +272,8 @@
       "valises_incluses": 2,
       "poids_max_kg": 23,
       "prix_valise_supp_usd": null,
-      "tarif_reference": "Économie"
+      "tarif_reference": "Économie",
+      "tarif_reference_en": "Economy"
     }
   ],
   "compagnies_v2": [
@@ -294,22 +311,22 @@
       ],
       "direct": false,
       "escales": {
-        "dakar": "Paris",
-        "abidjan": "Dakar"
+        "dakar": "Paris"
       },
       "mise_en_avant": true,
-      "trajet": "Compagnie nationale du Sénégal. Plus de vol direct depuis New York : un premier vol jusqu'à une ville desservie (par exemple Paris), puis Air Sénégal.",
-      "trajet_en": "Senegal's national airline. No more nonstop flight from New York: a first flight to a city it serves (for example Paris), then Air Sénégal.",
+      "trajet": "Compagnie nationale du Sénégal. Plus de vol direct depuis New York : un premier vol jusqu'à une ville desservie (par exemple Paris), puis Air Sénégal. Pour Abidjan, il faut encore changer d'avion à Dakar.",
+      "trajet_en": "Senegal's national airline. No more nonstop flight from New York: a first flight to a city it serves (for example Paris), then Air Sénégal. For Abidjan, you change planes again in Dakar.",
       "valises_incluses": 2,
       "poids_max_kg": 23,
       "prix_valise_supp_usd": null,
-      "valise_supp": "Valise supplémentaire : prix sur flyairsenegal.com",
-      "valise_supp_en": "Extra bag: price on flyairsenegal.com",
+      "valise_supp": "Vers Abidjan, le poids permis peut être de 20 kg par valise : vérifiez votre billet. Valise supplémentaire : prix sur flyairsenegal.com",
+      "valise_supp_en": "To Abidjan, the limit may be 20 kg per bag: check your ticket. Extra bag: price on flyairsenegal.com",
       "tarif_reference": "Vols internationaux",
-      "lien": "https://flyairsenegal.com/service-client/police-de-bagages/",
-      "verifie_le": "2026-12-21",
+      "tarif_reference_en": "International flights",
+      "lien": "https://flyairsenegal.com/en/plan-travel/baggage-and-service-charges/",
+      "verifie_le": "2026-12-28",
       "visa_transit": true,
-      "visa_lien": "https://france-visas.gouv.fr/web/france-visas/visa-de-transit",
+      "visa_lien": "https://france-visas.gouv.fr/fr/visa-de-transit-aeroportuaire",
       "a_confirmer": false
     },
     {
@@ -337,11 +354,12 @@
       "valises_incluses": 2,
       "poids_max_kg": 23,
       "prix_valise_supp_usd": null,
-      "valise_supp": "Tarif Eco Essential : 1 seule valise. Parfois 1 valise en haute saison.",
-      "valise_supp_en": "Eco Essential fare: 1 bag only. Sometimes 1 bag in peak season.",
+      "valise_supp": "Tarif Eco Essential : 1 valise de 23 kg au lieu de 2. En haute saison (été), d'autres billets peuvent aussi être limités à 1 valise vers certaines destinations : vérifiez le vôtre.",
+      "valise_supp_en": "Eco Essential fare: 1 bag of 23 kg instead of 2. In peak season (summer), other tickets may also be limited to 1 bag to some destinations: check yours.",
       "tarif_reference": "Économie",
+      "tarif_reference_en": "Economy",
       "lien": "https://www.royalairmaroc.com/us-en/checked-baggage",
-      "verifie_le": "2026-12-21",
+      "verifie_le": "2026-12-28",
       "visa_transit": true,
       "visa_lien": "https://www.consulat.ma/",
       "a_confirmer": false
@@ -368,10 +386,11 @@
       "valise_supp": "Valise supplémentaire : prix sur airfrance.us",
       "valise_supp_en": "Extra bag: price on airfrance.us",
       "tarif_reference": "Économie",
+      "tarif_reference_en": "Economy",
       "lien": "https://wwws.airfrance.us/information/legal/us-regulation",
       "verifie_le": "2026-12-12",
       "visa_transit": true,
-      "visa_lien": "https://france-visas.gouv.fr/web/france-visas/visa-de-transit",
+      "visa_lien": "https://france-visas.gouv.fr/fr/visa-de-transit-aeroportuaire",
       "a_confirmer": false
     },
     {
@@ -421,6 +440,7 @@
       "poids_max_kg": null,
       "prix_valise_supp_usd": null,
       "tarif_reference": "Économie",
+      "tarif_reference_en": "Economy",
       "lien": "https://www.turkishairlines.com/en-us/flights/baggage-allowance/",
       "verifie_le": "",
       "visa_transit": true,
@@ -497,6 +517,7 @@
       "poids_max_kg": 23,
       "prix_valise_supp_usd": null,
       "tarif_reference": "Économie",
+      "tarif_reference_en": "Economy",
       "lien": "https://www.ethiopianairlines.com/us/information/baggage-information/free-baggage-allowance",
       "verifie_le": "",
       "visa_transit": true,

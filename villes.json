@@ -32,7 +32,7 @@
           "categorie": "manger",
           "type": "Restaurant sénégalais",
           "nom": "Le Baobab Gouygui",
-          "adresse": "120 West 116th Street (entre Lenox et 7th Ave), New York, NY 10026",
+          "adresse": "120 West 116th Street, New York, NY 10026",
           "quartier": "Harlem",
           "telephone": "(212) 864-4700",
           "site": "https://lebaobabharlem.com",
@@ -347,7 +347,7 @@
               {
                 "nom": "Saha Saha",
                 "description_fr": "Feuilles de patate",
-                "description_en": "Potato leaf",
+                "description_en": "Potato leaves",
                 "prix": 18
               }
             ],
@@ -519,7 +519,7 @@
           "id": "marche-malcolm-shabazz",
           "categorie": "communaute",
           "type": "Marché",
-          "nom": "Marché Malcolm Shabazz (Harlem Market)",
+          "nom": "Malcolm Shabazz Harlem Market",
           "adresse": "52 W 116th St, New York, NY 10026",
           "quartier": "Harlem",
           "telephone": "",
@@ -534,7 +534,7 @@
           "categorie": "services",
           "type": "Consulat",
           "nom": "Consulat général du Sénégal",
-          "adresse": "589 8th Ave, 16e étage, New York, NY 10018",
+          "adresse": "589 8th Ave, 16th Floor, New York, NY 10018",
           "quartier": "Midtown",
           "telephone": "",
           "site": "",

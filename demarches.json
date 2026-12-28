@@ -203,6 +203,23 @@
       "source": "https://nigeriaembassyusa.org/contact-us/"
     },
     {
+      "id": "gm-ambassade-washington",
+      "pays": "GM",
+      "nom": "Ambassade de Gambie à Washington",
+      "nom_en": "Embassy of The Gambia in Washington",
+      "adresse": "5630 16th Street NW, Washington, DC 20011",
+      "telephone": "(202) 785-1399",
+      "email": "info@gambiaembassydc.gm",
+      "site": "https://gambiaembassydc.gm/",
+      "rendez_vous": "",
+      "horaires": "Lundi à jeudi, 9 h – 16 h ; vendredi, 9 h – 12 h",
+      "horaires_en": "Monday to Thursday, 9 AM – 4 PM; Friday, 9 AM – 12 PM",
+      "note": "Appelez avant de vous déplacer.",
+      "note_en": "Call before you go.",
+      "verifie_le": "2026-12-28",
+      "source": "https://gambiaembassydc.gm/contact/"
+    },
+    {
       "id": "gn-ambassade-washington",
       "pays": "GN",
       "nom": "Ambassade de Guinée à Washington",
@@ -246,9 +263,9 @@
       "texte": "Depuis le 30 octobre 2026, les Ivoiriens des États-Unis peuvent se faire enrôler pour la carte nationale d'identité à l'ambassade de Côte d'Ivoire à Washington, avec l'ONECI, sans voyager en Côte d'Ivoire. Appelez le service consulaire pour les conditions et les frais.",
       "titre_en": "Ivorian ID card: enrollment now at the embassy",
       "texte_en": "Since October 30, 2026, Ivorians in the US can enroll for the national ID card at the Embassy of Côte d'Ivoire in Washington, with ONECI, without traveling to Côte d'Ivoire. Call the consular service for requirements and fees.",
-      "date": "2026-10-30",
+      "date": "2026-12-28",
       "expire": "",
-      "source": "KOACI, 1er novembre 2026",
+      "source": "ambaciusa.org",
       "lien": "tel:+12029380310",
       "lien_texte": "Appeler le service consulaire",
       "lien_texte_en": "Call the consular service"
@@ -353,11 +370,11 @@
       "titre_en": "Visa for Côte d'Ivoire",
       "texte": "Pour un proche non ivoirien : les conditions et la demande sont expliquées sur le site de l'ambassade (passeport valide au moins 6 mois).",
       "texte_en": "For a non-Ivorian relative: requirements and application are explained on the embassy website (passport valid at least 6 months).",
-      "lien": "https://www.ambaciusa.org/visa-infos.php",
+      "lien": "https://ambaciusa.org/visa-infos.php",
       "lien_texte": "Infos visa",
       "lien_texte_en": "Visa info",
-      "verifie_le": "2026-12-13",
-      "source": "https://www.ambaciusa.org/visa-infos.php"
+      "verifie_le": "2026-12-28",
+      "source": "https://ambaciusa.org/visa-infos.php"
     },
     {
       "id": "ci-passeport",

@@ -9,6 +9,7 @@
         "Abidjan"
       ],
       "description": "Plateforme logistique basée à Dakar (2W Logistics) : envoi de colis et fret en Afrique, notamment au Sénégal et en Côte d'Ivoire. Pour un envoi depuis les États-Unis, demandez un devis.",
+      "description_en": "Logistics platform based in Dakar (2W Logistics): parcels and freight in Africa, notably Senegal and Côte d'Ivoire. To ship from the United States, ask for a quote.",
       "prix_kg_usd": null,
       "delai": "Sur devis",
       "site": "https://logidoo.co",
@@ -18,6 +19,7 @@
       "couleur": "#F1C413",
       "couleur_texte": "#111111",
       "slogan": "Vos colis partout en Afrique, à prix compétitifs",
+      "slogan_en": "Your parcels all over Africa, at competitive prices",
       "images": []
     },
     {

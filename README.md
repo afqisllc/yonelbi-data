@@ -58,3 +58,5 @@ Exemple : les fiches bagages du build 6 sont dans `voyage.json` › `compagnies_
 - `prix.json`, Guinée et Mali : `rate: 0` = service confirmé, prix à relever. `paused: true` = service non affiché (Remitly, Ria, et Taptap Send tant que son site ne confirme pas États-Unis → Guinée ou Mali).
 - `retraits.json` › `operateurs_par_pays` : `cash` = filtre « Espèces ».
 - `config.json` › `je_suis_la_actif`, `populaire_actif`, `autre_pays_actif` : `false` éteint la fonction. Absents = allumés.
+- `config.json` › `formulaires_guinee_mali` : `true` affiche la Guinée et le Mali dans les formulaires. À allumer seulement APRÈS la mise à jour du serveur. Absent = éteint.
+- `voyage.json` › `destinations_bientot` : villes sans informations officielles vérifiées (« Bientôt pour … »). Pour ouvrir une ville, l'ajouter dans `destinations`.

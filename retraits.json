@@ -97,6 +97,28 @@
         "confirme": true,
         "note": "Wave ajouté en novembre 2026."
       },
+      "ria": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": [
+              "orange",
+              "mtn",
+              "moov"
+            ]
+          },
+          {
+            "type": "banque"
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.riamoneytransfer.com/en-us/send-money-to-cote-divoire/",
+        "verifie_le": "2026-12-28",
+        "confirme": true,
+        "note": "Portefeuilles : liste du centre d'aide de Ria (Orange Money, MTN MoMo, Moov Money). Wave n'y figure pas."
+      },
       "xoom": {
         "modes": [
           {

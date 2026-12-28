@@ -21,10 +21,12 @@
       "etapes": [
         {
           "titre": "Campagne de dons lancée",
+          "titre_en": "Fundraising campaign launched",
           "statut": "en cours"
         },
         {
           "titre": "Présentation du comité – 3 janvier 2027",
+          "titre_en": "Committee presentation – January 3, 2027",
           "statut": "à venir"
         }
       ],
@@ -106,7 +108,7 @@
       "tag": "Événement",
       "titre": "Concert : Ayra Starr à Brooklyn",
       "titre_en": "Concert: Ayra Starr in Brooklyn",
-      "texte": "Le dimanche 28 mars au Brooklyn Paramount, 385 Flatbush Ave. Extension, Brooklyn. La star nigériane Ayra Starr en tournée « Starrgirl ». Concert vers 19 h. Achète uniquement sur le site officiel de la salle, méfie-toi des revendeurs (Yonelbi ne vend pas de billets).",
+      "texte": "Le dimanche 28 mars au Brooklyn Paramount, 385 Flatbush Ave. Extension, Brooklyn. La star nigériane Ayra Starr en tournée « Starrgirl ». Concert vers 19 h. Achetez uniquement sur le site officiel de la salle, méfiez-vous des revendeurs (Yonelbi ne vend pas de billets).",
       "texte_en": "Sunday, March 28 at Brooklyn Paramount, 385 Flatbush Ave. Extension, Brooklyn. Nigerian star Ayra Starr on her “Starrgirl” tour. Show around 7 PM. Buy only from the venue's official site and beware of resellers (Yonelbi does not sell tickets).",
       "date": "2027-03-28",
       "expire": "2027-03-29",
@@ -143,9 +145,9 @@
       "id": "proposer-evenement",
       "tag": "Info",
       "titre": "Vous organisez un événement ?",
-      "texte": "Concert, soirée, fête religieuse, conférence ou rencontre : annoncez-le gratuitement dans Sondel. Chaque événement est vérifié avant publication.",
+      "texte": "Concert, soirée, fête religieuse, conférence ou rencontre : annoncez-le gratuitement dans Sondel. Les événements sont publiés tout de suite et retirés s'ils sont signalés.",
       "titre_en": "Organizing an event?",
-      "texte_en": "Concert, party, religious celebration, talk or meetup: list it for free in Sondel. Every event is checked before it goes live.",
+      "texte_en": "Concert, party, religious celebration, talk or meetup: list it for free in Sondel. Events are published right away and removed if they are reported.",
       "lien": "https://yonelbi.com/evenements",
       "lien_texte": "Proposez-le gratuitement",
       "lien_texte_en": "List it for free",
