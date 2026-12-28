@@ -52,3 +52,9 @@ Exemple : les fiches bagages du build 6 sont dans `voyage.json` › `compagnies_
 - `actu.json` › `communautes` (facultatif) : liste de pays (`["GH"]`) pour les filtres d'événements.
 - `config.json` › `logement_villes` : villes où l'on peut publier un logement.
 - `lieux_culte.json` : églises et mosquées confirmées par leur site officiel. `site` et `verifie_le` obligatoires, sinon le lieu n'est pas affiché. Ordre alphabétique : ni classement, ni partenaire, ni commentaire.
+
+## Guinée, Mali, « Autre pays » et Sondel vivant (sections 134 et 135)
+- `corridors.json` › `pays` › `fete_nationale` (facultatif) : `{ jour: "10-02", titre, titre_en, texte, texte_en, source, verifie_le }`. Montrée dans Sondel à ceux qui ont choisi ce pays ; revient seule chaque année.
+- `prix.json`, Guinée et Mali : `rate: 0` = service confirmé, prix à relever. `paused: true` = service non affiché (Remitly, Ria, et Taptap Send tant que son site ne confirme pas États-Unis → Guinée ou Mali).
+- `retraits.json` › `operateurs_par_pays` : `cash` = filtre « Espèces ».
+- `config.json` › `je_suis_la_actif`, `populaire_actif`, `autre_pays_actif` : `false` éteint la fonction. Absents = allumés.

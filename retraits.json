@@ -14,7 +14,8 @@
     "bank": "Compte bancaire",
     "opay": "OPay",
     "palmpay": "PalmPay",
-    "moniepoint": "Moniepoint"
+    "moniepoint": "Moniepoint",
+    "cash": "Espèces"
   },
   "operateurs_par_pays": {
     "SN": [
@@ -44,6 +45,17 @@
       "opay",
       "palmpay",
       "moniepoint"
+    ],
+    "GN": [
+      "orange",
+      "mtn",
+      "bank",
+      "cash"
+    ],
+    "ML": [
+      "orange",
+      "bank",
+      "cash"
     ]
   },
   "operateurs_par_pays_note": "Moyens de réception proposés dans les filtres « Je reçois sur », par pays. MTN et Moov n'existent pas au Sénégal.",
@@ -620,6 +632,127 @@
         "verifie_le": "2026-12-27",
         "confirme": true,
         "sans_mobile_money": true
+      }
+    },
+    "GN": {
+      "sendwave": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": [
+              "orange"
+            ]
+          }
+        ],
+        "source": "https://www.sendwave.com/en/countries/guinea/us",
+        "verifie_le": "2026-12-27",
+        "confirme": true
+      },
+      "worldremit": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": [
+              "mtn"
+            ]
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.worldremit.com/en-us/guinea-conakry",
+        "verifie_le": "2026-12-27",
+        "confirme": true,
+        "note": "Opérateur MTN : https://www.worldremit.com/en/guinea-conakry/mobile-money . MTN a quitté la Guinée (réseau devenu Areeba, source : presse) ; le site écrit encore « MTN »."
+      },
+      "westernunion": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": [
+              "orange"
+            ]
+          },
+          {
+            "type": "banque"
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.westernunion.com/us/en/send-money-to-guinea.html",
+        "verifie_le": "2026-12-27",
+        "confirme": true
+      },
+      "xoom": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": [
+              "orange",
+              "mtn"
+            ]
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.xoom.com/guinea/send-money",
+        "verifie_le": "2026-12-27",
+        "confirme": true,
+        "note": "MTN a quitté la Guinée (réseau devenu Areeba, source : presse) ; le site écrit encore « MTN »."
+      }
+    },
+    "ML": {
+      "worldremit": {
+        "modes": [
+          {
+            "type": "banque"
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.worldremit.com/en-us/mali",
+        "verifie_le": "2026-12-27",
+        "confirme": true,
+        "sans_mobile_money": true,
+        "note": "Le site cite aussi le mobile money, sans opérateur."
+      },
+      "westernunion": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": [
+              "orange"
+            ]
+          },
+          {
+            "type": "banque"
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.westernunion.com/us/en/send-money-to-mali.html",
+        "verifie_le": "2026-12-27",
+        "confirme": true
+      },
+      "xoom": {
+        "modes": [
+          {
+            "type": "mobile_money",
+            "operateurs": [
+              "orange"
+            ]
+          },
+          {
+            "type": "especes"
+          }
+        ],
+        "source": "https://www.xoom.com/mali/send-money",
+        "verifie_le": "2026-12-27",
+        "confirme": true
       }
     }
   }

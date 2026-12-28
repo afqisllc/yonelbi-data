@@ -53,5 +53,8 @@
   "suivre_organisateur_actif": true,
   "notif_evenements_actif": true,
   "auto_publication_auto": true,
-  "auto_numero_public": true
+  "auto_numero_public": true,
+  "je_suis_la_actif": true,
+  "populaire_actif": true,
+  "autre_pays_actif": true
 }

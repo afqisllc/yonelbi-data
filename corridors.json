@@ -164,7 +164,16 @@
         ]
       },
       "ordre": 5,
-      "affiche": true
+      "affiche": true,
+      "fete_nationale": {
+        "jour": "09-22",
+        "titre": "Fête de l'indépendance du Mali",
+        "titre_en": "Mali Independence Day",
+        "texte": "Indépendance proclamée le 22 septembre 1960.",
+        "texte_en": "Independence declared on September 22, 1960.",
+        "source": "https://koulouba.ml",
+        "verifie_le": "2026-12-27"
+      }
     },
     {
       "code": "BF",
@@ -366,7 +375,16 @@
         ]
       },
       "ordre": 16,
-      "affiche": true
+      "affiche": true,
+      "fete_nationale": {
+        "jour": "10-02",
+        "titre": "Fête de l'indépendance de la Guinée",
+        "titre_en": "Guinea Independence Day",
+        "texte": "Indépendance le 2 octobre 1958.",
+        "texte_en": "Independence on October 2, 1958.",
+        "source": "https://www.oacps.org/news/guinea-national-day-october-2",
+        "verifie_le": "2026-12-27"
+      }
     },
     {
       "code": "CD",
@@ -541,6 +559,22 @@
       "ouvert": false,
       "ouvert_des_build": 35,
       "note": "Nigeria (NGN) : s'ouvre seulement dans les versions de l'app à partir du build 35. Les versions plus anciennes lisent « ouvert: false »."
+    },
+    {
+      "id": "US-GN",
+      "de": "US",
+      "vers": "GN",
+      "ouvert": false,
+      "ouvert_des_build": 35,
+      "note": "Guinée (GNF) : version légère (Comparer, Ambassade, fête nationale). S'ouvre seulement dans les versions de l'app à partir du build 35."
+    },
+    {
+      "id": "US-ML",
+      "de": "US",
+      "vers": "ML",
+      "ouvert": false,
+      "ouvert_des_build": 35,
+      "note": "Mali (XOF) : version légère (Comparer, Ambassade, fête nationale). S'ouvre seulement dans les versions de l'app à partir du build 35."
     }
   ],
   "mise_a_jour_conseillee": 0

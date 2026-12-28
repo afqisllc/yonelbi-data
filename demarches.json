@@ -30,6 +30,16 @@
       "id": "NG",
       "nom": "Nigeria",
       "nom_en": "Nigeria"
+    },
+    {
+      "id": "GN",
+      "nom": "Guinée",
+      "nom_en": "Guinea"
+    },
+    {
+      "id": "ML",
+      "nom": "Mali",
+      "nom_en": "Mali"
     }
   ],
   "sections": [
@@ -191,6 +201,40 @@
       "note_en": "Extension 100.",
       "verifie_le": "2026-12-27",
       "source": "https://nigeriaembassyusa.org/contact-us/"
+    },
+    {
+      "id": "gn-ambassade-washington",
+      "pays": "GN",
+      "nom": "Ambassade de Guinée à Washington",
+      "nom_en": "Embassy of Guinea in Washington",
+      "adresse": "",
+      "telephone": "(202) 986-4300",
+      "email": "ambassadeguineewashington@yahoo.com",
+      "site": "",
+      "rendez_vous": "",
+      "horaires": "",
+      "horaires_en": "",
+      "note": "Adresse et horaires non confirmés : appelez avant de vous déplacer.",
+      "note_en": "Address and hours not confirmed: call before you go.",
+      "verifie_le": "2026-12-27",
+      "source": "https://mae.gov.gn/amerique"
+    },
+    {
+      "id": "ml-ambassade-washington",
+      "pays": "ML",
+      "nom": "Ambassade du Mali à Washington",
+      "nom_en": "Embassy of Mali in Washington",
+      "adresse": "2130 R St NW, Washington, DC 20008",
+      "telephone": "(202) 332-2249",
+      "email": "info@ambamali-us.ml",
+      "site": "https://maliembassy.us/",
+      "rendez_vous": "",
+      "horaires": "Lundi à vendredi, 9 h – 17 h",
+      "horaires_en": "Monday to Friday, 9 AM – 5 PM",
+      "note": "Appelez avant de vous déplacer.",
+      "note_en": "Call before you go.",
+      "verifie_le": "2026-12-27",
+      "source": "https://maliembassy.us/contacts/"
     }
   ],
   "annonces": [
