@@ -226,7 +226,43 @@
                 "soulou"
               ]
             }
-          }
+          },
+          "menu": {
+            "dim": [
+              {
+                "nom": "Thiébou Djeun",
+                "description_fr": "Riz rouge au poisson, aubergine, chou et carottes",
+                "description_en": "Red jollof rice with fish, eggplant, cabbage and carrots",
+                "prix": 18,
+                "plat_du_jour": true
+              },
+              {
+                "nom": "Thiébou Yapp",
+                "description_fr": "Riz à l'agneau, légumes, sauce oignon à part",
+                "description_en": "Lamb jollof rice, vegetables, onion sauce on the side",
+                "prix": 18
+              },
+              {
+                "nom": "Thiébou Guinaar",
+                "description_fr": "Riz au poulet, légumes, sauce oignon à part",
+                "description_en": "Chicken jollof rice, vegetables, onion sauce on the side",
+                "prix": 18
+              },
+              {
+                "nom": "Poulet Yassa",
+                "description_fr": "Poulet mariné au citron et oignons, riz blanc",
+                "description_en": "Chicken marinated in lemon and onions, white rice",
+                "prix": 18
+              },
+              {
+                "nom": "Soulou Khou",
+                "description_fr": "Sauce arachide au poisson et gombo, riz blanc",
+                "description_en": "Peanut stew with fish and okra, white rice",
+                "prix": 18
+              }
+            ]
+          },
+          "menu_verifie_le": "2026-12-28"
         },
         {
           "id": "adja-khady",
