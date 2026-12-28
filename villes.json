@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-22",
+  "maj": "2026-12-27",
   "categories": [
     {
       "id": "manger",
@@ -332,6 +332,37 @@
           "partenaire": false,
           "verifie_le": "2026-12-12",
           "pays": "CI"
+        },
+        {
+          "id": "alikima-auto-body",
+          "categorie": "services",
+          "type": "Carrosserie auto",
+          "nom": "Alikima Auto Body Shop",
+          "adresse": "502 E 167th Street, Bronx, NY 10452",
+          "quartier": "Bronx",
+          "telephone": "(917) 809-0449",
+          "site": "",
+          "description": "Carrosserie : soudure, ponçage, rouille, mastic, apprêt et peinture.",
+          "description_en": "Auto body work: welding, sanding, rust removal, filler, priming and painting.",
+          "services": [
+            "Soudure",
+            "Ponçage",
+            "Traitement de la rouille",
+            "Mastic",
+            "Apprêt",
+            "Peinture"
+          ],
+          "services_en": [
+            "Welding",
+            "Sanding",
+            "Rust removal",
+            "Filler",
+            "Priming",
+            "Painting"
+          ],
+          "partenaire": false,
+          "verifie_le": "2026-12-27",
+          "ajoute_le": "2026-12-27"
         }
       ],
       "latitude": 40.71,
