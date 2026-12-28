@@ -228,13 +228,199 @@
             }
           },
           "menu": {
+            "lun": [
+              {
+                "nom": "Thiébou Djeun",
+                "description_fr": "Riz rouge au poisson, aubergine, chou et carottes",
+                "description_en": "Red jollof rice with fish, eggplant, cabbage and carrots",
+                "prix": 18
+              },
+              {
+                "nom": "Thiébou Yapp",
+                "description_fr": "Riz à l'agneau, légumes, sauce oignon à part",
+                "description_en": "Lamb jollof rice, vegetables, onion sauce on the side",
+                "prix": 18
+              },
+              {
+                "nom": "Thiou Poisson",
+                "description_fr": "Poisson mijoté à la sauce tomate, légumes frais et oignons, riz blanc",
+                "description_en": "Fish stewed in tomato sauce with fresh vegetables and onions, white rice",
+                "prix": 18
+              },
+              {
+                "nom": "Soupou Kandja",
+                "description_fr": "Poisson, sauce à l'huile de palme et gombo frais, riz blanc",
+                "description_en": "Fish in palm oil sauce with fresh okra, white rice",
+                "prix": 18
+              },
+              {
+                "nom": "Thiébou Naar",
+                "description_fr": "Agneau mijoté et riz rouge",
+                "description_en": "Stewed lamb with jollof rice",
+                "prix": 20
+              },
+              {
+                "nom": "Dakhine",
+                "description_fr": "Agneau, riz et haricots mijotés dans une sauce à l'arachide",
+                "description_en": "Lamb, rice and beans stewed in a rich peanut sauce",
+                "prix": 18
+              }
+            ],
+            "mar": [
+              {
+                "nom": "Thiébou Djeun",
+                "description_fr": "Riz rouge au poisson, aubergine, chou et carottes",
+                "description_en": "Red jollof rice with fish, eggplant, cabbage and carrots",
+                "prix": 18
+              },
+              {
+                "nom": "Thiébou Yapp",
+                "description_fr": "Riz à l'agneau, légumes, sauce oignon à part",
+                "description_en": "Lamb jollof rice, vegetables, onion sauce on the side",
+                "prix": 18
+              },
+              {
+                "nom": "Thiou Kandja",
+                "description_fr": "Agneau mijoté à la sauce tomate, gombo, légumes frais et oignons, riz blanc",
+                "description_en": "Lamb stewed in tomato sauce with okra, fresh vegetables and onions, white rice",
+                "prix": 18
+              },
+              {
+                "nom": "Mafé à l'agneau",
+                "description_fr": "Agneau dans une sauce onctueuse à l'arachide, riz blanc",
+                "description_en": "Lamb in a creamy peanut sauce, white rice",
+                "prix": 18
+              },
+              {
+                "nom": "Mbakhal",
+                "description_fr": "Agneau mijoté avec du riz",
+                "description_en": "Lamb stewed with rice",
+                "prix": 18
+              }
+            ],
+            "mer": [
+              {
+                "nom": "Thiébou Djeun",
+                "description_fr": "Riz rouge au poisson, aubergine, chou et carottes",
+                "description_en": "Red jollof rice with fish, eggplant, cabbage and carrots",
+                "prix": 18
+              },
+              {
+                "nom": "Thiébou Yapp",
+                "description_fr": "Riz à l'agneau, légumes, sauce oignon à part",
+                "description_en": "Lamb jollof rice, vegetables, onion sauce on the side",
+                "prix": 18
+              },
+              {
+                "nom": "Borokhé",
+                "description_fr": "Agneau et poisson fumé, feuilles de manioc, huile de palme et arachide, riz blanc",
+                "description_en": "Lamb and smoked fish with cassava leaves, palm oil and peanut, white rice",
+                "prix": 18
+              },
+              {
+                "nom": "Domoda Yapp",
+                "description_fr": "Agneau à la sauce tomate liée à la farine, légumes frais et oignons, riz blanc",
+                "description_en": "Lamb in tomato sauce thickened with wheat flour, fresh vegetables and onions, white rice",
+                "prix": 18
+              }
+            ],
+            "jeu": [
+              {
+                "nom": "Thiébou Djeun",
+                "description_fr": "Riz rouge au poisson, aubergine, chou et carottes",
+                "description_en": "Red jollof rice with fish, eggplant, cabbage and carrots",
+                "prix": 18
+              },
+              {
+                "nom": "Thiébou Yapp",
+                "description_fr": "Riz à l'agneau, légumes, sauce oignon à part",
+                "description_en": "Lamb jollof rice, vegetables, onion sauce on the side",
+                "prix": 18
+              },
+              {
+                "nom": "Mafé à l'agneau",
+                "description_fr": "Agneau dans une sauce onctueuse à l'arachide, riz blanc",
+                "description_en": "Lamb in a creamy peanut sauce, white rice",
+                "prix": 18
+              },
+              {
+                "nom": "Saha Saha",
+                "description_fr": "Feuilles de patate",
+                "description_en": "Potato leaf",
+                "prix": 18
+              }
+            ],
+            "ven": [
+              {
+                "nom": "Thiébou Djeun",
+                "description_fr": "Riz rouge au poisson, aubergine, chou et carottes",
+                "description_en": "Red jollof rice with fish, eggplant, cabbage and carrots",
+                "prix": 18
+              },
+              {
+                "nom": "Thiébou Yapp",
+                "description_fr": "Riz à l'agneau, légumes, sauce oignon à part",
+                "description_en": "Lamb jollof rice, vegetables, onion sauce on the side",
+                "prix": 18
+              },
+              {
+                "nom": "Domoda Yapp",
+                "description_fr": "Agneau à la sauce tomate liée à la farine, légumes frais et oignons, riz blanc",
+                "description_en": "Lamb in tomato sauce thickened with wheat flour, fresh vegetables and onions, white rice",
+                "prix": 18
+              },
+              {
+                "nom": "Soupou Kandja",
+                "description_fr": "Poisson, sauce à l'huile de palme et gombo frais, riz blanc",
+                "description_en": "Fish in palm oil sauce with fresh okra, white rice",
+                "prix": 18
+              },
+              {
+                "nom": "Thiébou Kéthiakh",
+                "description_fr": "Riz rouge au poisson séché et aux haricots, sauce tomate",
+                "description_en": "Red jollof rice with dried fish and beans, tomato sauce",
+                "prix": 18
+              }
+            ],
+            "sam": [
+              {
+                "nom": "Thiébou Djeun",
+                "description_fr": "Riz rouge au poisson, aubergine, chou et carottes",
+                "description_en": "Red jollof rice with fish, eggplant, cabbage and carrots",
+                "prix": 18
+              },
+              {
+                "nom": "Thiébou Yapp",
+                "description_fr": "Riz à l'agneau, légumes, sauce oignon à part",
+                "description_en": "Lamb jollof rice, vegetables, onion sauce on the side",
+                "prix": 18
+              },
+              {
+                "nom": "Mafé à l'agneau",
+                "description_fr": "Agneau dans une sauce onctueuse à l'arachide, riz blanc",
+                "description_en": "Lamb in a creamy peanut sauce, white rice",
+                "prix": 18
+              },
+              {
+                "nom": "Poulet Yassa",
+                "description_fr": "Poulet mariné au citron et oignons, riz blanc",
+                "description_en": "Chicken marinated in lemon and onions, white rice",
+                "prix": 18
+              },
+              {
+                "nom": "Thiébou Guinaar",
+                "description_fr": "Riz au poulet, légumes, sauce oignon à part",
+                "description_en": "Chicken jollof rice, vegetables, onion sauce on the side",
+                "prix": 18
+              }
+            ],
             "dim": [
               {
                 "nom": "Thiébou Djeun",
                 "description_fr": "Riz rouge au poisson, aubergine, chou et carottes",
                 "description_en": "Red jollof rice with fish, eggplant, cabbage and carrots",
                 "prix": 18,
-                "plat_du_jour": true
+                "plat_du_jour": false
               },
               {
                 "nom": "Thiébou Yapp",
