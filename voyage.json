@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-17",
+  "maj": "2026-12-29",
   "destinations": [
     {
       "id": "dakar",
@@ -60,6 +60,26 @@
       "code": "ABV",
       "vols_url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20ABV",
       "infos_officielles_url": "https://travel.state.gov/en/international-travel/travel-advisories/nigeria.html"
+    },
+    {
+      "id": "conakry",
+      "nom": "Conakry",
+      "pays": "Guinée",
+      "aeroport": "Aéroport international Ahmed Sékou Touré",
+      "aeroport_en": "Ahmed Sékou Touré International Airport",
+      "code": "CKY",
+      "vols_url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20CKY",
+      "infos_officielles_url": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/guinea-travel-advisory.html"
+    },
+    {
+      "id": "bamako",
+      "nom": "Bamako",
+      "pays": "Mali",
+      "aeroport": "Aéroport international Modibo Keïta",
+      "aeroport_en": "Modibo Keita International Airport",
+      "code": "BKO",
+      "vols_url": "https://www.google.com/travel/flights?q=Flights%20from%20New%20York%20to%20BKO",
+      "infos_officielles_url": "https://travel.state.gov/en/international-travel/travel-advisories/mali.html"
     }
   ],
   "destinations_bientot": [
@@ -83,7 +103,9 @@
         "banjul",
         "accra",
         "lagos",
-        "abuja"
+        "abuja",
+        "conakry",
+        "bamako"
       ],
       "titre": "Passeport valide",
       "texte": "Vérifiez la date d'expiration de votre passeport bien avant le départ. Certains pays exigent une validité de 6 mois à l'entrée.",
@@ -113,7 +135,9 @@
         "banjul",
         "accra",
         "lagos",
-        "abuja"
+        "abuja",
+        "conakry",
+        "bamako"
       ],
       "titre": "Conditions d'entrée",
       "texte": "Les conditions (visa, validité du passeport, vaccins) dépendent de votre nationalité. Vérifiez-les sur une source officielle avant de réserver.",
@@ -132,7 +156,9 @@
         "banjul",
         "accra",
         "lagos",
-        "abuja"
+        "abuja",
+        "conakry",
+        "bamako"
       ],
       "titre": "Vaccins et certificat",
       "texte": "Un certificat de vaccination contre la fièvre jaune peut être exigé à l'arrivée selon le pays. Gardez votre carnet jaune avec votre passeport.",
@@ -151,7 +177,9 @@
         "banjul",
         "accra",
         "lagos",
-        "abuja"
+        "abuja",
+        "conakry",
+        "bamako"
       ],
       "titre": "Assurance voyage",
       "texte": "Vérifiez si votre assurance santé vous couvre à l'étranger, sinon prenez une assurance voyage.",
@@ -180,7 +208,9 @@
         "banjul",
         "accra",
         "lagos",
-        "abuja"
+        "abuja",
+        "conakry",
+        "bamako"
       ],
       "titre": "Trop de bagages ?",
       "texte": "Envoyez le surplus avec un GP ou un cargo plutôt que de payer l'excédent.",
@@ -197,13 +227,29 @@
         "banjul",
         "accra",
         "lagos",
-        "abuja"
+        "abuja",
+        "conakry",
+        "bamako"
       ],
       "titre": "Enregistrement en ligne",
       "texte": "Enregistrez-vous en ligne auprès de votre compagnie la veille du départ.",
       "titre_en": "Online check-in",
       "texte_en": "Check in online with your airline the day before you leave.",
       "jours_avant": 1
+    },
+    {
+      "id": "avis-mali",
+      "destinations": [
+        "bamako"
+      ],
+      "titre": "Mali : lisez l'avis officiel avant de réserver",
+      "texte": "Les États-Unis déconseillent tout voyage au Mali (niveau 4, « ne pas voyager », avis du 8 juin 2026) : insécurité, y compris à Bamako. Les visas pour les citoyens américains sont aussi suspendus, sauf exceptions. Vérifiez la situation du jour avant d'acheter un billet.",
+      "titre_en": "Mali: read the official advisory before booking",
+      "texte_en": "The United States advises against all travel to Mali (Level 4, “Do Not Travel”, advisory of June 8, 2026): insecurity, including in Bamako. Visas for U.S. citizens are also suspended, with limited exceptions. Check the current situation before you buy a ticket.",
+      "lien": "https://travel.state.gov/en/international-travel/travel-advisories/mali.html",
+      "lien_texte": "Voir l'avis officiel",
+      "lien_texte_en": "See the official advisory",
+      "jours_avant": 90
     }
   ],
   "retour": [
@@ -556,7 +602,9 @@
         "banjul",
         "accra",
         "lagos",
-        "abuja"
+        "abuja",
+        "conakry",
+        "bamako"
       ]
     },
     {
@@ -573,7 +621,9 @@
         "banjul",
         "accra",
         "lagos",
-        "abuja"
+        "abuja",
+        "conakry",
+        "bamako"
       ]
     },
     {
