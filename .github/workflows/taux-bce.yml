@@ -1,0 +1,44 @@
+# Taux de référence BCE de prix.json (« marketRate »), chaque jour ouvré.
+# La BCE publie vers 16 h à Francfort (14 h ou 15 h UTC). Quatre passages, parce
+# que GitHub peut en retarder ou en sauter un. Rien de nouveau : rien d'écrit.
+name: Taux BCE
+on:
+  schedule:
+    - cron: "23 15 * * 1-5"
+    - cron: "23 17 * * 1-5"
+    - cron: "23 20 * * 1-5"
+    - cron: "23 6 * * 2-6"   # rattrapage du lendemain matin
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: taux-bce
+jobs:
+  taux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write   # seulement pour enregistrer prix.json (dernière étape)
+    steps:
+      # actions/checkout v4 (même SHA que alertes.yml)
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Mettre le taux à jour
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Trois essais : BCE muette, ou prix publiés au même moment.
+          for i in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            if python3 scripts/taux_bce.py prix.json; then
+              git diff --quiet -- prix.json && { echo "Taux déjà à jour."; exit 0; }
+              git commit -q -m "Taux de référence BCE" -- prix.json
+              git push -q "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" HEAD:main && exit 0
+            fi
+            sleep 30
+          done
+          echo "Taux non mis à jour après trois essais."; exit 1
