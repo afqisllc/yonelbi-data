@@ -754,6 +754,352 @@
           "photo": "https://afqisllc.github.io/yonelbi-data/images/lieux/modify-thrift.jpg",
           "verifie_le": "2026-12-30",
           "ajoute_le": "2026-12-30"
+        },
+        {
+          "id": "azara-kitchen",
+          "categorie": "manger",
+          "type": "Restaurant",
+          "type_en": "Restaurant",
+          "nom": "Azara Kitchen",
+          "adresse": "348 Lenox Ave, New York, NY 10027",
+          "quartier": "Harlem",
+          "telephone": "(646) 476-4224",
+          "menu": "https://azarakitchen.com/menu",
+          "horaires": "Tous les jours 11 h – 22 h",
+          "horaires_en": "Daily 11 am – 10 pm",
+          "horaires_semaine": {
+            "lun": [
+              [
+                "11:00",
+                "22:00"
+              ]
+            ],
+            "mar": [
+              [
+                "11:00",
+                "22:00"
+              ]
+            ],
+            "mer": [
+              [
+                "11:00",
+                "22:00"
+              ]
+            ],
+            "jeu": [
+              [
+                "11:00",
+                "22:00"
+              ]
+            ],
+            "ven": [
+              [
+                "11:00",
+                "22:00"
+              ]
+            ],
+            "sam": [
+              [
+                "11:00",
+                "22:00"
+              ]
+            ],
+            "dim": [
+              [
+                "11:00",
+                "22:00"
+              ]
+            ]
+          },
+          "partenaire": false,
+          "photo": "https://afqisllc.github.io/yonelbi-data/images/lieux/azara-kitchen.jpg",
+          "photos": [
+            "https://afqisllc.github.io/yonelbi-data/images/lieux/azara-kitchen.jpg"
+          ],
+          "photos_credit": "Photo : équipe Yonelbi, déc. 2026",
+          "photos_credit_en": "Photo: Yonelbi team, Dec 2026",
+          "verifie_le": "2026-12-31",
+          "ajoute_le": "2026-12-31"
+        },
+        {
+          "id": "harlem-breakfast-club",
+          "categorie": "manger",
+          "type": "Petit-déjeuner",
+          "type_en": "Breakfast",
+          "nom": "Harlem Breakfast Club",
+          "adresse": "2167 Adam Clayton Powell Jr Blvd, New York, NY 10027",
+          "quartier": "Harlem",
+          "telephone": "(646) 930-2006",
+          "description": "Petit-déjeuner à emporter seulement, entre la 128e et la 129e rue Ouest. Sans porc : bœuf, dinde ou poulet. Options véganes.",
+          "description_en": "Breakfast, takeout only, between W 128th and W 129th St. No pork: beef, turkey or chicken. Vegan options.",
+          "horaires": "Lun. fermé ; mar.–mer. 7 h – 13 h ; jeu.–dim. 6 h – 13 h",
+          "horaires_en": "Mon closed; Tue–Wed 7 am – 1 pm; Thu–Sun 6 am – 1 pm",
+          "horaires_semaine": {
+            "lun": [],
+            "mar": [
+              [
+                "07:00",
+                "13:00"
+              ]
+            ],
+            "mer": [
+              [
+                "07:00",
+                "13:00"
+              ]
+            ],
+            "jeu": [
+              [
+                "06:00",
+                "13:00"
+              ]
+            ],
+            "ven": [
+              [
+                "06:00",
+                "13:00"
+              ]
+            ],
+            "sam": [
+              [
+                "06:00",
+                "13:00"
+              ]
+            ],
+            "dim": [
+              [
+                "06:00",
+                "13:00"
+              ]
+            ]
+          },
+          "partenaire": false,
+          "photo": "https://afqisllc.github.io/yonelbi-data/images/lieux/harlem-breakfast-club.jpg",
+          "photos": [
+            "https://afqisllc.github.io/yonelbi-data/images/lieux/harlem-breakfast-club.jpg",
+            "https://afqisllc.github.io/yonelbi-data/images/lieux/harlem-breakfast-club-menu-1.jpg",
+            "https://afqisllc.github.io/yonelbi-data/images/lieux/harlem-breakfast-club-menu-2.jpg",
+            "https://afqisllc.github.io/yonelbi-data/images/lieux/harlem-breakfast-club-menu-3.jpg"
+          ],
+          "photos_credit": "Menu en photos : prix de décembre 2026, peuvent changer. Photos : équipe Yonelbi",
+          "photos_credit_en": "Menu in the photos: prices as of December 2026, may change. Photos: Yonelbi team",
+          "verifie_le": "2026-12-31",
+          "ajoute_le": "2026-12-31"
+        },
+        {
+          "id": "juke-box-juice-salad",
+          "categorie": "manger",
+          "type": "Jus, salades, cuisine saine",
+          "type_en": "Juices, salads, healthy food",
+          "nom": "Juke Box Juice & Salad",
+          "adresse": "1943 Adam Clayton Powell Jr Blvd, New York, NY 10026",
+          "quartier": "Harlem",
+          "telephone": "(917) 807-7870",
+          "description": "Jus, smoothies, salades et cuisine saine. Options véganes et avec viande.",
+          "description_en": "Juices, smoothies, salads and healthy food. Vegan options and meat.",
+          "horaires": "Lun.–sam. 11 h – 21 h ; dim. fermé",
+          "horaires_en": "Mon–Sat 11 am – 9 pm; Sun closed",
+          "horaires_semaine": {
+            "lun": [
+              [
+                "11:00",
+                "21:00"
+              ]
+            ],
+            "mar": [
+              [
+                "11:00",
+                "21:00"
+              ]
+            ],
+            "mer": [
+              [
+                "11:00",
+                "21:00"
+              ]
+            ],
+            "jeu": [
+              [
+                "11:00",
+                "21:00"
+              ]
+            ],
+            "ven": [
+              [
+                "11:00",
+                "21:00"
+              ]
+            ],
+            "sam": [
+              [
+                "11:00",
+                "21:00"
+              ]
+            ],
+            "dim": []
+          },
+          "partenaire": false,
+          "photo": "https://afqisllc.github.io/yonelbi-data/images/lieux/juke-box-juice-salad.jpg",
+          "photos": [
+            "https://afqisllc.github.io/yonelbi-data/images/lieux/juke-box-juice-salad.jpg"
+          ],
+          "photos_credit": "Photo : équipe Yonelbi, déc. 2026",
+          "photos_credit_en": "Photo: Yonelbi team, Dec 2026",
+          "verifie_le": "2026-12-31",
+          "ajoute_le": "2026-12-31"
+        },
+        {
+          "id": "ya-fatou-african-market",
+          "categorie": "epicerie",
+          "type": "Épicerie africaine",
+          "type_en": "African market",
+          "nom": "Ya Fatou African Market",
+          "adresse": "423 Lenox Ave, New York, NY 10027",
+          "quartier": "Harlem",
+          "telephone": "(929) 627-9887",
+          "description": "Épicerie africaine : riz, épices, conserves et cosmétiques. Aussi des fatayas, pastels et beignets.",
+          "description_en": "African groceries: rice, spices, canned goods and cosmetics. Also fataya, pastels and beignets.",
+          "plats": [
+            "Riz",
+            "Épices",
+            "Conserves",
+            "Cosmétiques",
+            "Fataya",
+            "Pastels",
+            "Beignets"
+          ],
+          "plats_en": [
+            "Rice",
+            "Spices",
+            "Canned goods",
+            "Cosmetics",
+            "Fataya",
+            "Pastels",
+            "Beignets"
+          ],
+          "horaires": "Dim.–jeu. 10 h – 23 h ; ven.–sam. 10 h – 22 h 30",
+          "horaires_en": "Sun–Thu 10 am – 11 pm; Fri–Sat 10 am – 10:30 pm",
+          "horaires_semaine": {
+            "lun": [
+              [
+                "10:00",
+                "23:00"
+              ]
+            ],
+            "mar": [
+              [
+                "10:00",
+                "23:00"
+              ]
+            ],
+            "mer": [
+              [
+                "10:00",
+                "23:00"
+              ]
+            ],
+            "jeu": [
+              [
+                "10:00",
+                "23:00"
+              ]
+            ],
+            "ven": [
+              [
+                "10:00",
+                "22:30"
+              ]
+            ],
+            "sam": [
+              [
+                "10:00",
+                "22:30"
+              ]
+            ],
+            "dim": [
+              [
+                "10:00",
+                "23:00"
+              ]
+            ]
+          },
+          "partenaire": false,
+          "photo": "https://afqisllc.github.io/yonelbi-data/images/lieux/ya-fatou-african-market.jpg",
+          "photos": [
+            "https://afqisllc.github.io/yonelbi-data/images/lieux/ya-fatou-african-market.jpg"
+          ],
+          "photos_credit": "Photo : équipe Yonelbi, déc. 2026",
+          "photos_credit_en": "Photo: Yonelbi team, Dec 2026",
+          "verifie_le": "2026-12-31",
+          "ajoute_le": "2026-12-31"
+        },
+        {
+          "id": "chez-maty-et-sokhna",
+          "categorie": "manger",
+          "type": "Restaurant ouest-africain et sénégalais",
+          "type_en": "West African & Senegalese restaurant",
+          "nom": "Chez Maty et Sokhna (Keur Sokhna)",
+          "adresse": "2249 Adam Clayton Powell Jr Blvd, New York, NY 10027",
+          "quartier": "Harlem",
+          "telephone": "(212) 368-5005",
+          "description": "Cuisine sénégalaise et ouest-africaine. Sur place, à emporter, livraison, traiteur pour toutes les occasions. Deuxième ligne : (212) 368-5007.",
+          "description_en": "Senegalese and West African cuisine. Dine-in, takeout, delivery, catering for all occasions. Second line: (212) 368-5007.",
+          "pays": "SN",
+          "horaires": "Tous les jours 11 h – 1 h",
+          "horaires_en": "Daily 11 am – 1 am",
+          "horaires_semaine": {
+            "lun": [
+              [
+                "11:00",
+                "01:00"
+              ]
+            ],
+            "mar": [
+              [
+                "11:00",
+                "01:00"
+              ]
+            ],
+            "mer": [
+              [
+                "11:00",
+                "01:00"
+              ]
+            ],
+            "jeu": [
+              [
+                "11:00",
+                "01:00"
+              ]
+            ],
+            "ven": [
+              [
+                "11:00",
+                "01:00"
+              ]
+            ],
+            "sam": [
+              [
+                "11:00",
+                "01:00"
+              ]
+            ],
+            "dim": [
+              [
+                "11:00",
+                "01:00"
+              ]
+            ]
+          },
+          "partenaire": false,
+          "photo": "https://afqisllc.github.io/yonelbi-data/images/lieux/chez-maty-et-sokhna.jpg",
+          "photos": [
+            "https://afqisllc.github.io/yonelbi-data/images/lieux/chez-maty-et-sokhna.jpg"
+          ],
+          "photos_credit": "Photo : équipe Yonelbi, déc. 2026",
+          "photos_credit_en": "Photo: Yonelbi team, Dec 2026",
+          "verifie_le": "2026-12-31",
+          "ajoute_le": "2026-12-31"
         }
       ],
       "latitude": 40.71,
@@ -876,6 +1222,34 @@
       "lieux": [],
       "latitude": 42.26,
       "longitude": -71.8
+    },
+    {
+      "id": "_essai",
+      "lieux": [
+        {
+          "id": "essai-restaurant",
+          "categorie": "manger",
+          "type": "Restaurant",
+          "nom": "Yonelbi Test Restaurant",
+          "quartier": "Harlem",
+          "description": "Page d'essai, visible seulement par le compte d'essai.",
+          "description_en": "Test page, only visible to the test account.",
+          "partenaire": false
+        },
+        {
+          "id": "essai-atelier",
+          "categorie": "services",
+          "type": "Atelier",
+          "mode_types": [
+            "atelier"
+          ],
+          "nom": "Yonelbi Test Atelier",
+          "quartier": "Harlem",
+          "description": "Page d'essai, visible seulement par le compte d'essai.",
+          "description_en": "Test page, only visible to the test account.",
+          "partenaire": false
+        }
+      ]
     }
   ],
   "modele_lieu": {
