@@ -621,6 +621,139 @@
           "partenaire": false,
           "verifie_le": "2026-12-27",
           "ajoute_le": "2026-12-27"
+        },
+        {
+          "id": "alna-textiles",
+          "categorie": "services",
+          "type": "Magasin de tissus",
+          "type_en": "Fabric store",
+          "mode_types": [
+            "tissu"
+          ],
+          "nom": "Alna Textiles Ltd",
+          "adresse": "1941 Adam Clayton Powell Jr Blvd, New York, NY",
+          "quartier": "Harlem",
+          "telephone": "(332) 213-7422",
+          "description": "Magasin de tissus à Harlem.",
+          "description_en": "Fabric shop in Harlem.",
+          "services": [
+            "Getzner",
+            "Vlisco",
+            "Wax",
+            "Dentelle",
+            "Bazin riche"
+          ],
+          "services_en": [
+            "Getzner",
+            "Vlisco",
+            "Wax",
+            "Lace",
+            "Bazin riche"
+          ],
+          "partenaire": false,
+          "photo": "https://afqisllc.github.io/yonelbi-data/images/lieux/alna-textiles.jpg",
+          "verifie_le": "2026-12-30",
+          "ajoute_le": "2026-12-30"
+        },
+        {
+          "id": "hair-care-beauty",
+          "categorie": "services",
+          "type": "Salon de coiffure",
+          "type_en": "Hair salon",
+          "mode_types": [
+            "beaute"
+          ],
+          "nom": "Hair Care Beauty",
+          "adresse": "393 Lenox Ave, New York, NY 10027",
+          "quartier": "Harlem",
+          "telephone": "(347) 397-7326",
+          "description": "Salon de coiffure et de tresses sur Lenox Avenue.",
+          "description_en": "Hair and braiding salon on Lenox Avenue.",
+          "services": [
+            "Shampoing",
+            "Couleurs",
+            "Coupe",
+            "Extensions",
+            "Tresses",
+            "Locks"
+          ],
+          "services_en": [
+            "Wash",
+            "Colors",
+            "Cut",
+            "Extensions",
+            "Braids",
+            "Locs"
+          ],
+          "partenaire": false,
+          "photo": "https://afqisllc.github.io/yonelbi-data/images/lieux/hair-care-beauty.jpg",
+          "verifie_le": "2026-12-30",
+          "ajoute_le": "2026-12-30"
+        },
+        {
+          "id": "modify-thrift",
+          "categorie": "services",
+          "type": "Prêt-à-porter",
+          "type_en": "Ready-to-wear",
+          "mode_types": [
+            "pret_a_porter"
+          ],
+          "nom": "Modify Thrift",
+          "adresse": "371 Malcolm X Blvd (Lenox Ave), New York, NY 10027",
+          "quartier": "Harlem",
+          "telephone": "(212) 289-2189",
+          "description": "Mode neuve et de seconde main, tenues modestes et traditionnelles.",
+          "description_en": "New and preloved fashion, with modest and traditional clothing.",
+          "horaires": "Tous les jours 12 h – 19 h",
+          "horaires_en": "Daily 12–7 pm",
+          "horaires_semaine": {
+            "lun": [
+              [
+                "12:00",
+                "19:00"
+              ]
+            ],
+            "mar": [
+              [
+                "12:00",
+                "19:00"
+              ]
+            ],
+            "mer": [
+              [
+                "12:00",
+                "19:00"
+              ]
+            ],
+            "jeu": [
+              [
+                "12:00",
+                "19:00"
+              ]
+            ],
+            "ven": [
+              [
+                "12:00",
+                "19:00"
+              ]
+            ],
+            "sam": [
+              [
+                "12:00",
+                "19:00"
+              ]
+            ],
+            "dim": [
+              [
+                "12:00",
+                "19:00"
+              ]
+            ]
+          },
+          "partenaire": false,
+          "photo": "https://afqisllc.github.io/yonelbi-data/images/lieux/modify-thrift.jpg",
+          "verifie_le": "2026-12-30",
+          "ajoute_le": "2026-12-30"
         }
       ],
       "latitude": 40.71,
