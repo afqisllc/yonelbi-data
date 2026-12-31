@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2026-12-30",
+  "checkedOn": "2026-12-31",
   "sendAmountUsd": 200,
   "currency": "XOF",
   "source": "Daily check of each provider's public website by AFQIS LLC (yonelbi.com)",
@@ -9,7 +9,7 @@
       {
         "id": "taptap",
         "name": "Taptap Send",
-        "rate": 601.0,
+        "rate": 602.0,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
@@ -36,11 +36,11 @@
       {
         "id": "sendwave",
         "name": "Sendwave",
-        "rate": 600.31,
+        "rate": 601.0,
         "fee": 0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 600.31,
+        "laterRate": 601.0,
         "laterFee": 0.99,
         "bonusUsd": 0,
         "source": "auto",
@@ -49,7 +49,7 @@
       {
         "id": "worldremit",
         "name": "WorldRemit",
-        "rate": 591.03,
+        "rate": 591.71,
         "fee": 2.99,
         "paused": false,
         "welcomeOffer": false,
@@ -62,11 +62,11 @@
       {
         "id": "westernunion",
         "name": "Western Union",
-        "rate": 611.13,
+        "rate": 611.94,
         "fee": 0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 611.13,
+        "laterRate": 611.94,
         "laterFee": 1.99,
         "bonusUsd": 0,
         "source": "auto",
@@ -89,11 +89,11 @@
       {
         "id": "moneygram",
         "name": "MoneyGram",
-        "rate": 632.81,
+        "rate": 634.96,
         "fee": 0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 611.76,
+        "laterRate": 613.84,
         "laterFee": 0.99,
         "bonusUsd": 0,
         "source": "auto",
@@ -102,7 +102,7 @@
       {
         "id": "xoom",
         "name": "Xoom (PayPal)",
-        "rate": 586.94,
+        "rate": 587.06,
         "fee": 4.99,
         "paused": false,
         "welcomeOffer": false,
@@ -130,7 +130,7 @@
       {
         "id": "taptap",
         "name": "Taptap Send",
-        "rate": 601.0,
+        "rate": 602.0,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
@@ -157,11 +157,11 @@
       {
         "id": "sendwave",
         "name": "Sendwave",
-        "rate": 595.48,
+        "rate": 596.17,
         "fee": 0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 595.48,
+        "laterRate": 596.17,
         "laterFee": 0.99,
         "bonusUsd": 0,
         "source": "auto",
@@ -170,7 +170,7 @@
       {
         "id": "worldremit",
         "name": "WorldRemit",
-        "rate": 595.48,
+        "rate": 596.17,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
@@ -183,11 +183,11 @@
       {
         "id": "westernunion",
         "name": "Western Union",
-        "rate": 611.06,
+        "rate": 612.1,
         "fee": 0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 611.06,
+        "laterRate": 612.1,
         "laterFee": 1.99,
         "bonusUsd": 0,
         "source": "auto",
@@ -210,7 +210,7 @@
       {
         "id": "xoom",
         "name": "Xoom (PayPal)",
-        "rate": 590.9,
+        "rate": 591.02,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
@@ -301,7 +301,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2026-12-30"
+        "priceCheckedOn": "2026-12-31"
       },
       {
         "id": "remitly",
@@ -328,7 +328,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2026-12-30"
+        "priceCheckedOn": "2026-12-31"
       },
       {
         "id": "worldremit",
@@ -342,7 +342,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2026-12-30"
+        "priceCheckedOn": "2026-12-31"
       },
       {
         "id": "westernunion",
@@ -356,7 +356,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2026-12-30"
+        "priceCheckedOn": "2026-12-31"
       },
       {
         "id": "ria",
@@ -383,7 +383,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2026-12-30"
+        "priceCheckedOn": "2026-12-31"
       },
       {
         "id": "xoom",
@@ -397,7 +397,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2026-12-30"
+        "priceCheckedOn": "2026-12-31"
       },
       {
         "id": "lemfi",
@@ -411,7 +411,7 @@
         "bonusUsd": 5,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2026-12-30"
+        "priceCheckedOn": "2026-12-31"
       }
     ],
     "NG": [
@@ -427,7 +427,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2026-12-30"
+        "priceCheckedOn": "2026-12-31"
       },
       {
         "id": "remitly",
@@ -445,16 +445,16 @@
       {
         "id": "sendwave",
         "name": "Sendwave",
-        "rate": 1477.39,
+        "rate": 1490.01,
         "fee": 0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 1459.31,
+        "laterRate": 1472.02,
         "laterFee": 0,
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2026-12-30"
+        "priceCheckedOn": "2026-12-31"
       },
       {
         "id": "worldremit",
@@ -472,16 +472,16 @@
       {
         "id": "westernunion",
         "name": "Western Union",
-        "rate": 1460.26,
+        "rate": 1461.24,
         "fee": 0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 1460.26,
+        "laterRate": 1461.24,
         "laterFee": 0.99,
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2026-12-30"
+        "priceCheckedOn": "2026-12-31"
       },
       {
         "id": "ria",
@@ -512,7 +512,7 @@
       {
         "id": "xoom",
         "name": "Xoom (PayPal)",
-        "rate": 1393.23,
+        "rate": 1389.36,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
@@ -521,7 +521,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2026-12-30"
+        "priceCheckedOn": "2026-12-31"
       },
       {
         "id": "lemfi",
@@ -535,7 +535,7 @@
         "bonusUsd": 5,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2026-12-30"
+        "priceCheckedOn": "2026-12-31"
       }
     ],
     "GN": [
@@ -577,12 +577,12 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2026-12-30"
+        "priceCheckedOn": "2026-12-31"
       },
       {
         "id": "worldremit",
         "name": "WorldRemit",
-        "rate": 9392.13,
+        "rate": 9434.7,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
@@ -591,20 +591,21 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2026-12-30"
+        "priceCheckedOn": "2026-12-31"
       },
       {
         "id": "westernunion",
         "name": "Western Union",
-        "rate": 0,
+        "rate": 8963.64,
         "fee": 0,
         "paused": false,
-        "welcomeOffer": false,
-        "laterRate": null,
-        "laterFee": null,
+        "welcomeOffer": true,
+        "laterRate": 8963.64,
+        "laterFee": 1.99,
         "bonusUsd": 0,
         "source": "auto",
-        "logo": ""
+        "logo": "",
+        "priceCheckedOn": "2026-12-31"
       },
       {
         "id": "ria",
@@ -622,7 +623,7 @@
       {
         "id": "xoom",
         "name": "Xoom (PayPal)",
-        "rate": 8606.0,
+        "rate": 8612.33,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
@@ -631,7 +632,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2026-12-30"
+        "priceCheckedOn": "2026-12-31"
       }
     ],
     "ML": [
@@ -664,7 +665,7 @@
       {
         "id": "sendwave",
         "name": "Sendwave",
-        "rate": 595.48,
+        "rate": 596.17,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
@@ -673,12 +674,12 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2026-12-30"
+        "priceCheckedOn": "2026-12-31"
       },
       {
         "id": "worldremit",
         "name": "WorldRemit",
-        "rate": 612.69,
+        "rate": 613.39,
         "fee": 1.99,
         "paused": false,
         "welcomeOffer": false,
@@ -687,21 +688,21 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2026-12-30"
+        "priceCheckedOn": "2026-12-31"
       },
       {
         "id": "westernunion",
         "name": "Western Union",
-        "rate": 611.13,
+        "rate": 611.94,
         "fee": 0,
         "paused": false,
         "welcomeOffer": true,
-        "laterRate": 611.13,
+        "laterRate": 611.94,
         "laterFee": 1.99,
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2026-12-30"
+        "priceCheckedOn": "2026-12-31"
       },
       {
         "id": "ria",
@@ -719,7 +720,7 @@
       {
         "id": "xoom",
         "name": "Xoom (PayPal)",
-        "rate": 590.9,
+        "rate": 591.02,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
@@ -728,7 +729,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2026-12-30"
+        "priceCheckedOn": "2026-12-31"
       }
     ]
   },
