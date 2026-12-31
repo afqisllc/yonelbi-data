@@ -1034,6 +1034,71 @@
           "ajoute_le": "2026-12-31"
         },
         {
+          "id": "african-market-164-w-116th",
+          "categorie": "epicerie",
+          "type": "Épicerie africaine",
+          "type_en": "African store",
+          "nom": "African Market",
+          "adresse": "164 W 116th St, New York, NY 10026",
+          "quartier": "Harlem",
+          "telephone": "",
+          "horaires": "Tous les jours 11 h – 22 h",
+          "horaires_en": "Daily 11 am – 10 pm",
+          "horaires_semaine": {
+            "lun": [
+              [
+                "11:00",
+                "22:00"
+              ]
+            ],
+            "mar": [
+              [
+                "11:00",
+                "22:00"
+              ]
+            ],
+            "mer": [
+              [
+                "11:00",
+                "22:00"
+              ]
+            ],
+            "jeu": [
+              [
+                "11:00",
+                "22:00"
+              ]
+            ],
+            "ven": [
+              [
+                "11:00",
+                "22:00"
+              ]
+            ],
+            "sam": [
+              [
+                "11:00",
+                "22:00"
+              ]
+            ],
+            "dim": [
+              [
+                "11:00",
+                "22:00"
+              ]
+            ]
+          },
+          "partenaire": false,
+          "photo": "https://afqisllc.github.io/yonelbi-data/images/lieux/african-market-164-w-116th.jpg",
+          "photos": [
+            "https://afqisllc.github.io/yonelbi-data/images/lieux/african-market-164-w-116th.jpg"
+          ],
+          "photos_credit": "Photo : équipe Yonelbi, déc. 2026",
+          "photos_credit_en": "Photo: Yonelbi team, Dec 2026",
+          "verifie_le": "2026-12-31",
+          "ajoute_le": "2026-12-31"
+        },
+        {
           "id": "chez-maty-et-sokhna",
           "categorie": "manger",
           "type": "Restaurant ouest-africain et sénégalais",
