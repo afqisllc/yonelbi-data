@@ -3,8 +3,8 @@
   "categories": [
     {
       "id": "manger",
-      "nom": "Restaurants",
-      "nom_en": "Restaurants"
+      "nom": "Restaurants & Cafés",
+      "nom_en": "Restaurants & Cafés"
     },
     {
       "id": "epicerie",
@@ -35,7 +35,7 @@
           "id": "baobab-gouygui",
           "image_type": "senegalais",
           "categorie": "manger",
-          "type": "Restaurant sénégalais",
+          "type": "Restaurant",
           "nom": "Le Baobab Gouygui",
           "adresse": "120 West 116th Street, New York, NY 10026",
           "quartier": "Harlem",
@@ -457,7 +457,8 @@
               }
             ]
           },
-          "menu_verifie_le": "2026-12-28"
+          "menu_verifie_le": "2026-12-28",
+          "type_en": "Restaurant"
         },
         {
           "id": "adja-khady",
@@ -824,8 +825,8 @@
         {
           "id": "harlem-breakfast-club",
           "categorie": "manger",
-          "type": "Petit-déjeuner",
-          "type_en": "Breakfast",
+          "type": "Petit-déjeuner & café · À emporter",
+          "type_en": "Breakfast & coffee · Takeout",
           "nom": "Harlem Breakfast Club",
           "adresse": "2167 Adam Clayton Powell Jr Blvd, New York, NY 10027",
           "quartier": "Harlem",
@@ -889,8 +890,8 @@
         {
           "id": "juke-box-juice-salad",
           "categorie": "manger",
-          "type": "Jus, salades, cuisine saine",
-          "type_en": "Juices, salads, healthy food",
+          "type": "Bar à jus",
+          "type_en": "Juice bar",
           "nom": "Juke Box Juice & Salad",
           "adresse": "1943 Adam Clayton Powell Jr Blvd, New York, NY 10026",
           "quartier": "Harlem",
@@ -1101,8 +1102,8 @@
         {
           "id": "chez-maty-et-sokhna",
           "categorie": "manger",
-          "type": "Restaurant ouest-africain et sénégalais",
-          "type_en": "West African & Senegalese restaurant",
+          "type": "Restaurant",
+          "type_en": "Restaurant",
           "nom": "Chez Maty et Sokhna (Keur Sokhna)",
           "adresse": "2249 Adam Clayton Powell Jr Blvd, New York, NY 10027",
           "quartier": "Harlem",
