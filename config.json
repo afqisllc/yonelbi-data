@@ -71,5 +71,10 @@
   ],
   "voice_monthly_cap_usd": 20,
   "voice_wolof_tts": "off",
-  "sagall_kids": "off"
+  "sagall_kids": "off",
+  "faith_places": "off",
+  "sondel_updates_tile": "off",
+  "sagall_posts_per_day": 0,
+  "sagall_feed_days": 90,
+  "sagall_photo_review": "on"
 }

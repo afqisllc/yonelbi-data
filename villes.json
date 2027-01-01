@@ -1310,10 +1310,12 @@
             "atelier"
           ],
           "nom": "Yonelbi Test Atelier",
-          "quartier": "Harlem",
           "description": "Page d'essai, visible seulement par le compte d'essai.",
           "description_en": "Test page, only visible to the test account.",
-          "partenaire": false
+          "partenaire": false,
+          "base": {
+            "pays": "SN"
+          }
         }
       ]
     }
