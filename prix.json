@@ -102,7 +102,7 @@
       {
         "id": "xoom",
         "name": "Xoom (PayPal)",
-        "rate": 588.9,
+        "rate": 589.14,
         "fee": 4.99,
         "paused": false,
         "welcomeOffer": false,
@@ -210,7 +210,7 @@
       {
         "id": "xoom",
         "name": "Xoom (PayPal)",
-        "rate": 592.88,
+        "rate": 593.12,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
@@ -720,7 +720,7 @@
       {
         "id": "xoom",
         "name": "Xoom (PayPal)",
-        "rate": 592.88,
+        "rate": 593.12,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
