@@ -60,5 +60,16 @@
   "autre_pays_actif": true,
   "formulaires_guinee_mali": true,
   "compte_actif": true,
-  "natt_actif": true
+  "natt_actif": true,
+  "voice_assistant": "off",
+  "voice_languages": [
+    "en",
+    "fr",
+    "wo",
+    "pcm",
+    "tw"
+  ],
+  "voice_monthly_cap_usd": 20,
+  "voice_wolof_tts": "off",
+  "sagall_kids": "off"
 }
