@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedOn": "2027-01-01",
+  "checkedOn": "2027-01-02",
   "sendAmountUsd": 200,
   "currency": "XOF",
   "source": "Daily check of each provider's public website by AFQIS LLC (yonelbi.com)",
@@ -301,7 +301,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2027-01-01"
+        "priceCheckedOn": "2027-01-02"
       },
       {
         "id": "remitly",
@@ -328,7 +328,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2027-01-01"
+        "priceCheckedOn": "2027-01-02"
       },
       {
         "id": "worldremit",
@@ -342,7 +342,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2027-01-01"
+        "priceCheckedOn": "2027-01-02"
       },
       {
         "id": "westernunion",
@@ -356,7 +356,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2027-01-01"
+        "priceCheckedOn": "2027-01-02"
       },
       {
         "id": "ria",
@@ -383,7 +383,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2027-01-01"
+        "priceCheckedOn": "2027-01-02"
       },
       {
         "id": "xoom",
@@ -397,7 +397,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2027-01-01"
+        "priceCheckedOn": "2027-01-02"
       },
       {
         "id": "lemfi",
@@ -411,7 +411,7 @@
         "bonusUsd": 5,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2027-01-01"
+        "priceCheckedOn": "2027-01-02"
       }
     ],
     "NG": [
@@ -427,7 +427,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2027-01-01"
+        "priceCheckedOn": "2027-01-02"
       },
       {
         "id": "remitly",
@@ -454,7 +454,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2027-01-01"
+        "priceCheckedOn": "2027-01-02"
       },
       {
         "id": "worldremit",
@@ -481,7 +481,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2027-01-01"
+        "priceCheckedOn": "2027-01-02"
       },
       {
         "id": "ria",
@@ -521,21 +521,21 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2027-01-01"
+        "priceCheckedOn": "2027-01-02"
       },
       {
         "id": "lemfi",
         "name": "LemFi",
-        "rate": 1470.0,
+        "rate": 1475.0,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
-        "laterRate": 1470.0,
+        "laterRate": 1475.0,
         "laterFee": 0,
         "bonusUsd": 5,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2027-01-01"
+        "priceCheckedOn": "2027-01-02"
       }
     ],
     "GN": [
@@ -577,12 +577,12 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2027-01-01"
+        "priceCheckedOn": "2027-01-02"
       },
       {
         "id": "worldremit",
         "name": "WorldRemit",
-        "rate": 9392.13,
+        "rate": 9434.7,
         "fee": 0,
         "paused": false,
         "welcomeOffer": false,
@@ -591,7 +591,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2027-01-01"
+        "priceCheckedOn": "2027-01-02"
       },
       {
         "id": "westernunion",
@@ -605,7 +605,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2026-12-31"
+        "priceCheckedOn": "2027-01-02"
       },
       {
         "id": "ria",
@@ -632,7 +632,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2027-01-01"
+        "priceCheckedOn": "2027-01-02"
       }
     ],
     "ML": [
@@ -674,7 +674,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2027-01-01"
+        "priceCheckedOn": "2027-01-02"
       },
       {
         "id": "worldremit",
@@ -688,7 +688,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2027-01-01"
+        "priceCheckedOn": "2027-01-02"
       },
       {
         "id": "westernunion",
@@ -702,7 +702,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2026-12-31"
+        "priceCheckedOn": "2027-01-02"
       },
       {
         "id": "ria",
@@ -729,7 +729,7 @@
         "bonusUsd": 0,
         "source": "auto",
         "logo": "",
-        "priceCheckedOn": "2027-01-01"
+        "priceCheckedOn": "2027-01-02"
       }
     ]
   },
